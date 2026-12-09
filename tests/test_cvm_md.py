@@ -1,0 +1,39 @@
+from pathlib import Path
+from cvm_md import cvm
+from cvm_md.converter import converter_norma
+
+F = Path(__file__).parent / "fixtures"
+URL = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+
+
+def test_ler_pagina():
+    meta = cvm.ler_pagina((F / "resol250.html").read_text(), URL)
+    assert meta["titulo"] == "Resolução CVM 250"
+    assert meta["data"] == "2026-11-05"
+    assert meta["ementa"] == "Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021."
+    assert meta["data_dou"] == "2026-11-09"
+    assert meta["url_html"] == "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.htm"
+    assert meta["url_pdf"].endswith("/anexos/200/resol250.pdf")
+    assert meta["url_consolidada"] == ""
+
+
+def test_converter_com_html_do_word():
+    meta = cvm.ler_pagina((F / "resol250.html").read_text(), URL)
+    texto = cvm.decodificar((F / "resol250.htm").read_bytes())
+    caminho, md = converter_norma("resolucao", 250, meta, texto, URL)
+    assert caminho == "resolucao/2026/resolucao-cvm-250.md"
+    assert 'data_assinatura: "2026-11-05"' in md
+    assert 'data_publicacao_dou: "2026-11-09"' in md
+    assert "**RESOLUÇÃO CVM Nº 250, DE 5 DE NOVEMBRO DE 2026**" in md
+    assert "**Art. 1º** Fica alterado..." in md
+    assert "lixo" not in md and "MsoNormal" not in md
+
+
+def test_url_pagina():
+    assert cvm.url_pagina("resolucao", 7) == "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol007.html"
+    assert cvm.url_pagina("deliberacao", 476) == "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html"
+
+
+def test_datas():
+    assert cvm.data_extenso("RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021") == "2021-01-01"
+    assert cvm.data_java("Thu Nov 05 18:00:00 BRST 2026") == "2026-11-05"
