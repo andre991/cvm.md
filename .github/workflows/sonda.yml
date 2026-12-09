@@ -1,0 +1,33 @@
+name: Sonda CVM
+
+on:
+  push:
+    branches: ["claude/**"]
+  workflow_dispatch:
+
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Páginas de normas da CVM
+        run: |
+          for U in \
+            "https://conteudo.cvm.gov.br/legislacao/resolucoes.html" \
+            "https://conteudo.cvm.gov.br/legislacao/index.html" \
+            "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html" \
+            "https://www.gov.br/cvm/pt-br/assuntos/normas" \
+            "https://www.gov.br/cvm/++api++/pt-br/assuntos/normas?expand=items" \
+            "https://www.gov.br/cvm/++api++/pt-br/@search?SearchableText=Resolu%C3%A7%C3%A3o%20CVM&b_size=10" \
+            "https://dados.cvm.gov.br/api/3/action/package_list" ; do
+            echo; echo "=================== $U"
+            curl -sSL -A "cvm.md/0.1" -o r.out -w "HTTP %{http_code}, %{size_download} bytes, %{content_type}, final %{url_effective}\n" "$U" || true
+            echo "--- título:"; grep -oiE '<title>[^<]*' r.out | head -2 || true
+            echo "--- links (amostra):"; grep -oiE 'href="[^"]*"' r.out | grep -iE 'resol|instr|delib|parecer|nota|legisla|\.pdf|norma' | sort -u | head -40 || true
+            echo "--- início:"; head -c 1200 r.out | tr -s ' \n' ' '; echo
+          done
+      - name: Uma resolução (texto)
+        if: always()
+        run: |
+          curl -sSL -A "cvm.md/0.1" -o r.html "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol175.html" || true
+          sed -e 's/<script[^>]*>.*<\/script>//g' -e 's/<[^>]*>/ /g' r.html | tr -s ' \n' ' ' | head -c 3000; echo
+          grep -oiE 'href="[^"]*\.pdf[^"]*"' r.html | head -10 || true
