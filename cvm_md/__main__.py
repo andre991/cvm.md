@@ -21,7 +21,7 @@ def coletar(args):
             if st == 404 or not dados:
                 print(f"{args.tipo} {n}: sem página ({time.time() - t0:.1f}s)", flush=True)
                 faltando += 1; vazios_seguidos += 1
-                if vazios_seguidos >= args.parar_apos:
+                if args.parar_apos and vazios_seguidos >= args.parar_apos:
                     print(f"{args.parar_apos} números seguidos sem página; parando em {n}")
                     break
                 continue
@@ -64,7 +64,7 @@ def main(argv=None):
     c.add_argument("--tipo", choices=sorted(cvm.TIPOS), default="resolucao")
     c.add_argument("--de", type=int, default=1); c.add_argument("--ate", type=int, default=999)
     c.add_argument("--saida", default="dados"); c.add_argument("--pausa", type=float, default=0.3)
-    c.add_argument("--parar-apos", type=int, default=10, help="para depois de N números seguidos sem página")
+    c.add_argument("--parar-apos", type=int, default=10, help="para depois de N números seguidos sem página (0 = nunca)")
     a = p.parse_args(argv)
     return {"coletar": coletar}[a.cmd](a)
 

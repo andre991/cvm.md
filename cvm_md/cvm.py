@@ -100,10 +100,14 @@ def ler_pagina(html, url):
     dou = ""
     ementa = []
     for p in paragrafos:
-        md = re.search(r"Publicad[ao] no DOU de (\d{2})\.(\d{2})\.(\d{4})", p, re.I)
+        md = re.search(r"\(?\s*Publicad[ao] no DOU(?: de)? (\d{1,2})\.(\d{1,2})\.(\d{4}|\d{2})\b\s*\)?", p, re.I)
         if md:
-            dou = f"{md.group(3)}-{md.group(2)}-{md.group(1)}"
-        else:
+            ano = md.group(3)
+            if len(ano) == 2:
+                ano = ("19" if int(ano) >= 70 else "20") + ano
+            dou = dou or f"{ano}-{int(md.group(2)):02d}-{int(md.group(1)):02d}"
+            p = (p[:md.start()] + p[md.end():]).strip()
+        if p:
             ementa.append(p)
     links = [urllib.parse.urljoin(url, unescape(h)) for h in re.findall(r'href="([^"]+)"', artigo)]
     def achar(ext, consolidado=False):
@@ -113,8 +117,11 @@ def ler_pagina(html, url):
                     and nome.startswith(radical)):
                 return l
         return ""
+    revogada = bool(re.search(r"\(\s*revogad[ao]\s*\)", titulo, re.I))
+    titulo = re.sub(r"\s*\(\s*revogad[ao]\s*\)", "", titulo, flags=re.I).strip()
     return {
         "titulo": titulo,
+        "revogada": revogada,
         "data": data,
         "ementa": " ".join(ementa),
         "data_dou": dou,
