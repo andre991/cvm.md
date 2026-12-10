@@ -81,3 +81,16 @@ def test_limpar_pdf():
     cab = "COMISSÃO DE VALORES MOBILIÁRIOS Rua Sete de Setembro, 111"
     pars = [cab, "Art. 1º Texto.", "1", cab, "Art. 2º Mais texto.", "2", cab, "Art. 3º Fim.", "3"]
     assert limpar_pdf(pars) == "Art. 1º Texto.\n\nArt. 2º Mais texto.\n\nArt. 3º Fim."
+
+
+def test_revogada_e_dou_com_ano_curto():
+    html = ('<article class="contentTextoGeral"><h2>Instrução CVM 610 (Revogada)</h2><p><b>Mon Aug 05 00:00:00 BRT 2019</b></p>'
+            '<p>Altera a Instrução 497. (Publicada no DOU de 6.8.19)</p></article>')
+    meta = cvm.ler_pagina(html, "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst610.html")
+    assert meta["titulo"] == "Instrução CVM 610" and meta["revogada"] is True
+    assert meta["data_dou"] == "2019-08-06"
+    assert meta["ementa"] == "Altera a Instrução 497."
+    _, md = converter_norma("instrucao", 610, meta, "", "u", "texto", "pdf")
+    assert "revogada: true" in md and "> **Situação:** revogada" in md
+    meta2 = cvm.ler_pagina(html.replace("de 6.8.19", "02.05.2019").replace(" (Revogada)", ""), "u/inst610.html")
+    assert meta2["data_dou"] == "2019-05-02" and meta2["revogada"] is False

@@ -28,6 +28,7 @@ def converter_norma(tipo, numero, meta, texto_html, url_pagina, texto_md="", ori
         "data_publicacao_dou": meta.get("data_dou", ""),
         "orgao": "Comissão de Valores Mobiliários",
         "ementa": meta.get("ementa", ""),
+        "revogada": bool(meta.get("revogada")),
         "url": url_pagina,
         "url_pdf": meta.get("url_pdf", ""),
         "url_consolidada": meta.get("url_consolidada", ""),
@@ -37,6 +38,8 @@ def converter_norma(tipo, numero, meta, texto_html, url_pagina, texto_md="", ori
     partes = [f"# {titulo}", ""]
     if fm["ementa"]:
         partes += [f"> **Ementa:** {fm['ementa']}", ""]
+    if fm["revogada"]:
+        partes += ["> **Situação:** revogada", ""]
     if fm["url_consolidada"]:
         partes += [f"> **Texto consolidado:** {fm['url_consolidada']}", ""]
     partes.append(corpo_md or f"_Texto não disponível na fonte. PDF: {fm['url_pdf'] or 'não encontrado'}_")
