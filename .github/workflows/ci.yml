@@ -27,7 +27,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get install -y -q poppler-utils
+      - run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
       - name: HTML de uma resolução antiga (diagnóstico)
         run: |
           curl -sSL -A "cvm.md/0.1" -o r.html "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
