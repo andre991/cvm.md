@@ -37,3 +37,20 @@ def test_url_pagina():
 def test_datas():
     assert cvm.data_extenso("RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021") == "2021-01-01"
     assert cvm.data_java("Thu Nov 05 18:00:00 BRST 2026") == "2026-11-05"
+
+
+def test_docx_md():
+    import io, zipfile
+    from cvm_md.extrair import docx_md
+    w = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
+    xml = (f'<w:document {w}><w:body>'
+           '<w:p><w:r><w:rPr><w:b/></w:rPr><w:t>Art. 1º</w:t></w:r><w:r><w:t xml:space="preserve"> Fica aprovado.</w:t></w:r></w:p>'
+           '<w:tbl><w:tr><w:tc><w:p><w:r><w:t>A</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>B</w:t></w:r></w:p></w:tc></w:tr>'
+           '<w:tr><w:tc><w:p><w:r><w:t>1</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>2</w:t></w:r></w:p></w:tc></w:tr></w:tbl>'
+           '</w:body></w:document>')
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", xml)
+    md = docx_md(buf.getvalue())
+    assert "**Art. 1º** Fica aprovado." in md
+    assert "| A | B |\n|---|---|\n| 1 | 2 |" in md

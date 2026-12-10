@@ -37,7 +37,7 @@ def get(url, tentativas=3, timeout=30):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.status, r.read()
         except urllib.error.HTTPError as e:
-            if e.code == 404:
+            if e.code in (404, 410):
                 return 404, b""
             erro = e
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:

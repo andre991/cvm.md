@@ -6,6 +6,7 @@ from pathlib import Path
 
 from . import cvm
 from .converter import converter_norma
+from .extrair import docx_md, pdf_md
 
 
 def coletar(args):
@@ -26,23 +27,33 @@ def coletar(args):
                 continue
             vazios_seguidos = 0
             meta = cvm.ler_pagina(cvm.decodificar(dados), url)
-            texto = ""
+            texto, texto_md, origem = "", "", ""
             if meta["url_html"]:
                 st2, d2 = cvm.get(meta["url_html"])
                 texto = cvm.decodificar(d2) if st2 == 200 else ""
-            if not texto:
+                origem = "html"
+            if not texto and meta["url_doc"].endswith(".docx"):
+                st2, d2 = cvm.get(meta["url_doc"])
+                try:
+                    texto_md, origem = (docx_md(d2), "docx") if st2 == 200 else ("", "")
+                except Exception as e:
+                    print(f"  docx ilegível em {n}: {e}", flush=True)
+            if not texto and not texto_md and meta["url_pdf"]:
+                st2, d2 = cvm.get(meta["url_pdf"])
+                texto_md, origem = (pdf_md(d2), "pdf") if st2 == 200 else ("", "")
+            if not texto and not texto_md:
                 sem_texto += 1
-            caminho, md = converter_norma(args.tipo, n, meta, texto, url)
+            caminho, md = converter_norma(args.tipo, n, meta, texto, url, texto_md, origem)
             destino = saida / caminho
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(md, encoding="utf-8")
             ok += 1
-            print(f"{args.tipo} {n}: ok ({time.time() - t0:.1f}s, texto {'sim' if texto else 'não'})", flush=True)
+            print(f"{args.tipo} {n}: ok ({time.time() - t0:.1f}s, texto: {origem if (texto or texto_md) else 'nenhum'})", flush=True)
         except Exception as e:
             erros += 1
             print(f"ERRO {args.tipo} {n}: {e}", file=sys.stderr)
         time.sleep(args.pausa)
-    print(f"convertidas: {ok} (sem texto HTML: {sem_texto}), números sem página: {faltando}, erros: {erros}")
+    print(f"convertidas: {ok} (sem texto: {sem_texto}), números sem página: {faltando}, erros: {erros}")
     return 1 if ok == 0 else 0
 
 

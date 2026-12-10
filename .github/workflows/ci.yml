@@ -27,12 +27,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: sudo apt-get install -y -q poppler-utils
       - name: Converter as Resoluções CVM
         run: |
-          python -m cvm_md coletar --tipo resolucao --de 240 --ate 260 --saida dados --parar-apos 3
-          python -m cvm_md coletar --tipo resolucao --de 1 --ate 20 --saida dados
+          python -m cvm_md coletar --tipo resolucao --de 1 --ate 400 --saida dados --parar-apos 5
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
           echo "--- por ano:"; find dados -name '*.md' | awk -F/ '{print $3}' | sort | uniq -c
-          echo "--- sem texto HTML:"; grep -l "Texto em HTML não disponível" -r dados | sort | head -40
+          echo "--- origem do texto:"; grep -h "^texto_extraido_de:" -r dados | sort | uniq -c
+          echo "--- sem texto:"; grep -l "Texto não disponível" -r dados | sort | head -40
           echo "--- tamanhos (menor, maior):"; find dados -name '*.md' -printf '%s %p\n' | sort -n | sed -n '1,3p;$p'
-          for f in dados/resolucao/2026/resolucao-cvm-250.md dados/resolucao/2021/resolucao-cvm-001.md; do echo "=== $f"; head -c 3500 "$f"; echo; done
+          for f in dados/resolucao/2026/resolucao-cvm-250.md dados/resolucao/2020/resolucao-cvm-001.md dados/resolucao/2023/resolucao-cvm-175.md; do echo "=== $f"; head -c 3500 "$f"; echo; done
