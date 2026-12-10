@@ -63,3 +63,14 @@ def test_pagina_antiga_com_br():
     meta = cvm.ler_pagina(html, URL)
     assert meta["ementa"] == "Estabelece a nomenclatura de atos."
     assert meta["data_dou"] == "2020-08-07"
+
+
+def test_arquivos_na_caixa_veja_mais():
+    html = ('<article class="contentTextoGeral"><h2>Resolução CVM 1</h2><p><b>Thu Aug 06 10:00:00 BRT 2020</b></p>'
+            '<p>Ementa.</p><div class="contentVejaMais"><table><tr><td>'
+            '<a href="/export/sites/cvm/legislacao/resolucoes/anexos/001/resol001.pdf">Resolução CVM 1</a></td>'
+            '<td><a href="/export/sites/cvm/legislacao/resolucoes/anexos/001/resol001.doc">[DOC]</a></td></tr></table></div></article>')
+    meta = cvm.ler_pagina(html, "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html")
+    assert meta["url_pdf"].endswith("/anexos/001/resol001.pdf")
+    assert meta["url_doc"].endswith("/anexos/001/resol001.doc")
+    assert meta["ementa"] == "Ementa."

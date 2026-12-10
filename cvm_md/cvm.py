@@ -86,8 +86,11 @@ def data_java(s):
 
 def ler_pagina(html, url):
     """Extrai os metadados e os links de texto da página da norma."""
-    m = re.search(r'<article class="contentTextoGeral">(.*?)(<div class="contentVejaMais|</article>)', html, re.S)
-    corpo = m.group(1) if m else html
+    m = re.search(r'<article class="contentTextoGeral">(.*?)</article>', html, re.S)
+    artigo = m.group(1) if m else html
+    # Metadados ficam antes da caixa "veja mais"; os arquivos (PDF, DOC) podem estar nela.
+    corpo = artigo.split('<div class="contentVejaMais', 1)[0]
+    radical = url.rsplit("/", 1)[-1].split(".")[0].lower()  # ex.: resol001
     titulo = _texto((re.search(r"<h2>(.*?)</h2>", corpo, re.S) or [None, ""])[1])
     data = data_java(_texto((re.search(r"<p>\s*<b>(.*?)</b>", corpo, re.S) or [None, ""])[1]))
     antes_hr = corpo.split("<hr", 1)[0]
@@ -102,11 +105,12 @@ def ler_pagina(html, url):
             dou = f"{md.group(3)}-{md.group(2)}-{md.group(1)}"
         else:
             ementa.append(p)
-    links = [urllib.parse.urljoin(url, unescape(h)) for h in re.findall(r'href="([^"]+)"', corpo)]
+    links = [urllib.parse.urljoin(url, unescape(h)) for h in re.findall(r'href="([^"]+)"', artigo)]
     def achar(ext, consolidado=False):
         for l in links:
             nome = l.rsplit("/", 1)[-1].lower()
-            if nome.endswith(ext) and ("consolid" in nome) == consolidado and "/anexos/" in l:
+            if (nome.endswith(ext) and ("consolid" in nome) == consolidado and "/anexos/" in l
+                    and nome.startswith(radical)):
                 return l
         return ""
     return {

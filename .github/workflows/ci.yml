@@ -28,17 +28,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: command -v pdftotext || (sudo apt-get update -q && sudo apt-get install -y -q poppler-utils)
-      - name: HTML de uma resolução antiga (diagnóstico)
-        run: |
-          curl -sSL -A "cvm.md/0.1" -o r.html "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
-          sed -n '/contentVejaMais/,/<\/article>/p' r.html | grep -v '^\s*$' | head -80
-          grep -oiE 'href="[^"]*(pdf|doc|htm)[^"]*"' r.html | grep -iv 'legislacao/[a-z_-]*\.html' | head -20
       - name: Converter as Resoluções CVM
         run: |
-          python -m cvm_md coletar --tipo resolucao --de 1 --ate 30 --saida dados --parar-apos 5
+          python -m cvm_md coletar --tipo resolucao --de 1 --ate 400 --saida dados --parar-apos 5
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
           echo "--- por ano:"; find dados -name '*.md' | awk -F/ '{print $3}' | sort | uniq -c
           echo "--- origem do texto:"; grep -h "^texto_extraido_de:" -r dados | sort | uniq -c
           echo "--- sem texto:"; grep -l "Texto não disponível" -r dados | sort | head -40
           echo "--- tamanhos (menor, maior):"; find dados -name '*.md' -printf '%s %p\n' | sort -n | sed -n '1,3p;$p'
-          for f in dados/resolucao/2026/resolucao-cvm-250.md dados/resolucao/2020/resolucao-cvm-001.md dados/resolucao/2023/resolucao-cvm-175.md; do echo "=== $f"; head -c 3500 "$f"; echo; done
+          for f in $(find dados -name "resolucao-cvm-001.md" -o -name "resolucao-cvm-175.md" -o -name "resolucao-cvm-030.md"); do echo "=== $f"; head -c 3500 "$f"; echo; done
