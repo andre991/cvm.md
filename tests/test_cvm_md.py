@@ -54,3 +54,12 @@ def test_docx_md():
     md = docx_md(buf.getvalue())
     assert "**Art. 1º** Fica aprovado." in md
     assert "| A | B |\n|---|---|\n| 1 | 2 |" in md
+
+
+def test_pagina_antiga_com_br():
+    html = ('<article class="contentTextoGeral"><h2>Resolução CVM 1</h2><section><p><b>Thu Aug 06 10:00:00 BRT 2020</b></p>'
+            '<p>Estabelece a nomenclatura de atos.<br />\n<br />\n(Publicada no DOU de 07.08.2020)</p>'
+            '<div class="contentVejaMais"></div></section></article>')
+    meta = cvm.ler_pagina(html, URL)
+    assert meta["ementa"] == "Estabelece a nomenclatura de atos."
+    assert meta["data_dou"] == "2020-08-07"

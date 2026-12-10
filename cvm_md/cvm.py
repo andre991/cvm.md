@@ -91,7 +91,8 @@ def ler_pagina(html, url):
     titulo = _texto((re.search(r"<h2>(.*?)</h2>", corpo, re.S) or [None, ""])[1])
     data = data_java(_texto((re.search(r"<p>\s*<b>(.*?)</b>", corpo, re.S) or [None, ""])[1]))
     antes_hr = corpo.split("<hr", 1)[0]
-    paragrafos = [_texto(p) for p in re.findall(r"<p>(.*?)</p>", antes_hr, re.S)]
+    paragrafos = [_texto(x) for p in re.findall(r"<p>(.*?)</p>", antes_hr, re.S)
+                  for x in re.split(r"<br\s*/?>", p)]
     paragrafos = [p for p in paragrafos if p and not data_java(p)]
     dou = ""
     ementa = []

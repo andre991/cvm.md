@@ -31,7 +31,7 @@ jobs:
       - name: HTML de uma resolução antiga (diagnóstico)
         run: |
           curl -sSL -A "cvm.md/0.1" -o r.html "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
-          sed -n '/contentTextoGeral/,/contentVejaMais/p' r.html | grep -v '^\s*$' | head -60
+          sed -n '/contentVejaMais/,/<\/article>/p' r.html | grep -v '^\s*$' | head -80
           grep -oiE 'href="[^"]*(pdf|doc|htm)[^"]*"' r.html | grep -iv 'legislacao/[a-z_-]*\.html' | head -20
       - name: Converter as Resoluções CVM
         run: |
