@@ -74,3 +74,10 @@ def test_arquivos_na_caixa_veja_mais():
     assert meta["url_pdf"].endswith("/anexos/001/resol001.pdf")
     assert meta["url_doc"].endswith("/anexos/001/resol001.doc")
     assert meta["ementa"] == "Ementa."
+
+
+def test_limpar_pdf():
+    from cvm_md.extrair import limpar_pdf
+    cab = "COMISSÃO DE VALORES MOBILIÁRIOS Rua Sete de Setembro, 111"
+    pars = [cab, "Art. 1º Texto.", "1", cab, "Art. 2º Mais texto.", "2", cab, "Art. 3º Fim.", "3"]
+    assert limpar_pdf(pars) == "Art. 1º Texto.\n\nArt. 2º Mais texto.\n\nArt. 3º Fim."

@@ -62,4 +62,14 @@ def pdf_md(dados):
         r = subprocess.run(["pdftotext", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=120)
     texto = r.stdout.decode("utf-8", "replace").replace("\f", "\n\n")
     paragrafos = [" ".join(b.split()) for b in re.split(r"\n\s*\n", texto)]
+    return limpar_pdf(paragrafos)
+
+
+def limpar_pdf(paragrafos):
+    """Tira cabeçalhos e rodapés repetidos em todas as páginas e números de página soltos."""
+    from collections import Counter
+    vezes = Counter(p for p in paragrafos if p)
+    paginas = max(1, sum(1 for p in paragrafos if re.fullmatch(r"\d{1,4}", p or "")))
+    repetidos = {p for p, n in vezes.items() if n >= 3 and n >= paginas * 0.5 and len(p) < 600}
+    paragrafos = [p for p in paragrafos if p and p not in repetidos and not re.fullmatch(r"\d{1,4}", p)]
     return CONTROLE.sub("", "\n\n".join(p for p in paragrafos if p))
