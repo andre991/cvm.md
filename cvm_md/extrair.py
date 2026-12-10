@@ -7,6 +7,8 @@ import tempfile
 import zipfile
 from xml.etree import ElementTree as ET
 
+from .markdown import CONTROLE
+
 W = "{http://schemas.openxmlformats.org/wordprocessingml/2006/main}"
 
 
@@ -48,7 +50,7 @@ def docx_md(dados):
                 linhas = [l + [""] * (n - len(l)) for l in linhas]
                 md = ["| " + " | ".join(linhas[0]) + " |", "|" + "---|" * n] + ["| " + " | ".join(l) + " |" for l in linhas[1:]]
                 saida.append("\n".join(md))
-    return "\n\n".join(saida)
+    return CONTROLE.sub("", "\n\n".join(saida))
 
 
 def pdf_md(dados):
@@ -60,4 +62,4 @@ def pdf_md(dados):
         r = subprocess.run(["pdftotext", "-enc", "UTF-8", f.name, "-"], capture_output=True, timeout=120)
     texto = r.stdout.decode("utf-8", "replace").replace("\f", "\n\n")
     paragrafos = [" ".join(b.split()) for b in re.split(r"\n\s*\n", texto)]
-    return "\n\n".join(p for p in paragrafos if p)
+    return CONTROLE.sub("", "\n\n".join(p for p in paragrafos if p))

@@ -28,9 +28,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: sudo apt-get install -y -q poppler-utils
+      - name: HTML de uma resolução antiga (diagnóstico)
+        run: |
+          curl -sSL -A "cvm.md/0.1" -o r.html "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
+          sed -n '/contentTextoGeral/,/contentVejaMais/p' r.html | grep -v '^\s*$' | head -60
+          grep -oiE 'href="[^"]*(pdf|doc|htm)[^"]*"' r.html | grep -iv 'legislacao/[a-z_-]*\.html' | head -20
       - name: Converter as Resoluções CVM
         run: |
-          python -m cvm_md coletar --tipo resolucao --de 1 --ate 400 --saida dados --parar-apos 5
+          python -m cvm_md coletar --tipo resolucao --de 1 --ate 30 --saida dados --parar-apos 5
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
           echo "--- por ano:"; find dados -name '*.md' | awk -F/ '{print $3}' | sort | uniq -c
           echo "--- origem do texto:"; grep -h "^texto_extraido_de:" -r dados | sort | uniq -c

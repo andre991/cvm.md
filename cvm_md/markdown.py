@@ -86,9 +86,12 @@ class HtmlParaMd(HTMLParser):
         return "\n\n".join(x for x in self.out if x)
 
 
+CONTROLE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f\u200b\ufeff]")
+
+
 def html_md(html):
     p = HtmlParaMd(); p.feed(html or ""); p.close()
-    return p.resultado()
+    return CONTROLE.sub("", p.resultado())
 
 
 def slug(s, n=60):
