@@ -1,0 +1,83 @@
+from pathlib import Path
+from cvm_md import cvm
+from cvm_md.converter import converter_norma
+
+F = Path(__file__).parent / "fixtures"
+URL = "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+
+
+def test_ler_pagina():
+    meta = cvm.ler_pagina((F / "resol250.html").read_text(), URL)
+    assert meta["titulo"] == "Resolução CVM 250"
+    assert meta["data"] == "2026-11-05"
+    assert meta["ementa"] == "Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021."
+    assert meta["data_dou"] == "2026-11-09"
+    assert meta["url_html"] == "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol250.htm"
+    assert meta["url_pdf"].endswith("/anexos/200/resol250.pdf")
+    assert meta["url_consolidada"] == ""
+
+
+def test_converter_com_html_do_word():
+    meta = cvm.ler_pagina((F / "resol250.html").read_text(), URL)
+    texto = cvm.decodificar((F / "resol250.htm").read_bytes())
+    caminho, md = converter_norma("resolucao", 250, meta, texto, URL)
+    assert caminho == "resolucao/2026/resolucao-cvm-250.md"
+    assert 'data_assinatura: "2026-11-05"' in md
+    assert 'data_publicacao_dou: "2026-11-09"' in md
+    assert "**RESOLUÇÃO CVM Nº 250, DE 5 DE NOVEMBRO DE 2026**" in md
+    assert "**Art. 1º** Fica alterado..." in md
+    assert "lixo" not in md and "MsoNormal" not in md
+
+
+def test_url_pagina():
+    assert cvm.url_pagina("resolucao", 7) == "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol007.html"
+    assert cvm.url_pagina("deliberacao", 476) == "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html"
+
+
+def test_datas():
+    assert cvm.data_extenso("RESOLUÇÃO CVM Nº 1, DE 1º DE JANEIRO DE 2021") == "2021-01-01"
+    assert cvm.data_java("Thu Nov 05 18:00:00 BRST 2026") == "2026-11-05"
+
+
+def test_docx_md():
+    import io, zipfile
+    from cvm_md.extrair import docx_md
+    w = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"'
+    xml = (f'<w:document {w}><w:body>'
+           '<w:p><w:r><w:rPr><w:b/></w:rPr><w:t>Art. 1º</w:t></w:r><w:r><w:t xml:space="preserve"> Fica aprovado.</w:t></w:r></w:p>'
+           '<w:tbl><w:tr><w:tc><w:p><w:r><w:t>A</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>B</w:t></w:r></w:p></w:tc></w:tr>'
+           '<w:tr><w:tc><w:p><w:r><w:t>1</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>2</w:t></w:r></w:p></w:tc></w:tr></w:tbl>'
+           '</w:body></w:document>')
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", xml)
+    md = docx_md(buf.getvalue())
+    assert "**Art. 1º** Fica aprovado." in md
+    assert "| A | B |\n|---|---|\n| 1 | 2 |" in md
+
+
+def test_pagina_antiga_com_br():
+    html = ('<article class="contentTextoGeral"><h2>Resolução CVM 1</h2><section><p><b>Thu Aug 06 10:00:00 BRT 2020</b></p>'
+            '<p>Estabelece a nomenclatura de atos.<br />\n<br />\n(Publicada no DOU de 07.08.2020)</p>'
+            '<div class="contentVejaMais"></div></section></article>')
+    meta = cvm.ler_pagina(html, URL)
+    assert meta["ementa"] == "Estabelece a nomenclatura de atos."
+    assert meta["data_dou"] == "2020-08-07"
+
+
+def test_arquivos_na_caixa_veja_mais():
+    html = ('<article class="contentTextoGeral"><h2>Resolução CVM 1</h2><p><b>Thu Aug 06 10:00:00 BRT 2020</b></p>'
+            '<p>Ementa.</p><div class="contentVejaMais"><table><tr><td>'
+            '<a href="/export/sites/cvm/legislacao/resolucoes/anexos/001/resol001.pdf">Resolução CVM 1</a></td>'
+            '<td><a href="/export/sites/cvm/legislacao/resolucoes/anexos/001/resol001.doc">[DOC]</a></td></tr></table></div></article>')
+    meta = cvm.ler_pagina(html, "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html")
+    assert meta["url_pdf"].endswith("/anexos/001/resol001.pdf")
+    assert meta["url_doc"].endswith("/anexos/001/resol001.doc")
+    assert meta["ementa"] == "Ementa."
+
+
+def test_limpar_pdf():
+    from cvm_md.extrair import limpar_pdf
+    cab = "COMISSÃO DE VALORES MOBILIÁRIOS Rua Sete de Setembro, 111"
+    pars = [cab, "Art. 1º Texto.", "1", cab, "Art. 2º Mais texto.", "2", cab, "Art. 3º Fim.", "3"]
+    assert limpar_pdf(pars) == "Art. 1º Texto.\n\nArt. 2º Mais texto.\n\nArt. 3º Fim."
