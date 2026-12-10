@@ -28,7 +28,7 @@ MESES_EN = {m: i + 1 for i, m in enumerate(
     ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])}
 
 
-def get(url, tentativas=4, timeout=60):
+def get(url, tentativas=3, timeout=30):
     """Devolve (status, bytes). 404 devolve (404, b'')."""
     erro = None
     for i in range(tentativas):
@@ -42,6 +42,7 @@ def get(url, tentativas=4, timeout=60):
             erro = e
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             erro = e
+        print(f"  tentativa {i + 1} falhou em {url}: {erro}", flush=True)
         time.sleep(2 ** i * 2)
     raise RuntimeError(f"falha ao acessar {url}: {erro}")
 

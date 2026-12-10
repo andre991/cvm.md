@@ -14,9 +14,11 @@ def coletar(args):
     vazios_seguidos = 0
     for n in range(args.de, args.ate + 1):
         url = cvm.url_pagina(args.tipo, n)
+        t0 = time.time()
         try:
             st, dados = cvm.get(url)
             if st == 404 or not dados:
+                print(f"{args.tipo} {n}: sem página ({time.time() - t0:.1f}s)", flush=True)
                 faltando += 1; vazios_seguidos += 1
                 if vazios_seguidos >= args.parar_apos:
                     print(f"{args.parar_apos} números seguidos sem página; parando em {n}")
@@ -35,6 +37,7 @@ def coletar(args):
             destino.parent.mkdir(parents=True, exist_ok=True)
             destino.write_text(md, encoding="utf-8")
             ok += 1
+            print(f"{args.tipo} {n}: ok ({time.time() - t0:.1f}s, texto {'sim' if texto else 'não'})", flush=True)
         except Exception as e:
             erros += 1
             print(f"ERRO {args.tipo} {n}: {e}", file=sys.stderr)

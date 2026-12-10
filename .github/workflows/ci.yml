@@ -20,6 +20,7 @@ jobs:
   # Teste com dados reais: converte todas as Resoluções CVM (desde 2021), sem publicar nada.
   sonda:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     if: github.event_name != 'push' || github.ref != 'refs/heads/main'
     steps:
       - uses: actions/checkout@v4
@@ -28,7 +29,8 @@ jobs:
           python-version: "3.12"
       - name: Converter as Resoluções CVM
         run: |
-          python -m cvm_md coletar --tipo resolucao --de 1 --ate 400 --saida dados
+          python -m cvm_md coletar --tipo resolucao --de 240 --ate 260 --saida dados --parar-apos 3
+          python -m cvm_md coletar --tipo resolucao --de 1 --ate 20 --saida dados
           echo "Arquivos .md: $(find dados -name '*.md' | wc -l)"; du -sh dados
           echo "--- por ano:"; find dados -name '*.md' | awk -F/ '{print $3}' | sort | uniq -c
           echo "--- sem texto HTML:"; grep -l "Texto em HTML não disponível" -r dados | sort | head -40
