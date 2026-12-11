@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-549"
+id: "cvm:deliberacao:549"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "549"
 titulo: "Deliberação CVM 549"
+data: "2008-09-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a rotatividade dos auditores independentes na prestação de serviços de auditoria independente de demonstrações contábeis para um mesmo cliente, no âmbito do mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli549.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-09-10"
 data_publicacao_dou: "2008-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a rotatividade dos auditores independentes na prestação de serviços de auditoria independente de demonstrações contábeis para um mesmo cliente, no âmbito do mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli549.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli549.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli549consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 549
 

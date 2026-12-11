@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-220"
+id: "cvm:instrucao:220"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "220"
 titulo: "Instrução CVM 220"
+data: "1994-09-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 33/84, que estabelece normas e procedimentos a serem observados nas operações em bolsa de valores e dá outras providências. Revoga as Instruções 107/89, 129/90, 150/91, 163/91 e 166/91. Revoga o inciso XV da Instrução 135/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst220.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-09-15"
 data_publicacao_dou: "1994-09-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 33/84, que estabelece normas e procedimentos a serem observados nas operações em bolsa de valores e dá outras providências. Revoga as Instruções 107/89, 129/90, 150/91, 163/91 e 166/91. Revoga o inciso XV da Instrução 135/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst220.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst220.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 220
 

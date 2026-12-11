@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-398"
+id: "cvm:instrucao:398"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "398"
 titulo: "Instrução CVM 398"
+data: "2003-10-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos Fundos de Financiamento da Indústria Cinematográfica Nacional - FUNCINE."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst398.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-10-28"
 data_publicacao_dou: "2003-11-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos Fundos de Financiamento da Indústria Cinematográfica Nacional - FUNCINE."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst398.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst398.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst398consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 398
 

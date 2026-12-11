@@ -1,17 +1,21 @@
 ---
-id: "instrucao-cvm-426"
+id: "cvm:instrucao:426"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "426"
 titulo: "Instrução CVM 426"
+data: "2005-12-28"
+orgao: "Comissão de Valores Mobiliários"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-12-28"
 data_publicacao_dou: "2005-12-30"
-orgao: "Comissão de Valores Mobiliários"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst426.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst426.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst426consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 426
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-395"
+id: "cvm:instrucao:395"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "395"
 titulo: "Instrução CVM 395"
+data: "2003-09-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta § 11 ao art. 10 da Instrução 387/03, que dispõe sobre normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e bolsas de mercadorias e futuros e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst395.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-09-23"
 data_publicacao_dou: "2003-09-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta § 11 ao art. 10 da Instrução 387/03, que dispõe sobre normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e bolsas de mercadorias e futuros e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst395.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst395.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 395
 

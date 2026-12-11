@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-766"
+id: "cvm:deliberacao:766"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "766"
 titulo: "Deliberação CVM 766"
+data: "2017-04-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, e art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli766.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-04-19"
 data_publicacao_dou: "2017-04-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, e art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli766.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli766.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 766
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-862"
+id: "cvm:deliberacao:862"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "862"
 titulo: "Deliberação CVM 862"
+data: "2020-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga o prazo para apresentação, pelas companhias abertas com exercício social findo em 31 de dezembro de 2019, do formulário de informações trimestrais com vencimento em 14 de agosto de 2020."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli862.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-07-23"
 data_publicacao_dou: "2020-07-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga o prazo para apresentação, pelas companhias abertas com exercício social findo em 31 de dezembro de 2019, do formulário de informações trimestrais com vencimento em 14 de agosto de 2020."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli862.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli862.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 862
 

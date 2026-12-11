@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-153"
+id: "cvm:deliberacao:153"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "153"
 titulo: "Deliberação CVM 153"
+data: "1993-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Chefe do Departamento de Normas da Área Internacional da CVM com o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Conta Coletiva. (Retificada no DOU 10.05.93)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli153.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-03-31"
 data_publicacao_dou: "1993-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Chefe do Departamento de Normas da Área Internacional da CVM com o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Conta Coletiva. (Retificada no DOU 10.05.93)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli153.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli153.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 153
 

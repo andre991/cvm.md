@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-610"
+id: "cvm:deliberacao:610"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "610"
 titulo: "Deliberação CVM 610"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 43 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos pronunciamentos técnicos CPC 15 a 40."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 43 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos pronunciamentos técnicos CPC 15 a 40."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli610.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli610.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 610
 

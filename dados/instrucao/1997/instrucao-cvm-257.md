@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-257"
+id: "cvm:instrucao:257"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "257"
 titulo: "Instrução CVM 257"
+data: "1997-01-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização provisória para a constituição dos fundos regulados pela Instrução 215/94. Altera a Instrução 215/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst257.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-01-13"
 data_publicacao_dou: "1997-01-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização provisória para a constituição dos fundos regulados pela Instrução 215/94. Altera a Instrução 215/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst257.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst257.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 257
 

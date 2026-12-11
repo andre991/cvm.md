@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-595"
+id: "cvm:instrucao:595"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "595"
 titulo: "Instrução CVM 595"
+data: "2018-01-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 400, de 29 de dezembro de 2003, e à Instrução CVM nº 480, de 07 de dezembro de 2009. Revoga a Instrução 286/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst595.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-01-30"
 data_publicacao_dou: "2018-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 400, de 29 de dezembro de 2003, e à Instrução CVM nº 480, de 07 de dezembro de 2009. Revoga a Instrução 286/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst595.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst595.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 595
 

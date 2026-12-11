@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-143"
+id: "cvm:instrucao:143"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "143"
 titulo: "Instrução CVM 143"
+data: "1991-04-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a corretagem de debêntures e nota promissória de que trata a Instrução 134/90, negociadas em Bolsa de Valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst143.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-04-18"
 data_publicacao_dou: "1991-04-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a corretagem de debêntures e nota promissória de que trata a Instrução 134/90, negociadas em Bolsa de Valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst143.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst143.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 143
 

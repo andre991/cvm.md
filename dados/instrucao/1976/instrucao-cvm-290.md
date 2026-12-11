@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-290"
+id: "cvm:instrucao:290"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "290"
 titulo: "Instrução CVM 290"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst290.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "1998-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst290.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst290.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst290consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 290
 

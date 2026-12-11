@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-203"
+id: "cvm:deliberacao:203"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "203"
 titulo: "Deliberação CVM 203"
+data: "1996-10-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 200/96 e determina que a Trikem S/A divulgue fato relevante."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli203.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-10-28"
 data_publicacao_dou: "1996-10-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 200/96 e determina que a Trikem S/A divulgue fato relevante."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli203.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli203.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 203
 

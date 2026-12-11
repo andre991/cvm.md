@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-322"
+id: "cvm:deliberacao:322"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "322"
 titulo: "Deliberação CVM 322"
+data: "1999-11-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre autorização para realização de leilões de precatórios em recinto de Bolsas de Valores, com liquidação pela CBLC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli322.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-11-19"
 data_publicacao_dou: "1999-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre autorização para realização de leilões de precatórios em recinto de Bolsas de Valores, com liquidação pela CBLC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli322.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli322.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 322
 

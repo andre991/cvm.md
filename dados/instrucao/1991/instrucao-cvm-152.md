@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-152"
+id: "cvm:instrucao:152"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "152"
 titulo: "Instrução CVM 152"
+data: "1991-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o § 1º do art. 1º da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções, com valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst152.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-11"
 data_publicacao_dou: "1991-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o § 1º do art. 1º da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções, com valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst152.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst152.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 152
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-557"
+id: "cvm:instrucao:557"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "557"
 titulo: "Instrução CVM 557"
+data: "2015-01-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 426/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst557.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-01-27"
 data_publicacao_dou: "2015-01-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 426/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst557.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst557.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 557
 

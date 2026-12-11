@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-284"
+id: "cvm:instrucao:284"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "284"
 titulo: "Instrução CVM 284"
+data: "1998-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre companhia securitizadora de créditos imobiliários e distribuição pública de Certificados de Recebíveis Imobiliários - CRI."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst284.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-24"
 data_publicacao_dou: "1998-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre companhia securitizadora de créditos imobiliários e distribuição pública de Certificados de Recebíveis Imobiliários - CRI."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst284.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst284.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 284
 

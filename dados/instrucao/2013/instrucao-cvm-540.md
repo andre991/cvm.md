@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-540"
+id: "cvm:instrucao:540"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "540"
 titulo: "Instrução CVM 540"
+data: "2013-11-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta dispositivos à Instrução 391/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst540.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-11-26"
 data_publicacao_dou: "2013-11-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta dispositivos à Instrução 391/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst540.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst540.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 540
 

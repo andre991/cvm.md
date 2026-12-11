@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-138"
+id: "cvm:resolucao:138"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "138"
 titulo: "Resolução CVM 138"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica o Pronunciamento Técnico CPC 12 do Comitê de Pronunciamentos Contábeis – CPC, que trata de ajuste a valor presente."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica o Pronunciamento Técnico CPC 12 do Comitê de Pronunciamentos Contábeis – CPC, que trata de ajuste a valor presente."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol138.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol138.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 138
 

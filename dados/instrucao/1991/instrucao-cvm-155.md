@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-155"
+id: "cvm:instrucao:155"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "155"
 titulo: "Instrução CVM 155"
+data: "1991-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a simplificação dos requisitos exigidos para obtenção de registro de distribuição de notas promissórias e dispensa de registro de companhia aberta."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst155.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-07"
 data_publicacao_dou: "1991-08-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a simplificação dos requisitos exigidos para obtenção de registro de distribuição de notas promissórias e dispensa de registro de companhia aberta."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst155.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst155.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst155consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 155
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-679"
+id: "cvm:deliberacao:679"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "679"
 titulo: "Deliberação CVM 679"
+data: "2012-05-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - MAC'X Corretora de Mercadorias Ltda, Sr. Alexsander da Silva Trovão, Sr. Marcelo do Prado Novaes e Sr. Cristiano Otelinger Esposito."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli679.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-05-22"
 data_publicacao_dou: "2012-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - MAC'X Corretora de Mercadorias Ltda, Sr. Alexsander da Silva Trovão, Sr. Marcelo do Prado Novaes e Sr. Cristiano Otelinger Esposito."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli679.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli679.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 679
 

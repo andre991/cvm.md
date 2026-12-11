@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-502"
+id: "cvm:instrucao:502"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "502"
 titulo: "Instrução CVM 502"
+data: "2011-09-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera os anexos A, B, C e D da Instrução CVM nº 489/11."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst502.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-01"
 data_publicacao_dou: "2011-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera os anexos A, B, C e D da Instrução CVM nº 489/11."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst502.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst502.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 502
 

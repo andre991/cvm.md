@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-145"
+id: "cvm:deliberacao:145"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "145"
 titulo: "Deliberação CVM 145"
-data_assinatura: "1992-05-05"
+data: "1992-05-05"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a estrutura organizacional da CVM. Revoga as Deliberações 132/91; 137/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1992-05-05"
 ementa: "Altera a estrutura organizacional da CVM. Revoga as Deliberações 132/91; 137/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli145.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli145.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 145
 

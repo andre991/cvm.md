@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-284"
+id: "cvm:deliberacao:284"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "284"
 titulo: "Deliberação CVM 284"
+data: "1998-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Suldenveste Assessoria Ltda. não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli284.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-10-15"
 data_publicacao_dou: "1998-10-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Suldenveste Assessoria Ltda. não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli284.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli284.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 284
 

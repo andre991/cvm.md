@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-302"
+id: "cvm:instrucao:302"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "302"
 titulo: "Instrução CVM 302"
+data: "1999-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários. Revoga as Instruções 215/94; 228/94; 233/95; 237/95; 239/95; 254/96; 257/97; 258/97; 264/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst302.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-05"
 data_publicacao_dou: "1999-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários. Revoga as Instruções 215/94; 228/94; 233/95; 237/95; 239/95; 254/96; 257/97; 258/97; 264/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst302.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst302.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst302consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 302
 

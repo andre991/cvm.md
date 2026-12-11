@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-909"
+id: "cvm:deliberacao:909"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "909"
 titulo: "Deliberação CVM 909"
+data: "2026-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-12-04"
 data_publicacao_dou: "2026-12-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli909.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli909site.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 909
 

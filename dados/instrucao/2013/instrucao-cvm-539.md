@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-539"
+id: "cvm:instrucao:539"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "539"
 titulo: "Instrução CVM 539"
+data: "2013-11-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst539.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-11-13"
 data_publicacao_dou: "2013-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst539.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst539.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst539consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 539
 

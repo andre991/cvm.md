@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-76"
+id: "cvm:instrucao:76"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "76"
 titulo: "Instrução CVM 76"
+data: "1988-04-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o prazo para adaptação do Regulamento dos fundos mútuos de ações às normas estabelecidas pelo Regulamento anexo à Resolução CMN 1.280/87 e sobre as condições e prazo para o pagamento e resgate de quotas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-04-20"
 data_publicacao_dou: "1988-05-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o prazo para adaptação do Regulamento dos fundos mútuos de ações às normas estabelecidas pelo Regulamento anexo à Resolução CMN 1.280/87 e sobre as condições e prazo para o pagamento e resgate de quotas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst076.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst076.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 76
 

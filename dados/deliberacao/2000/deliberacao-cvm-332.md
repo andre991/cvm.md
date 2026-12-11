@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-332"
+id: "cvm:deliberacao:332"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "332"
 titulo: "Deliberação CVM 332"
+data: "2000-04-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cancela o leilão de compra de ações ordinárias emitidas por S.A. White Martins."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli332.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-10"
 data_publicacao_dou: "2000-04-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cancela o leilão de compra de ações ordinárias emitidas por S.A. White Martins."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli332.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli332.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 332
 

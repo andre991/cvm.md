@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-223"
+id: "cvm:instrucao:223"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "223"
 titulo: "Instrução CVM 223"
+data: "1994-11-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Emissão de opções não padronizadas (\"WARRANT\")."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst223.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-11-10"
 data_publicacao_dou: "1994-11-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Emissão de opções não padronizadas (\"WARRANT\")."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst223.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst223.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst223consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 223
 

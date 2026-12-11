@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-520"
+id: "cvm:deliberacao:520"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "520"
 titulo: "Deliberação CVM 520"
+data: "2007-05-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a audiência pública e a aceitação pela CVM dos pronunciamentos técnicos emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli520.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-05-15"
 data_publicacao_dou: "2007-05-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a audiência pública e a aceitação pela CVM dos pronunciamentos técnicos emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli520.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli520.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 520
 

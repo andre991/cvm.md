@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-490"
+id: "cvm:instrucao:490"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "490"
 titulo: "Instrução CVM 490"
+data: "2011-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera artigos da Instrução 28/83."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst490.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-01-24"
 data_publicacao_dou: "2011-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera artigos da Instrução 28/83."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst490.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst490.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 490
 

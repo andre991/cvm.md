@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-443"
+id: "cvm:deliberacao:443"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "443"
 titulo: "Deliberação CVM 443"
+data: "2002-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Utilização, por participantes do mercado de valores mobiliários, de pesquisas de opinião pública relativas às eleições ou aos candidatos, para conhecimento público. (Retificada no DOU de 23.07.02)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli443.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-07-16"
 data_publicacao_dou: "2002-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Utilização, por participantes do mercado de valores mobiliários, de pesquisas de opinião pública relativas às eleições ou aos candidatos, para conhecimento público. (Retificada no DOU de 23.07.02)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli443.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli443.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli443consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 443
 

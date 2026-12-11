@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-838"
+id: "cvm:deliberacao:838"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "838"
 titulo: "Deliberação CVM 838"
+data: "2019-12-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação CVM nº 829, de 27 de setembro de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli838.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-12-10"
 data_publicacao_dou: "2019-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação CVM nº 829, de 27 de setembro de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli838.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli838.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 838
 

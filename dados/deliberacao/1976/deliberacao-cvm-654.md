@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-654"
+id: "cvm:deliberacao:654"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "654"
 titulo: "Deliberação CVM 654"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação OCPC 05 do Comitê de Pronunciamentos Contábeis, que trata de Contratos de Concessão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli654.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2010-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação OCPC 05 do Comitê de Pronunciamentos Contábeis, que trata de Contratos de Concessão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli654.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli654.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 654
 

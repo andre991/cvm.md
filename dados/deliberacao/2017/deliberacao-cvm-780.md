@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-780"
+id: "cvm:deliberacao:780"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "780"
 titulo: "Deliberação CVM 780"
+data: "2017-09-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 538, de 05 de março de 2008 e a Deliberação CVM nº 558, de 12 de novembro de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli780.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-09-04"
 data_publicacao_dou: "2017-09-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 538, de 05 de março de 2008 e a Deliberação CVM nº 558, de 12 de novembro de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli780.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli780.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 780
 

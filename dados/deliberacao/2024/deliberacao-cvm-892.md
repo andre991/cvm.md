@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-892"
+id: "cvm:deliberacao:892"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "892"
 titulo: "Deliberação CVM 892"
+data: "2024-05-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa do requisito de sede no Estado do Rio Grande do Sul para os efeitos da Resolução CVM nº 202, de 10 de maio de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli892.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-05-28"
 data_publicacao_dou: "2024-05-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa do requisito de sede no Estado do Rio Grande do Sul para os efeitos da Resolução CVM nº 202, de 10 de maio de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli892.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli892.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 892
 

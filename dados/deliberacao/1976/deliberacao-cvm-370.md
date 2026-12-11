@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-370"
+id: "cvm:deliberacao:370"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "370"
 titulo: "Deliberação CVM 370"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações e outros valores mobiliários do Banco Econômico S.A. - em Liquidação Extrajudicial."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli370.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "2000-12-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações e outros valores mobiliários do Banco Econômico S.A. - em Liquidação Extrajudicial."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli370.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli370.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 370
 

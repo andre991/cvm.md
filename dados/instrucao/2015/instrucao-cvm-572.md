@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-572"
+id: "cvm:instrucao:572"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "572"
 titulo: "Instrução CVM 572"
+data: "2015-11-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 555, de 17 de dezembro de 2014."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst572.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-26"
 data_publicacao_dou: "2015-11-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 555, de 17 de dezembro de 2014."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst572.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst572.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 572
 

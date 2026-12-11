@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-206"
+id: "cvm:resolucao:206"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "206"
 titulo: "Resolução CVM 206"
+data: "2024-07-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol206.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-07-04"
 data_publicacao_dou: "2024-07-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol206.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol206.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 206
 

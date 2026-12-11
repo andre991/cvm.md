@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-861"
+id: "cvm:deliberacao:861"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "861"
 titulo: "Deliberação CVM 861"
+data: "2020-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos para a realização de depoimentos por tele e videoconferência, no âmbito da atuação sancionadora da Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli861.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-07-23"
 data_publicacao_dou: "2020-07-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos para a realização de depoimentos por tele e videoconferência, no âmbito da atuação sancionadora da Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli861.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli861.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 861
 

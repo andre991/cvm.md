@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-160"
+id: "cvm:deliberacao:160"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "160"
 titulo: "Deliberação CVM 160"
-data_assinatura: "1993-10-18"
+data: "1993-10-18"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a delegação de competência ao Superintendente Geral para o parcelamento dos débitos relativos à Taxa de Fiscalização."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli160.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1993-10-18"
 ementa: "Dispõe sobre a delegação de competência ao Superintendente Geral para o parcelamento dos débitos relativos à Taxa de Fiscalização."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli160.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli160.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 160
 

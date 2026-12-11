@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-288"
+id: "cvm:instrucao:288"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "288"
 titulo: "Instrução CVM 288"
+data: "1998-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 174/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst288.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-07"
 data_publicacao_dou: "1998-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 174/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst288.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst288.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 288
 

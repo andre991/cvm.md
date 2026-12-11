@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-197"
+id: "cvm:resolucao:197"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "197"
 titulo: "Resolução CVM 197"
+data: "2023-12-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 24, emitido pelo Comitê de Pronunciamentos Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-12-26"
 data_publicacao_dou: "2023-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 24, emitido pelo Comitê de Pronunciamentos Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol197.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol197.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 197
 

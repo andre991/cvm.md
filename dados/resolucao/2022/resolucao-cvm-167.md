@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-167"
+id: "cvm:resolucao:167"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "167"
 titulo: "Resolução CVM 167"
+data: "2022-09-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 21, de 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol167.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-09-13"
 data_publicacao_dou: "2022-09-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 21, de 25 de fevereiro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol167.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol167.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 167
 

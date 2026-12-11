@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-133"
+id: "cvm:resolucao:133"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "133"
 titulo: "Resolução CVM 133"
+data: "2022-06-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de formador de mercado para valores mobiliários em mercado organizado e revoga a Instrução CVM nº 384, de 17 de março de 2003."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-10"
 data_publicacao_dou: "2022-06-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de formador de mercado para valores mobiliários em mercado organizado e revoga a Instrução CVM nº 384, de 17 de março de 2003."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol133.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol133.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 133
 

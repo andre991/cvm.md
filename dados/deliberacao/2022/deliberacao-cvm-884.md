@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-884"
+id: "cvm:deliberacao:884"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "884"
 titulo: "Deliberação CVM 884"
+data: "2022-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de oferta pública de valor mobiliário com o fim de prevenir situação anormal de mercado."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli884.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-11-30"
 data_publicacao_dou: "2022-12-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de oferta pública de valor mobiliário com o fim de prevenir situação anormal de mercado."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli884.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli884.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 884
 

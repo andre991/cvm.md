@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-29"
+id: "cvm:instrucao:29"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "29"
 titulo: "Instrução CVM 29"
-data_assinatura: "1984-01-13"
+data: "1984-01-13"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cancelamento de ofício de registro de companhia aberta. (Publicada DOU 24.01.84)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1984-01-13"
 ementa: "Dispõe sobre o cancelamento de ofício de registro de companhia aberta. (Publicada DOU 24.01.84)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst029.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst029.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 29
 

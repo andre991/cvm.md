@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-114"
+id: "cvm:instrucao:114"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "114"
 titulo: "Instrução CVM 114"
+data: "1990-03-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de ações. Revoga o art. 2º da Instrução 76/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst114.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-03-30"
 data_publicacao_dou: "1990-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de ações. Revoga o art. 2º da Instrução 76/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst114.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst114.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 114
 

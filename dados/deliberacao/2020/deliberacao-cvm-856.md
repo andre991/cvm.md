@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-856"
+id: "cvm:deliberacao:856"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "856"
 titulo: "Deliberação CVM 856"
+data: "2020-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli856.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-05-05"
 data_publicacao_dou: "2020-05-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli856.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli856.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 856
 

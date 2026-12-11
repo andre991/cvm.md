@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-196"
+id: "cvm:deliberacao:196"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "196"
 titulo: "Deliberação CVM 196"
+data: "1996-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Relações com Investidores e Intermediários, com o fim de baixar Atos Declaratórios de prestação de serviços de valores mobiliários e de agente emissor de certificados e, ainda, cancelar autorizações para funcionamento das sociedades corretoras e distribuidoras de valores mobiliários. Revoga a Deliberação 179/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli196.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-14"
 data_publicacao_dou: "1996-08-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Relações com Investidores e Intermediários, com o fim de baixar Atos Declaratórios de prestação de serviços de valores mobiliários e de agente emissor de certificados e, ainda, cancelar autorizações para funcionamento das sociedades corretoras e distribuidoras de valores mobiliários. Revoga a Deliberação 179/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli196.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli196.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 196
 

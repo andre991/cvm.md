@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-492"
+id: "cvm:deliberacao:492"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "492"
 titulo: "Deliberação CVM 492"
+data: "2005-11-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 477/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-11-11"
 data_publicacao_dou: "2005-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 477/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli492.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli492.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 492
 

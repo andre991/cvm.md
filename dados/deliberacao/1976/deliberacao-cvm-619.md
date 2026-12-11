@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-619"
+id: "cvm:deliberacao:619"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "619"
 titulo: "Deliberação CVM 619"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPC 27, 28, 37 e 43. (Retificada no DOU de 28.12.09) (Retificada no DOU de 15.01.10)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPC 27, 28, 37 e 43. (Retificada no DOU de 28.12.09) (Retificada no DOU de 15.01.10)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli619.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli619.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 619
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-32"
+id: "cvm:resolucao:32"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "32"
 titulo: "Resolução CVM 32"
+data: "2021-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de custódia de valores mobiliários e revoga a Instrução CVM nº 542, de 20 de dezembro de 2013."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol032.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-19"
 data_publicacao_dou: "2021-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de custódia de valores mobiliários e revoga a Instrução CVM nº 542, de 20 de dezembro de 2013."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol032.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol032.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol032consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 32
 

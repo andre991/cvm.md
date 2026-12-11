@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-258"
+id: "cvm:instrucao:258"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "258"
 titulo: "Instrução CVM 258"
+data: "1997-01-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta parágrafo ao art. 1º da Instrução 215/94. Altera a Instrução 215/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst258.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-01-22"
 data_publicacao_dou: "1997-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta parágrafo ao art. 1º da Instrução 215/94. Altera a Instrução 215/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst258.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst258.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 258
 

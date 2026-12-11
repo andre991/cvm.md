@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-464"
+id: "cvm:deliberacao:464"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "464"
 titulo: "Deliberação CVM 464"
+data: "2003-09-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estrutura da CVM. Revoga a Deliberação 462/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-09-16"
 data_publicacao_dou: "2003-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estrutura da CVM. Revoga a Deliberação 462/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli464.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli464.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 464
 

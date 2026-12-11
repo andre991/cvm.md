@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-217"
+id: "cvm:instrucao:217"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "217"
 titulo: "Instrução CVM 217"
+data: "1994-08-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Tabela de corretagem. Revoga a Instrução 198/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst217.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-08-02"
 data_publicacao_dou: "1994-08-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Tabela de corretagem. Revoga a Instrução 198/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst217.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst217.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 217
 

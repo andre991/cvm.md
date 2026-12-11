@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-414"
+id: "cvm:instrucao:414"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "414"
 titulo: "Instrução CVM 414"
+data: "2004-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de companhia aberta para companhias securitizadoras de créditos imobiliários e de oferta pública de distribuição de Certificados de Recebíveis Imobiliários - CRI. Revoga a Instrução 284/98. (Retificada no DOU de 05.01.05)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-12-30"
 data_publicacao_dou: "2004-12-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de companhia aberta para companhias securitizadoras de créditos imobiliários e de oferta pública de distribuição de Certificados de Recebíveis Imobiliários - CRI. Revoga a Instrução 284/98. (Retificada no DOU de 05.01.05)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst414.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst414.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst414consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 414
 

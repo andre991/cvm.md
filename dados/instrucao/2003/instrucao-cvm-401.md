@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-401"
+id: "cvm:instrucao:401"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "401"
 titulo: "Instrução CVM 401"
+data: "2003-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção - CEPAC. (Retificada no DOU de 08.04.04)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-12-29"
 data_publicacao_dou: "2004-01-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção - CEPAC. (Retificada no DOU de 08.04.04)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst401.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst401.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst401consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 401
 

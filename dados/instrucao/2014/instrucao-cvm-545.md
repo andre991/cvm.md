@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-545"
+id: "cvm:instrucao:545"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "545"
 titulo: "Instrução CVM 545"
+data: "2014-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o processo administrativo sancionador de rito sumário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst545.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-01-29"
 data_publicacao_dou: "2014-01-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o processo administrativo sancionador de rito sumário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst545.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst545.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 545
 

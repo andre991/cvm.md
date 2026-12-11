@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-469"
+id: "cvm:instrucao:469"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "469"
 titulo: "Instrução CVM 469"
+data: "2008-05-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aplicação da Lei nº 11.638/07. Altera as Instruções 247/96 e 331/00. ."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst469.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-05-02"
 data_publicacao_dou: "2008-05-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aplicação da Lei nº 11.638/07. Altera as Instruções 247/96 e 331/00. ."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst469.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst469.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst469consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 469
 

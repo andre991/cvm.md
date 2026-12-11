@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-682"
+id: "cvm:deliberacao:682"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "682"
 titulo: "Deliberação CVM 682"
+data: "2012-08-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Aliança Incórpori Incorporação & Planejamento Ltda, Sr. João Paulo Alves da Silva e Sr. Valdomiro Moisés dos Santos."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli682.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-08-23"
 data_publicacao_dou: "2012-08-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Aliança Incórpori Incorporação & Planejamento Ltda, Sr. João Paulo Alves da Silva e Sr. Valdomiro Moisés dos Santos."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli682.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli682.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 682
 

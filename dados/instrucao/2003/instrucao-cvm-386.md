@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-386"
+id: "cvm:instrucao:386"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "386"
 titulo: "Instrução CVM 386"
+data: "2003-03-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a auditoria independente nos fundos de investimento financeiro, fundos de aplicação em quotas de fundos de investimento financeiro e fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst386.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-03-28"
 data_publicacao_dou: "2003-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a auditoria independente nos fundos de investimento financeiro, fundos de aplicação em quotas de fundos de investimento financeiro e fundos de investimento no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst386.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst386.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 386
 

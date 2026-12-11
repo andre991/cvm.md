@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-259"
+id: "cvm:instrucao:259"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "259"
 titulo: "Instrução CVM 259"
+data: "1997-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem observados pelas bolsas de valores no tocante a clubes de investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst259.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-01-24"
 data_publicacao_dou: "1997-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem observados pelas bolsas de valores no tocante a clubes de investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst259.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst259.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 259
 

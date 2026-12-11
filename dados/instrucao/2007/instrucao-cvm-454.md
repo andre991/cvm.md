@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-454"
+id: "cvm:instrucao:454"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "454"
 titulo: "Instrução CVM 454"
+data: "2007-04-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações, revoga dispositivos da Instrução 387/03 e a Deliberação 213/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst454.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-04-30"
 data_publicacao_dou: "2007-05-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações, revoga dispositivos da Instrução 387/03 e a Deliberação 213/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst454.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst454.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 454
 

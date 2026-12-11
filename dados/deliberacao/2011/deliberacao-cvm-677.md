@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-677"
+id: "cvm:deliberacao:677"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "677"
 titulo: "Deliberação CVM 677"
+data: "2011-12-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 01(R1) e a Interpretação Técnica ICPC 17 do Comitê de Pronunciamentos Contábeis, que tratam da contabilização e evidenciação de contratos de concessão. Revoga a Deliberação 611/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli677.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-13"
 data_publicacao_dou: "2011-12-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 01(R1) e a Interpretação Técnica ICPC 17 do Comitê de Pronunciamentos Contábeis, que tratam da contabilização e evidenciação de contratos de concessão. Revoga a Deliberação 611/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli677.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli677.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 677
 

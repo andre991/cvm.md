@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-795"
+id: "cvm:deliberacao:795"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "795"
 titulo: "Deliberação CVM 795"
+data: "2018-07-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de Negociação de Cotas de Fundo de Investimento Imobiliário, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli795.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-07-18"
 data_publicacao_dou: "2018-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de Negociação de Cotas de Fundo de Investimento Imobiliário, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli795.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli795.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 795
 

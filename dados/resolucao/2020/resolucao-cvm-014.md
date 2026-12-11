@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-14"
+id: "cvm:resolucao:14"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "14"
 titulo: "Resolução CVM 14"
+data: "2020-12-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação Técnica CPC 09 – Relato Integrado. ."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol014.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-12-09"
 data_publicacao_dou: "2020-12-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação Técnica CPC 09 – Relato Integrado. ."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol014.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol014.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 14
 

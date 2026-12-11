@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-184"
+id: "cvm:resolucao:184"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "184"
 titulo: "Resolução CVM 184"
+data: "2023-05-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-05-31"
 data_publicacao_dou: "2023-06-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol184.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol184.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 184
 

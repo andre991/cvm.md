@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-225"
+id: "cvm:resolucao:225"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "225"
 titulo: "Resolução CVM 225"
+data: "2024-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece, em caráter experimental, o Cadastro de Acesso de investidores."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-12-27"
 data_publicacao_dou: "2024-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece, em caráter experimental, o Cadastro de Acesso de investidores."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol225.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol225.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 225
 

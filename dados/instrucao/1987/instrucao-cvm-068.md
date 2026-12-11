@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-68"
+id: "cvm:instrucao:68"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "68"
 titulo: "Instrução CVM 68"
+data: "1987-06-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do Fator de Deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-06-29"
 data_publicacao_dou: "1987-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos a serem adotados pelas companhias abertas acerca dos ajustes e da divulgação dos efeitos decorrentes da aplicação do Fator de Deflação estabelecido no Decreto-Lei nº 2.335/87 e alterações posteriores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst068.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst068.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 68
 

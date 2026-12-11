@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-434"
+id: "cvm:deliberacao:434"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "434"
 titulo: "Deliberação CVM 434"
+data: "2002-05-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o item I da Deliberação 397/01 (stop order - exclusão do nome de Maurício Villaça)."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli434.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-07"
 data_publicacao_dou: "2002-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o item I da Deliberação 397/01 (stop order - exclusão do nome de Maurício Villaça)."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli434.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli434.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 434
 

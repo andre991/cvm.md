@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-584"
+id: "cvm:instrucao:584"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "584"
 titulo: "Instrução CVM 584"
+data: "2017-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o programa de distribuição de valores mobiliários e altera e acrescenta dispositivos à Instrução CVM nº 400, de 29 de dezembro de 2003 e à Instrução CVM nº 480, de 7 de dezembro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst584.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-03-22"
 data_publicacao_dou: "2017-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o programa de distribuição de valores mobiliários e altera e acrescenta dispositivos à Instrução CVM nº 400, de 29 de dezembro de 2003 e à Instrução CVM nº 480, de 7 de dezembro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst584.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst584.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 584
 

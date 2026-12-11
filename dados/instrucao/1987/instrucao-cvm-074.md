@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-74"
+id: "cvm:instrucao:74"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "74"
 titulo: "Instrução CVM 74"
+data: "1987-03-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a adequação aos critérios de composição e diversificação da carteira de títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst074.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-03-20"
 data_publicacao_dou: "1988-03-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a adequação aos critérios de composição e diversificação da carteira de títulos e valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst074.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst074.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 74
 

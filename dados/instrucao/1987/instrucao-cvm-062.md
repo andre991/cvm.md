@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-62"
+id: "cvm:instrucao:62"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "62"
 titulo: "Instrução CVM 62"
+data: "1987-03-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera disposições da Instrução nº 56, de 1º de dezembro de 1986, que dispõe sobre Valor Nominal Mínimo e Grupamento de Ações Emitidas por Companhias Abertas, bem como sobre a padronização de certificados de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-03-25"
 data_publicacao_dou: "1987-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera disposições da Instrução nº 56, de 1º de dezembro de 1986, que dispõe sobre Valor Nominal Mínimo e Grupamento de Ações Emitidas por Companhias Abertas, bem como sobre a padronização de certificados de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst062.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst062.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 62
 

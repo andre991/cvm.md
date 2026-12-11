@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-585"
+id: "cvm:deliberacao:585"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "585"
 titulo: "Deliberação CVM 585"
+data: "2009-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Forex Capital Markets."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli585.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-08-11"
 data_publicacao_dou: "2009-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Forex Capital Markets."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli585.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli585.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 585
 

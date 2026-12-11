@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-92"
+id: "cvm:instrucao:92"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "92"
 titulo: "Instrução CVM 92"
+data: "1988-12-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e a fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais e sobre a negociação, em bolsas, dos valores mobiliários de emissão dessas sociedades."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst092.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-12-08"
 data_publicacao_dou: "1988-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro e a fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais e sobre a negociação, em bolsas, dos valores mobiliários de emissão dessas sociedades."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst092.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst092.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 92
 

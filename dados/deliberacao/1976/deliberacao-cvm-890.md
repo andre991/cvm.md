@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-890"
+id: "cvm:deliberacao:890"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "890"
 titulo: "Deliberação CVM 890"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 20, de 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli890.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "2024-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 20, de 25 de fevereiro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli890.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli890.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 890
 

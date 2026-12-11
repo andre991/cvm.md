@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-526"
+id: "cvm:deliberacao:526"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "526"
 titulo: "Deliberação CVM 526"
+data: "2007-09-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Sr. Maurício Antônio Gomes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli526.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-09-18"
 data_publicacao_dou: "2007-09-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Sr. Maurício Antônio Gomes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli526.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli526.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 526
 

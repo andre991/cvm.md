@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-185"
+id: "cvm:deliberacao:185"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "185"
 titulo: "Deliberação CVM 185"
+data: "1995-10-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a concessão de autorização para emissão de ações do BRAZIL FUND INC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli185.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-10-30"
 data_publicacao_dou: "1995-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a concessão de autorização para emissão de ações do BRAZIL FUND INC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli185.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli185.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 185
 

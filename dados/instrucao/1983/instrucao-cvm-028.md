@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-28"
+id: "cvm:instrucao:28"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "28"
 titulo: "Instrução CVM 28"
+data: "1983-11-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca do exercício da função de agente fiduciário dos debenturistas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst028.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1983-11-23"
 data_publicacao_dou: "1983-11-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca do exercício da função de agente fiduciário dos debenturistas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst028.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst028.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst028consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 28
 

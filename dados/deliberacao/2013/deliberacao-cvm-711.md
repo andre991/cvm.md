@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-711"
+id: "cvm:deliberacao:711"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "711"
 titulo: "Deliberação CVM 711"
+data: "2013-05-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - BWM Investments Ltda, Sr. Richard Neville Baumann e Sra. Cristiane Domiciano."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli711.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-05-28"
 data_publicacao_dou: "2013-05-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - BWM Investments Ltda, Sr. Richard Neville Baumann e Sra. Cristiane Domiciano."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli711.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli711.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 711
 

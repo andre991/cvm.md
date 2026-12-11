@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-478"
+id: "cvm:instrucao:478"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "478"
 titulo: "Instrução CVM 478"
+data: "2009-09-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 472/08, que dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst478.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-09-11"
 data_publicacao_dou: "2009-09-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 472/08, que dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst478.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst478.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 478
 

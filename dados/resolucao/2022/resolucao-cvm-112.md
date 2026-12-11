@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-112"
+id: "cvm:resolucao:112"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "112"
 titulo: "Resolução CVM 112"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações consolidadas. (Retificada no DOU de 08.07.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações consolidadas. (Retificada no DOU de 08.07.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol112.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol112.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 112
 

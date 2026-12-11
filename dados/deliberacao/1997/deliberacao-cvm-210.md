@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-210"
+id: "cvm:deliberacao:210"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "210"
 titulo: "Deliberação CVM 210"
+data: "1997-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a forma de apresentação das informações periódicas previstas no art. 16 da Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli210.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-02-13"
 data_publicacao_dou: "1997-02-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a forma de apresentação das informações periódicas previstas no art. 16 da Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli210.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli210.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 210
 

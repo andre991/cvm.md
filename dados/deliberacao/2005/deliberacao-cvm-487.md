@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-487"
+id: "cvm:deliberacao:487"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "487"
 titulo: "Deliberação CVM 487"
+data: "2005-08-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a MDD Publicidade e Marketing Ltda. e seu sócio Wellington de Souza Ribeiro não estão autorizados por esta Autarquia a captar recursos junto aos investidores, com promessa de rentabilidade, para formação de conta coletiva destinada à aplicação no denominado mercado Forex, não estando, ademais, autorizados a prestar serviços de administração de carteira de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-08-30"
 data_publicacao_dou: "2005-09-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a MDD Publicidade e Marketing Ltda. e seu sócio Wellington de Souza Ribeiro não estão autorizados por esta Autarquia a captar recursos junto aos investidores, com promessa de rentabilidade, para formação de conta coletiva destinada à aplicação no denominado mercado Forex, não estando, ademais, autorizados a prestar serviços de administração de carteira de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli487.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli487.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 487
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-486"
+id: "cvm:instrucao:486"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "486"
 titulo: "Instrução CVM 486"
+data: "2010-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta artigo à Instrução 467/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst486.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-11-17"
 data_publicacao_dou: "2010-11-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta artigo à Instrução 467/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst486.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst486.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 486
 

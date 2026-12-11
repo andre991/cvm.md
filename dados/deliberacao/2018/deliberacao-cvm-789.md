@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-789"
+id: "cvm:deliberacao:789"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "789"
 titulo: "Deliberação CVM 789"
+data: "2018-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli789.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-01-24"
 data_publicacao_dou: "2018-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli789.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli789.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 789
 

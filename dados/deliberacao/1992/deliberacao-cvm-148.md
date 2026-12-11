@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-148"
+id: "cvm:deliberacao:148"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "148"
 titulo: "Deliberação CVM 148"
+data: "1992-07-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Diretor de Normas da CVM com o fim de baixar Atos Declaratórios autorizando a constituição de Carteira de Títulos e Valores Mobiliários-Conta Coletiva (no Brasil)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-08"
 data_publicacao_dou: "1992-07-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Diretor de Normas da CVM com o fim de baixar Atos Declaratórios autorizando a constituição de Carteira de Títulos e Valores Mobiliários-Conta Coletiva (no Brasil)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli148.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli148.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 148
 

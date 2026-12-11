@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-70"
+id: "cvm:resolucao:70"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "70"
 titulo: "Resolução CVM 70"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao exercício de direitos previstos na Lei 6.404, de 15 de dezembro de 1976, e revoga as Instruções CVM nº 165, de 11 de dezembro de 1991, nº 282, de 26 de junho de 1998, nº 324, de 19 de janeiro de 2000, e nº 627, de 22 de junho de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol070.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao exercício de direitos previstos na Lei 6.404, de 15 de dezembro de 1976, e revoga as Instruções CVM nº 165, de 11 de dezembro de 1991, nº 282, de 26 de junho de 1998, nº 324, de 19 de janeiro de 2000, e nº 627, de 22 de junho de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol070.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol070.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 70
 

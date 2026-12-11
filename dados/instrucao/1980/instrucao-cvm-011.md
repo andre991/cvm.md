@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-11"
+id: "cvm:instrucao:11"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "11"
 titulo: "Instrução CVM 11"
+data: "1980-05-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst011.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-05-26"
 data_publicacao_dou: "1980-05-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst011.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst011.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 11
 

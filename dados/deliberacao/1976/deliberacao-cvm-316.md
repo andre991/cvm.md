@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-316"
+id: "cvm:deliberacao:316"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "316"
 titulo: "Deliberação CVM 316"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas MCT-Factoring Fomento Mercantil Ltda., MCT-Participação e Assessoria Mercantil Ltda. e Murilo Gonçalves de Oliveira não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli316.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "1999-10-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas MCT-Factoring Fomento Mercantil Ltda., MCT-Participação e Assessoria Mercantil Ltda. e Murilo Gonçalves de Oliveira não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli316.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli316.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 316
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-201"
+id: "cvm:instrucao:201"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "201"
 titulo: "Instrução CVM 201"
+data: "1993-12-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a forma de publicação das demonstrações financeiras prevista na Lei 6.404, de 15.12.76. Revoga o caput do art. 21 da Instrução 191/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst201.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-12-01"
 data_publicacao_dou: "1993-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a forma de publicação das demonstrações financeiras prevista na Lei 6.404, de 15.12.76. Revoga o caput do art. 21 da Instrução 191/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst201.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst201.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 201
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-556"
+id: "cvm:deliberacao:556"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "556"
 titulo: "Deliberação CVM 556"
+data: "2008-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 08 do Comitê de Pronunciamentos Contábeis, que trata dos Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli556.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-11-12"
 data_publicacao_dou: "2008-11-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 08 do Comitê de Pronunciamentos Contábeis, que trata dos Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli556.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli556.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 556
 

@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-101"
+id: "cvm:deliberacao:101"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "101"
 titulo: "Deliberação CVM 101"
-data_assinatura: "1990-12-21"
+data: "1990-12-21"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Gerente da Delegacia Regional de São Paulo para autorizar viagens a serviço."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1990-12-21"
 ementa: "Delega competência ao Gerente da Delegacia Regional de São Paulo para autorizar viagens a serviço."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli101.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli101.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 101
 

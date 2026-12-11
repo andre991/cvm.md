@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-75"
+id: "cvm:resolucao:75"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "75"
 titulo: "Resolução CVM 75"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 37(R1), do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol075.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 37(R1), do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol075.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol075.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 75
 

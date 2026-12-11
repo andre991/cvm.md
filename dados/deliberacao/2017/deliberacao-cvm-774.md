@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-774"
+id: "cvm:deliberacao:774"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "774"
 titulo: "Deliberação CVM 774"
+data: "2017-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para autorizar o estabelecimento de quórum simples para aprovação, em assembleia geral de cotistas de Fundos de Investimento Imobiliário, das matérias em que especifica referentes às adaptações dos seus regulamentos às disposições da Instrução CVM nº 571, de 25 de novembro de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli774.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-06-28"
 data_publicacao_dou: "2017-06-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para autorizar o estabelecimento de quórum simples para aprovação, em assembleia geral de cotistas de Fundos de Investimento Imobiliário, das matérias em que especifica referentes às adaptações dos seus regulamentos às disposições da Instrução CVM nº 571, de 25 de novembro de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli774.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli774.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 774
 

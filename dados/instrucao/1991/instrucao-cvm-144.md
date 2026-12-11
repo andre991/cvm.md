@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-144"
+id: "cvm:instrucao:144"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "144"
 titulo: "Instrução CVM 144"
+data: "1991-04-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a redação do art. 13 da Instrução 120/90 (mercados futuros, a termo e de opções). Revoga a Instrução 137/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst144.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-04-25"
 data_publicacao_dou: "1991-04-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a redação do art. 13 da Instrução 120/90 (mercados futuros, a termo e de opções). Revoga a Instrução 137/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst144.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst144.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 144
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-15"
+id: "cvm:resolucao:15"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "15"
 titulo: "Resolução CVM 15"
+data: "2021-01-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 8, de 14 de outubro de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-01-19"
 data_publicacao_dou: "2021-01-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 8, de 14 de outubro de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol015.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol015.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 15
 

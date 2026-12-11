@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-303"
+id: "cvm:instrucao:303"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "303"
 titulo: "Instrução CVM 303"
+data: "1999-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a composição e diversificação de carteira de fundos de investimento em títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst303.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-05"
 data_publicacao_dou: "1999-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a composição e diversificação de carteira de fundos de investimento em títulos e valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst303.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst303.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst303consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 303
 

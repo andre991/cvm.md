@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-235"
+id: "cvm:resolucao:235"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "235"
 titulo: "Resolução CVM 235"
+data: "2025-11-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 45, de 31 de agosto de 2021, e a Resolução CVM nº 209, de 26 de agosto de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol235.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-11-21"
 data_publicacao_dou: "2025-11-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 45, de 31 de agosto de 2021, e a Resolução CVM nº 209, de 26 de agosto de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol235.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol235.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 235
 

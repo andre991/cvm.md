@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-757"
+id: "cvm:deliberacao:757"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "757"
 titulo: "Deliberação CVM 757"
+data: "2016-11-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários. Revoga as Deliberações 521/07 e 568/09, e as Portarias CVM/PTE Nº s 11/2011 e 88/2013."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli757.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-11-24"
 data_publicacao_dou: "2016-11-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários. Revoga as Deliberações 521/07 e 568/09, e as Portarias CVM/PTE Nº s 11/2011 e 88/2013."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli757.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli757.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli757consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 757
 

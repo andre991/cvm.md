@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-306"
+id: "cvm:instrucao:306"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "306"
 titulo: "Instrução CVM 306"
+data: "1999-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a administração de carteira de valores mobiliários. Revoga as Instruções 82/88; 94/89; 231/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst306.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-05"
 data_publicacao_dou: "1999-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a administração de carteira de valores mobiliários. Revoga as Instruções 82/88; 94/89; 231/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst306.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst306.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst306consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 306
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-36"
+id: "cvm:resolucao:36"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "36"
 titulo: "Resolução CVM 36"
+data: "2021-05-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias e revoga a Instrução CVM nº 402, de 27 de janeiro de 2004."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol036.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-26"
 data_publicacao_dou: "2021-05-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias e revoga a Instrução CVM nº 402, de 27 de janeiro de 2004."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol036.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol036.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 36
 

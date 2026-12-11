@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-553"
+id: "cvm:deliberacao:553"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "553"
 titulo: "Deliberação CVM 553"
+data: "2008-11-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 04 do Comitê de Pronunciamentos Contábeis, que trata de Ativos Intangíveis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli553.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-11-11"
 data_publicacao_dou: "2008-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 04 do Comitê de Pronunciamentos Contábeis, que trata de Ativos Intangíveis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli553.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli553.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 553
 

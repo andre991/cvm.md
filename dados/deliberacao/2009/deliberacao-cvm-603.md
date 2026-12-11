@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-603"
+id: "cvm:deliberacao:603"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "603"
 titulo: "Deliberação CVM 603"
+data: "2009-11-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a apresentação dos Formulários de Informações Trimestrais - ITRs relativos ao exercício de 2010 e sobre a adoção antecipada das normas contábeis que devem vigorar a partir de 2010."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-11-10"
 data_publicacao_dou: "2009-11-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a apresentação dos Formulários de Informações Trimestrais - ITRs relativos ao exercício de 2010 e sobre a adoção antecipada das normas contábeis que devem vigorar a partir de 2010."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli603.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli603.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli603consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 603
 

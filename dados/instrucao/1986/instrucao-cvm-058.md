@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-58"
+id: "cvm:instrucao:58"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "58"
 titulo: "Instrução CVM 58"
+data: "1986-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a contabilização das companhias abertas que exploram a atividade de arrendamento mercantil."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst058.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-12-17"
 data_publicacao_dou: "1986-12-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a contabilização das companhias abertas que exploram a atividade de arrendamento mercantil."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst058.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst058.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 58
 

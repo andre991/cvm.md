@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-216"
+id: "cvm:resolucao:216"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "216"
 titulo: "Resolução CVM 216"
+data: "2024-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 13, de 18 de novembro de 2020, nº 20, de 25 de fevereiro de 2021, Resolução CVM nº 44, de 23 de agosto de 2021, e nº 77, de 29 de março de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol216.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-10-29"
 data_publicacao_dou: "2024-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 13, de 18 de novembro de 2020, nº 20, de 25 de fevereiro de 2021, Resolução CVM nº 44, de 23 de agosto de 2021, e nº 77, de 29 de março de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol216.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol216.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol216consolid.htm"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 216
 

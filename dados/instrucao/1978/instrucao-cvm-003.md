@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-3"
+id: "cvm:instrucao:3"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "3"
 titulo: "Instrução CVM 3"
+data: "1978-08-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cancelamento de registro de que trata o art. 21 da Lei nº 6385/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst003.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1978-08-17"
 data_publicacao_dou: "1978-08-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cancelamento de registro de que trata o art. 21 da Lei nº 6385/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst003.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst003.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 3
 

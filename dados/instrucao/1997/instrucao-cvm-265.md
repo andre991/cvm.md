@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-265"
+id: "cvm:instrucao:265"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "265"
 titulo: "Instrução CVM 265"
-data_assinatura: "1997-07-18"
+data: "1997-07-18"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "(Retificada no DOU de 29.07.97)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst265.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1997-07-18"
 ementa: "(Retificada no DOU de 29.07.97)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst265.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst265.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst265consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 265
 

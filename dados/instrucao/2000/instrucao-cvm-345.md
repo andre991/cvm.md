@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-345"
+id: "cvm:instrucao:345"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "345"
 titulo: "Instrução CVM 345"
+data: "2000-09-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 229/95 e 299/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst345.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-09-04"
 data_publicacao_dou: "2000-09-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 229/95 e 299/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst345.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst345.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 345
 

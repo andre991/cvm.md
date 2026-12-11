@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-120"
+id: "cvm:instrucao:120"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "120"
 titulo: "Instrução CVM 120"
+data: "1990-06-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os mercados futuros, a termo e de opções com valores mobiliários. Revoga a Instrução 104/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst120.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-06-06"
 data_publicacao_dou: "1990-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os mercados futuros, a termo e de opções com valores mobiliários. Revoga a Instrução 104/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst120.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst120.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 120
 

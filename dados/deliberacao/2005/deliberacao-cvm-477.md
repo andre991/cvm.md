@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-477"
+id: "cvm:deliberacao:477"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "477"
 titulo: "Deliberação CVM 477"
+data: "2005-02-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a estrutura organizacional da CVM. Revoga a Deliberação 464/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-02-02"
 data_publicacao_dou: "2005-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a estrutura organizacional da CVM. Revoga a Deliberação 464/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli477.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli477.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 477
 

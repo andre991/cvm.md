@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-170"
+id: "cvm:deliberacao:170"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "170"
 titulo: "Deliberação CVM 170"
+data: "1994-07-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos especiais para elaboração de demonstrações financeiras, pelas companhias abertas, com vistas à adaptação à nova unidade do Sistema Monetário Nacional, instituída pela Lei 8.880/94, e complementada pela MP 542/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli170.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-07-12"
 data_publicacao_dou: "1994-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos especiais para elaboração de demonstrações financeiras, pelas companhias abertas, com vistas à adaptação à nova unidade do Sistema Monetário Nacional, instituída pela Lei 8.880/94, e complementada pela MP 542/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli170.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli170.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 170
 

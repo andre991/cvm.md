@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-228"
+id: "cvm:instrucao:228"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "228"
 titulo: "Instrução CVM 228"
-data_assinatura: "1994-12-23"
+data: "1994-12-23"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 215/94, que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações, fundos de investimento em ações carteira livre e fundos de investimento em quotas de fundo mútuo de investimento em ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst228.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1994-12-23"
 ementa: "Altera a Instrução 215/94, que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações, fundos de investimento em ações carteira livre e fundos de investimento em quotas de fundo mútuo de investimento em ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst228.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst228.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 228
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-786"
+id: "cvm:deliberacao:786"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "786"
 titulo: "Deliberação CVM 786"
+data: "2017-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis, que trata de transação em moeda estrangeira e adiantamento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli786.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-12-20"
 data_publicacao_dou: "2017-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis, que trata de transação em moeda estrangeira e adiantamento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli786.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli786.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 786
 

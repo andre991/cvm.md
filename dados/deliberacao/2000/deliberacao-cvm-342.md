@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-342"
+id: "cvm:deliberacao:342"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "342"
 titulo: "Deliberação CVM 342"
+data: "2000-06-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina a prorrogação de prazo para o exercício do direito de preferência para a subscrição de ações de emissão de Manah S.A. e Fertilizantes Serrana S.A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli342.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-16"
 data_publicacao_dou: "2000-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina a prorrogação de prazo para o exercício do direito de preferência para a subscrição de ações de emissão de Manah S.A. e Fertilizantes Serrana S.A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli342.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli342.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 342
 

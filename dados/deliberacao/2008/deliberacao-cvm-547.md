@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-547"
+id: "cvm:deliberacao:547"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "547"
 titulo: "Deliberação CVM 547"
+data: "2008-08-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 03 do Comitê de Pronunciamentos Contábeis, que trata da Demonstração dos Fluxos de Caixa - DFC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli547.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-08-13"
 data_publicacao_dou: "2008-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 03 do Comitê de Pronunciamentos Contábeis, que trata da Demonstração dos Fluxos de Caixa - DFC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli547.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli547.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli547consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 547
 

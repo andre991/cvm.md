@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-164"
+id: "cvm:resolucao:164"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "164"
 titulo: "Resolução CVM 164"
+data: "2022-08-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instruções CVM nº 465, de 20 de fevereiro de 2008, a Instrução CVM nº 512, de 20 de dezembro de 2011 e a Instrução CVM nº 514, de 27 de dezembro de 2011, como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol164.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-08-09"
 data_publicacao_dou: "2022-08-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instruções CVM nº 465, de 20 de fevereiro de 2008, a Instrução CVM nº 512, de 20 de dezembro de 2011 e a Instrução CVM nº 514, de 27 de dezembro de 2011, como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol164.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol164.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 164
 

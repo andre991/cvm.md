@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-91"
+id: "cvm:resolucao:91"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "91"
 titulo: "Resolução CVM 91"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre efeito das mudanças nas taxas de câmbio e conversão de demonstrações contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol091.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre efeito das mudanças nas taxas de câmbio e conversão de demonstrações contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol091.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol091.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 91
 

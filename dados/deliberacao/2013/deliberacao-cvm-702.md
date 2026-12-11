@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-702"
+id: "cvm:deliberacao:702"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "702"
 titulo: "Deliberação CVM 702"
+data: "2013-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - CR7 Reflorestamento Ltda. e Sr. Christian Robert Rocha."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli702.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-01-24"
 data_publicacao_dou: "2013-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - CR7 Reflorestamento Ltda. e Sr. Christian Robert Rocha."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli702.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli702.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 702
 

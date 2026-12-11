@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-613"
+id: "cvm:instrucao:613"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "613"
 titulo: "Instrução CVM 613"
+data: "2019-08-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 607, de 17 de junho de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst613.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-30"
 data_publicacao_dou: "2019-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 607, de 17 de junho de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst613.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst613.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 613
 

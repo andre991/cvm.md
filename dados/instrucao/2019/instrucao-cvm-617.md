@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-617"
+id: "cvm:instrucao:617"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "617"
 titulo: "Instrução CVM 617"
+data: "2019-09-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-09-04"
 data_publicacao_dou: "2019-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prevenção à lavagem de dinheiro e ao financiamento do terrorismo – PLDFT no âmbito do mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst617.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst617.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 617
 

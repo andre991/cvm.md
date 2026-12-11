@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-636"
+id: "cvm:deliberacao:636"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "636"
 titulo: "Deliberação CVM 636"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 41 do Comitê de Pronunciamentos Contábeis, que trata da determinação e apresentação do resultado por ação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2010-08-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 41 do Comitê de Pronunciamentos Contábeis, que trata da determinação e apresentação do resultado por ação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli636.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli636.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 636
 

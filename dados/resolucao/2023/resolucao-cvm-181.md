@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-181"
+id: "cvm:resolucao:181"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "181"
 titulo: "Resolução CVM 181"
+data: "2023-03-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022. (Retificada no DOU de 31.03.2023 e 04.04.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol181.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-03-28"
 data_publicacao_dou: "2023-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022. (Retificada no DOU de 31.03.2023 e 04.04.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol181.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol181.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 181
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-468"
+id: "cvm:instrucao:468"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "468"
 titulo: "Instrução CVM 468"
+data: "2008-04-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 461/07, que disciplina os mercados regulados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst468.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-04-18"
 data_publicacao_dou: "2008-04-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 461/07, que disciplina os mercados regulados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst468.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst468.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 468
 

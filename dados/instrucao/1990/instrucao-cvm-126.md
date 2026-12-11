@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-126"
+id: "cvm:instrucao:126"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "126"
 titulo: "Instrução CVM 126"
+data: "1990-07-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o art. 11 e parágrafos da Instrução 117/90 (carteira própria das sociedades corretoras). Revoga o art. 15 da Instrução 116/90 (carteira própria sociedades distribuidoras), renumerando os seguintes, e o art. 4º da Instrução 121/90 (formar mercado para ações em bolsas)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst126.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-07-04"
 data_publicacao_dou: "1990-07-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o art. 11 e parágrafos da Instrução 117/90 (carteira própria das sociedades corretoras). Revoga o art. 15 da Instrução 116/90 (carteira própria sociedades distribuidoras), renumerando os seguintes, e o art. 4º da Instrução 121/90 (formar mercado para ações em bolsas)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst126.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst126.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 126
 

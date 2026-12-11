@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-784"
+id: "cvm:deliberacao:784"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "784"
 titulo: "Deliberação CVM 784"
+data: "2017-11-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 483, de 06 de julho de 2010."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli784.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-11-29"
 data_publicacao_dou: "2017-11-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 483, de 06 de julho de 2010."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli784.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli784.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 784
 

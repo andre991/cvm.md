@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-318"
+id: "cvm:deliberacao:318"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "318"
 titulo: "Deliberação CVM 318"
+data: "1999-10-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a realização de oferta pública voluntária de compra de ações da Embraer - Empresa Brasileira de Aeronáutica S.A. em mercado de balcão."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli318.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-10-22"
 data_publicacao_dou: "1999-10-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a realização de oferta pública voluntária de compra de ações da Embraer - Empresa Brasileira de Aeronáutica S.A. em mercado de balcão."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli318.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli318.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 318
 

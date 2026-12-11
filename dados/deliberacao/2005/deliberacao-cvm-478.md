@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-478"
+id: "cvm:deliberacao:478"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "478"
 titulo: "Deliberação CVM 478"
+data: "2005-02-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Proíbe à Embratel Participações S.A. a prática dos atos especificados nesta Deliberação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-02-16"
 data_publicacao_dou: "2005-02-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Proíbe à Embratel Participações S.A. a prática dos atos especificados nesta Deliberação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli478.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli478.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 478
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-737"
+id: "cvm:deliberacao:737"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "737"
 titulo: "Deliberação CVM 737"
+data: "2015-07-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Trade Invest – Investimento e Desenvolvimento S.A., Sr. Sebastião Sussai e Sr. Bernardo Caliento Gonçalves."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli737.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-07-01"
 data_publicacao_dou: "2015-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Trade Invest – Investimento e Desenvolvimento S.A., Sr. Sebastião Sussai e Sr. Bernardo Caliento Gonçalves."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli737.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli737.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 737
 

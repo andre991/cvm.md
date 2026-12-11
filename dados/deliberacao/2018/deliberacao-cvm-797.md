@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-797"
+id: "cvm:deliberacao:797"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "797"
 titulo: "Deliberação CVM 797"
+data: "2018-08-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009 e proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da mesma Instrução."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli797.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-01"
 data_publicacao_dou: "2018-08-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009 e proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da mesma Instrução."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli797.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli797.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 797
 

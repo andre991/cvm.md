@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-694"
+id: "cvm:deliberacao:694"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "694"
 titulo: "Deliberação CVM 694"
+data: "2012-11-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis, que trata de negócios em conjunto. Revoga a Deliberação 666/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli694.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-11-22"
 data_publicacao_dou: "2012-11-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis, que trata de negócios em conjunto. Revoga a Deliberação 666/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli694.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli694.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 694
 

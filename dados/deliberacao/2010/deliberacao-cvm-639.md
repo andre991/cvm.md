@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-639"
+id: "cvm:deliberacao:639"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "639"
 titulo: "Deliberação CVM 639"
+data: "2010-10-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 01(R1) do Comitê de Pronunciamentos Contábeis - CPC sobre redução ao valor recuperável de ativos. Revoga a Deliberação 527/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-10-05"
 data_publicacao_dou: "2010-10-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 01(R1) do Comitê de Pronunciamentos Contábeis - CPC sobre redução ao valor recuperável de ativos. Revoga a Deliberação 527/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli639.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli639.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 639
 

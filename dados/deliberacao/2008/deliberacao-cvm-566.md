@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-566"
+id: "cvm:deliberacao:566"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "566"
 titulo: "Deliberação CVM 566"
+data: "2008-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 14 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento, mensuração e evidenciação de instrumentos financeiros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli566.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-12-17"
 data_publicacao_dou: "2008-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 14 do Comitê de Pronunciamentos Contábeis, que trata do reconhecimento, mensuração e evidenciação de instrumentos financeiros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli566.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli566.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 566
 

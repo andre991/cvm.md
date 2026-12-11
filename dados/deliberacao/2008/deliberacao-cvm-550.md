@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-550"
+id: "cvm:deliberacao:550"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "550"
 titulo: "Deliberação CVM 550"
+data: "2008-10-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a apresentação de informações sobre instrumentos financeiros derivativos em nota explicativa às informações trimestrais - ITR."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli550.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-10-17"
 data_publicacao_dou: "2008-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a apresentação de informações sobre instrumentos financeiros derivativos em nota explicativa às informações trimestrais - ITR."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli550.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli550.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 550
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-115"
+id: "cvm:resolucao:115"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "115"
 titulo: "Resolução CVM 115"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 46 do Comitê de Pronunciamentos Contábeis – CPC, que trata de mensuração do valor justo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 46 do Comitê de Pronunciamentos Contábeis – CPC, que trata de mensuração do valor justo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol115.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol115.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 115
 

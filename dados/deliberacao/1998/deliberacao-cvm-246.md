@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-246"
+id: "cvm:deliberacao:246"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "246"
 titulo: "Deliberação CVM 246"
+data: "1998-03-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento e sociedades seguradoras, da condição prevista no inciso I do art. 6º da Instrução 82/88. Revoga a Deliberação 187/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli246.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-12"
 data_publicacao_dou: "1998-03-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento e sociedades seguradoras, da condição prevista no inciso I do art. 6º da Instrução 82/88. Revoga a Deliberação 187/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli246.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli246.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 246
 

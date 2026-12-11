@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-745"
+id: "cvm:deliberacao:745"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "745"
 titulo: "Deliberação CVM 745"
+data: "2015-12-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta de Oferta de Fundos de Investimento Inexistentes"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli745.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-12-10"
 data_publicacao_dou: "2015-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta de Oferta de Fundos de Investimento Inexistentes"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli745.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli745.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 745
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-524"
+id: "cvm:instrucao:524"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "524"
 titulo: "Instrução CVM 524"
+data: "2012-08-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 409/04 e 522/12."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst524.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-08-06"
 data_publicacao_dou: "2012-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 409/04 e 522/12."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst524.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst524.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 524
 

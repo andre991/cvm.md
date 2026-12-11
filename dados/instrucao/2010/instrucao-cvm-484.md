@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-484"
+id: "cvm:instrucao:484"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "484"
 titulo: "Instrução CVM 484"
+data: "2010-07-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta e altera dispositivos da Instrução CVM 356/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst484.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-07-21"
 data_publicacao_dou: "2010-07-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta e altera dispositivos da Instrução CVM 356/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst484.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst484.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 484
 

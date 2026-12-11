@@ -1,16 +1,20 @@
 ---
-id: "instrucao-cvm-409"
+id: "cvm:instrucao:409"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "409"
 titulo: "Instrução CVM 409"
-data_assinatura: "2004-08-18"
+data: "2004-08-18"
 orgao: "Comissão de Valores Mobiliários"
-revogada: true
+situacao: "revogada"
 url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst409.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2004-08-18"
+revogada: true
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst409.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst409consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 409
 

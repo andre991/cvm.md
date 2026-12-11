@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-1"
+id: "cvm:resolucao:1"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "1"
 titulo: "Resolução CVM 1"
+data: "2020-08-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece a nomenclatura de atos a serem expedidos pela Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-08-06"
 data_publicacao_dou: "2020-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece a nomenclatura de atos a serem expedidos pela Comissão de Valores Mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol001.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol001.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 1
 

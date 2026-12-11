@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-255"
+id: "cvm:instrucao:255"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "255"
 titulo: "Instrução CVM 255"
+data: "1996-10-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários-BDR's com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst255.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-10-31"
 data_publicacao_dou: "1996-11-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários-BDR's com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst255.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst255.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst255consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 255
 

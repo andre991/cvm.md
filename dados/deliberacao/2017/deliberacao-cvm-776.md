@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-776"
+id: "cvm:deliberacao:776"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "776"
 titulo: "Deliberação CVM 776"
+data: "2017-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Regulamenta o Programa de Regularização de Débitos não Tributários - PRD junto à Comissão de Valores Mobiliários - CVM instituído por meio da Medida Provisória nº 780, de 19 de maio de 2017. (Retificada no DOU de 24.07.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli776.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-05-19"
 data_publicacao_dou: "2017-07-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Regulamenta o Programa de Regularização de Débitos não Tributários - PRD junto à Comissão de Valores Mobiliários - CVM instituído por meio da Medida Provisória nº 780, de 19 de maio de 2017. (Retificada no DOU de 24.07.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli776.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli776.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 776
 

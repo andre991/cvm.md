@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-514"
+id: "cvm:instrucao:514"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "514"
 titulo: "Instrução CVM 514"
+data: "2011-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina a divulgação adicional de informações sobre transações com partes relacionadas em notas explicativas às demonstrações financeiras dos fundos de investimento especificados no Anexo da Instrução 438/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst514.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-27"
 data_publicacao_dou: "2011-12-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina a divulgação adicional de informações sobre transações com partes relacionadas em notas explicativas às demonstrações financeiras dos fundos de investimento especificados no Anexo da Instrução 438/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst514.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst514.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 514
 

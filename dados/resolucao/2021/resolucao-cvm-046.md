@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-46"
+id: "cvm:resolucao:46"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "46"
 titulo: "Resolução CVM 46"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a tramitação de processos administrativos não sancionadores no âmbito do Colegiado da Comissão de Valores Mobiliários e revoga as Deliberações CVM nº 463, de 25 de julho de 2003, nº 468, de 7 de julho de 2004, nº 510, de 18 de outubro de 2006, nº 558, de 12 de novembro de 2008, nº 771, de 31 de maio de 2017, nº 780, de 4 de setembro 2017, nº 814, de 3 de abril de 2019, e nº 819, de 25 de junho de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol046.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a tramitação de processos administrativos não sancionadores no âmbito do Colegiado da Comissão de Valores Mobiliários e revoga as Deliberações CVM nº 463, de 25 de julho de 2003, nº 468, de 7 de julho de 2004, nº 510, de 18 de outubro de 2006, nº 558, de 12 de novembro de 2008, nº 771, de 31 de maio de 2017, nº 780, de 4 de setembro 2017, nº 814, de 3 de abril de 2019, e nº 819, de 25 de junho de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol046.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol046.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol046consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 46
 

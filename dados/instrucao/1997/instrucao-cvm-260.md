@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-260"
+id: "cvm:instrucao:260"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "260"
 titulo: "Instrução CVM 260"
+data: "1997-04-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica de obras audiovisuais cinematográficas brasileiras. Revoga as Instruções 208/94; 240/95; 256/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst260.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-04-09"
 data_publicacao_dou: "1997-04-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica de obras audiovisuais cinematográficas brasileiras. Revoga as Instruções 208/94; 240/95; 256/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst260.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst260.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst260consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 260
 

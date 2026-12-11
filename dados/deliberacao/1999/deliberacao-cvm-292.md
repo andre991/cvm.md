@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-292"
+id: "cvm:deliberacao:292"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "292"
 titulo: "Deliberação CVM 292"
+data: "1999-01-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Olimpio Pinto Diniz, não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli292.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-01-18"
 data_publicacao_dou: "1999-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Olimpio Pinto Diniz, não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli292.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli292.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 292
 

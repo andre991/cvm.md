@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-633"
+id: "cvm:deliberacao:633"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "633"
 titulo: "Deliberação CVM 633"
+data: "2010-07-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova exames para a comprovação de qualificação técnica no processo de credenciamento de analistas de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-07-06"
 data_publicacao_dou: "2010-07-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova exames para a comprovação de qualificação técnica no processo de credenciamento de analistas de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli633.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli633.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 633
 

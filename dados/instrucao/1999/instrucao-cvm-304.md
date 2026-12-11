@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-304"
+id: "cvm:instrucao:304"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "304"
 titulo: "Instrução CVM 304"
+data: "1999-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre fundo de investimento em cotas de fundo de investimento em títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst304.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-05"
 data_publicacao_dou: "1999-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre fundo de investimento em cotas de fundo de investimento em títulos e valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst304.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst304.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst304consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 304
 

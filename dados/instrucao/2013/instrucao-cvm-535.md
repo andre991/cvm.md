@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-535"
+id: "cvm:instrucao:535"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "535"
 titulo: "Instrução CVM 535"
+data: "2013-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 391/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst535.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-06-28"
 data_publicacao_dou: "2013-07-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 391/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst535.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst535.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 535
 

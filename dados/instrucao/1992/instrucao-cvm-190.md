@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-190"
+id: "cvm:instrucao:190"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "190"
 titulo: "Instrução CVM 190"
+data: "1992-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a utilização dos valores mobiliários constitutivos das carteiras dos investidores estrangeiros regulamentados pelas Resoluções CMN nºs 1.289/87 e 1.832/91, para margens de posições nos mercados futuros e de opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst190.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-10"
 data_publicacao_dou: "1992-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a utilização dos valores mobiliários constitutivos das carteiras dos investidores estrangeiros regulamentados pelas Resoluções CMN nºs 1.289/87 e 1.832/91, para margens de posições nos mercados futuros e de opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst190.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst190.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 190
 

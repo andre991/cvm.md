@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-127"
+id: "cvm:deliberacao:127"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "127"
 titulo: "Deliberação CVM 127"
+data: "1991-07-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a correção monetária das informações trimestrais com base no mês de junho/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-29"
 data_publicacao_dou: "1991-07-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a correção monetária das informações trimestrais com base no mês de junho/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli127.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli127.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 127
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-243"
+id: "cvm:instrucao:243"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "243"
 titulo: "Instrução CVM 243"
+data: "1996-03-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina o funcionamento do mercado de balcão organizado. Altera as Instruções 93/88 e 196/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst243.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-03-01"
 data_publicacao_dou: "1996-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina o funcionamento do mercado de balcão organizado. Altera as Instruções 93/88 e 196/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst243.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst243.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst243consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 243
 

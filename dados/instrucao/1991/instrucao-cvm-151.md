@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-151"
+id: "cvm:instrucao:151"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "151"
 titulo: "Instrução CVM 151"
+data: "1991-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o inciso I do art. 40 da Instrução 148/91 (fundos mútuos de investimento em ações)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst151.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-10"
 data_publicacao_dou: "1991-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o inciso I do art. 40 da Instrução 148/91 (fundos mútuos de investimento em ações)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst151.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst151.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 151
 

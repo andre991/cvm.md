@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-149"
+id: "cvm:instrucao:149"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "149"
 titulo: "Instrução CVM 149"
+data: "1991-07-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os fundos setoriais de investimento em ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst149.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-03"
 data_publicacao_dou: "1991-07-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os fundos setoriais de investimento em ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst149.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst149.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 149
 

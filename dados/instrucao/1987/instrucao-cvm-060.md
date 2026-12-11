@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-60"
+id: "cvm:instrucao:60"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "60"
 titulo: "Instrução CVM 60"
+data: "1987-01-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão, consolidando as Instruções 32/84, 39/84 e 41/85 e aprova os formulários anexos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst060.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-01-14"
 data_publicacao_dou: "1987-01-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão, consolidando as Instruções 32/84, 39/84 e 41/85 e aprova os formulários anexos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst060.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst060.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 60
 

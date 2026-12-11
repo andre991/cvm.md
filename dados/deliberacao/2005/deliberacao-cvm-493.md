@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-493"
+id: "cvm:deliberacao:493"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "493"
 titulo: "Deliberação CVM 493"
+data: "2005-11-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marcos Lenzi não se encontra habilitado a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-11-29"
 data_publicacao_dou: "2005-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marcos Lenzi não se encontra habilitado a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli493.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli493.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 493
 

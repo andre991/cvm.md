@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-154"
+id: "cvm:deliberacao:154"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "154"
 titulo: "Deliberação CVM 154"
+data: "1993-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Concede os registros de que tratam os artigos 19 e 21 da Lei 6.385/76 à YPF Sociedade Anônima."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli154.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-06-28"
 data_publicacao_dou: "1993-06-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Concede os registros de que tratam os artigos 19 e 21 da Lei 6.385/76 à YPF Sociedade Anônima."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli154.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli154.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 154
 

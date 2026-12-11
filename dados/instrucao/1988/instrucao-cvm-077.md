@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-77"
+id: "cvm:instrucao:77"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "77"
 titulo: "Instrução CVM 77"
+data: "1988-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os mercados futuros. Revoga o art. 8º da Instrução 36/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-05-11"
 data_publicacao_dou: "1988-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os mercados futuros. Revoga o art. 8º da Instrução 36/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst077.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst077.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 77
 

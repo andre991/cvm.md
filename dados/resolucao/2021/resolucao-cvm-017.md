@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-17"
+id: "cvm:resolucao:17"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "17"
 titulo: "Resolução CVM 17"
+data: "2021-02-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol017.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-09"
 data_publicacao_dou: "2021-02-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o exercício da função de agente fiduciário e revoga a Instrução CVM nº 583, de 20 de dezembro de 2016."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol017.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol017.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol017consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 17
 

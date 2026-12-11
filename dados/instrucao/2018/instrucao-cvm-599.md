@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-599"
+id: "cvm:instrucao:599"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "599"
 titulo: "Instrução CVM 599"
+data: "2018-07-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 510, de 29 de novembro de 2011, a Instrução CVM nº 542, de 20 de dezembro de 2013, e a Instrução CVM nº 543, de 20 de dezembro de 2013."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst599.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-07-27"
 data_publicacao_dou: "2018-07-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 510, de 29 de novembro de 2011, a Instrução CVM nº 542, de 20 de dezembro de 2013, e a Instrução CVM nº 543, de 20 de dezembro de 2013."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst599.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst599.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 599
 

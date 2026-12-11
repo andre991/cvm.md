@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-273"
+id: "cvm:instrucao:273"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "273"
 titulo: "Instrução CVM 273"
+data: "1998-03-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre multa cominatória."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst273.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-12"
 data_publicacao_dou: "1998-03-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre multa cominatória."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst273.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst273.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 273
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-809"
+id: "cvm:deliberacao:809"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "809"
 titulo: "Deliberação CVM 809"
+data: "2019-02-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece dispensa com relação ao período de vedação previsto nas ofertas públicas de distribuição de valores mobiliários registradas e estabelece temporariamente a possibilidade de análise reservada de pedidos de registros de ofertas públicas de distribuição de ações e de emissores de valores mobiliários admitidos à negociação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli809.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-02-19"
 data_publicacao_dou: "2019-02-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece dispensa com relação ao período de vedação previsto nas ofertas públicas de distribuição de valores mobiliários registradas e estabelece temporariamente a possibilidade de análise reservada de pedidos de registros de ofertas públicas de distribuição de ações e de emissores de valores mobiliários admitidos à negociação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli809.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli809.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 809
 

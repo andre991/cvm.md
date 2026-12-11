@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-337"
+id: "cvm:instrucao:337"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "337"
 titulo: "Instrução CVM 337"
+data: "2000-05-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst337.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-05-15"
 data_publicacao_dou: "2000-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst337.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst337.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 337
 

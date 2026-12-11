@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-115"
+id: "cvm:deliberacao:115"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "115"
 titulo: "Deliberação CVM 115"
-data_assinatura: "1991-04-24"
+data: "1991-04-24"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Transfere para a GMC as funções inerentes à administração do registro de auditores independentes. Delega competência ao SMI para o fim de baixar Atos Declaratórios. Mantém na SNC as demais atividades de acompanhamento de desempenho dos auditores independentes. Revoga a Deliberação 33/86."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-04-24"
 ementa: "Transfere para a GMC as funções inerentes à administração do registro de auditores independentes. Delega competência ao SMI para o fim de baixar Atos Declaratórios. Mantém na SNC as demais atividades de acompanhamento de desempenho dos auditores independentes. Revoga a Deliberação 33/86."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli115.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli115.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 115
 

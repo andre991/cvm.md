@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-872"
+id: "cvm:deliberacao:872"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "872"
 titulo: "Deliberação CVM 872"
+data: "2021-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos com o fim de prevenir situação anormal de mercado."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli872.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-04-27"
 data_publicacao_dou: "2021-04-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de oferta pública de valor mobiliário distribuída com esforços restritos com o fim de prevenir situação anormal de mercado."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli872.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli872.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 872
 

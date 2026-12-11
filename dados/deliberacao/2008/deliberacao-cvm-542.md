@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-542"
+id: "cvm:deliberacao:542"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "542"
 titulo: "Deliberação CVM 542"
+data: "2008-07-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a adoção de procedimentos preventivos e orientadores no âmbito da atividade fiscalizadora da Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli542.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-07-09"
 data_publicacao_dou: "2008-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a adoção de procedimentos preventivos e orientadores no âmbito da atividade fiscalizadora da Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli542.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli542.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 542
 

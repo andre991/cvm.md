@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-408"
+id: "cvm:deliberacao:408"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "408"
 titulo: "Deliberação CVM 408"
+data: "2001-10-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que o Jorge Conceição da Silva não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli408.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-10-23"
 data_publicacao_dou: "2001-10-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que o Jorge Conceição da Silva não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli408.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli408.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 408
 

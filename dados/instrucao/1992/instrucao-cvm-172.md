@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-172"
+id: "cvm:instrucao:172"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "172"
 titulo: "Instrução CVM 172"
+data: "1992-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de investimento em ações constituídos sob a forma de condomínio aberto. Revoga a Instrução 114/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst172.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-23"
 data_publicacao_dou: "1992-01-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o prazo para pagamento dos resgates de quotas dos fundos mútuos de investimento em ações constituídos sob a forma de condomínio aberto. Revoga a Instrução 114/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst172.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst172.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 172
 

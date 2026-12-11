@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-177"
+id: "cvm:deliberacao:177"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "177"
 titulo: "Deliberação CVM 177"
+data: "1995-02-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao SIN para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de títulos e valores mobiliários - conta coletiva - na forma prevista no Regulamento Anexo IV à Resolução 1.289/87. Revoga a Deliberação 156/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli177.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-08"
 data_publicacao_dou: "1995-02-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao SIN para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de títulos e valores mobiliários - conta coletiva - na forma prevista no Regulamento Anexo IV à Resolução 1.289/87. Revoga a Deliberação 156/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli177.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli177.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 177
 

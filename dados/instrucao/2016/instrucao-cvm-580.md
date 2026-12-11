@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-580"
+id: "cvm:instrucao:580"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "580"
 titulo: "Instrução CVM 580"
+data: "2016-09-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 472, de 31 de outubro de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst580.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-09-15"
 data_publicacao_dou: "2016-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 472, de 31 de outubro de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst580.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst580.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 580
 

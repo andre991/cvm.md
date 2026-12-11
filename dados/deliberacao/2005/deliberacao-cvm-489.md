@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-489"
+id: "cvm:deliberacao:489"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "489"
 titulo: "Deliberação CVM 489"
+data: "2005-10-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento do IBRACON NPC nº 22 sobre Provisões, Passivos, Contingências Passivas e Contingências Ativas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-10-03"
 data_publicacao_dou: "2005-10-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento do IBRACON NPC nº 22 sobre Provisões, Passivos, Contingências Passivas e Contingências Ativas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli489.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli489.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 489
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-246"
+id: "cvm:resolucao:246"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "246"
 titulo: "Resolução CVM 246"
+data: "2026-07-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol246.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-07-30"
 data_publicacao_dou: "2026-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol246.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol246.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 246
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-141"
+id: "cvm:deliberacao:141"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "141"
 titulo: "Deliberação CVM 141"
+data: "1992-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações especiais em Bolsa, precedidas de captação de ordens pulverizadas através de agências bancárias do país."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-23"
 data_publicacao_dou: "1992-01-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações especiais em Bolsa, precedidas de captação de ordens pulverizadas através de agências bancárias do país."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli141.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli141.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 141
 

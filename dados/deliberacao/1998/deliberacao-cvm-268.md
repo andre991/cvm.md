@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-268"
+id: "cvm:deliberacao:268"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "268"
 titulo: "Deliberação CVM 268"
+data: "1998-07-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas CEPAR Consultoria Empreendimentos e Participações Ltda., Eldorado Sociedade Brasileira dos Passivos Trabalhistas Ltda., Carlos Alberto da Silva Barcelos, Elizabeth de Moura, Jorge Virgílio, Jorge Felisberto, Antonio Eduardo Gomes de Mello, Norma Belém de Mattos, João Rocha Netto e Virgílio Maurício Quintanilha Filho, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli268.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-31"
 data_publicacao_dou: "1998-08-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que as empresas CEPAR Consultoria Empreendimentos e Participações Ltda., Eldorado Sociedade Brasileira dos Passivos Trabalhistas Ltda., Carlos Alberto da Silva Barcelos, Elizabeth de Moura, Jorge Virgílio, Jorge Felisberto, Antonio Eduardo Gomes de Mello, Norma Belém de Mattos, João Rocha Netto e Virgílio Maurício Quintanilha Filho, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli268.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli268.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 268
 

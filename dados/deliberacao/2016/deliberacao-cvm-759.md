@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-759"
+id: "cvm:deliberacao:759"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "759"
 titulo: "Deliberação CVM 759"
+data: "2016-12-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 390, de 8 de maio de 2001."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli759.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-16"
 data_publicacao_dou: "2016-12-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 390, de 8 de maio de 2001."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli759.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli759.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 759
 

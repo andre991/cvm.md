@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-64"
+id: "cvm:instrucao:64"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "64"
 titulo: "Instrução CVM 64"
+data: "1987-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Contábeis Complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst064.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-05-19"
 data_publicacao_dou: "1987-05-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Contábeis Complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst064.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst064.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 64
 

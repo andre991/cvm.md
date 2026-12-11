@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-68"
+id: "cvm:resolucao:68"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "68"
 titulo: "Resolução CVM 68"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras, e revoga a Deliberação CVM nº 659, de 24 de fevereiro de 2011."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol068.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras, e revoga a Deliberação CVM nº 659, de 24 de fevereiro de 2011."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol068.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol068.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 68
 

@@ -1,17 +1,21 @@
 ---
-id: "deliberacao-cvm-734"
+id: "cvm:deliberacao:734"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "734"
 titulo: "Deliberação CVM 734"
+data: "2015-03-17"
+orgao: "Comissão de Valores Mobiliários"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli734.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-03-17"
 data_publicacao_dou: "2015-03-19"
-orgao: "Comissão de Valores Mobiliários"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli734.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli734.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli734consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 734
 

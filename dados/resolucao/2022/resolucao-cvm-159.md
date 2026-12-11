@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-159"
+id: "cvm:resolucao:159"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "159"
 titulo: "Resolução CVM 159"
+data: "2022-07-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021, e a Resolução CVM nº 47, de 31 de agosto de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol159.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-07-08"
 data_publicacao_dou: "2022-07-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021, e a Resolução CVM nº 47, de 31 de agosto de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol159.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol159.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 159
 

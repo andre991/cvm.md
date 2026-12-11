@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-147"
+id: "cvm:resolucao:147"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "147"
 titulo: "Resolução CVM 147"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Interpretação Técnica ICPC 20 do Comitê de Pronunciamentos Contábeis – CPC, que trata de limite de ativo de benefício definido, requisitos de custeio ( funding) mínimo e sua interação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Interpretação Técnica ICPC 20 do Comitê de Pronunciamentos Contábeis – CPC, que trata de limite de ativo de benefício definido, requisitos de custeio ( funding) mínimo e sua interação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol147.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol147.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 147
 

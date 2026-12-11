@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-11"
+id: "cvm:resolucao:11"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "11"
 titulo: "Resolução CVM 11"
+data: "2020-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento, a divulgação de informações e a distribuição de cotas dos Clubes de Investimento."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol011.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-11-18"
 data_publicacao_dou: "2020-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento, a divulgação de informações e a distribuição de cotas dos Clubes de Investimento."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol011.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol011.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol011consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 11
 

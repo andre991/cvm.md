@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-81"
+id: "cvm:resolucao:81"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "81"
 titulo: "Resolução CVM 81"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre assembleias de acionistas, debenturistas e de titulares de notas promissórias e notas comerciais. e retificada no DOU de 11.08.2022, 06.01.2023 e 30.04.2024)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol081.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre assembleias de acionistas, debenturistas e de titulares de notas promissórias e notas comerciais. e retificada no DOU de 11.08.2022, 06.01.2023 e 30.04.2024)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol081.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol081.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol081consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 81
 

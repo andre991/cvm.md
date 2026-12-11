@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-238"
+id: "cvm:deliberacao:238"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "238"
 titulo: "Deliberação CVM 238"
+data: "1998-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Requisita informações às sociedades a que se refere a Instrução 270/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli238.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-01-23"
 data_publicacao_dou: "1998-01-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Requisita informações às sociedades a que se refere a Instrução 270/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli238.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli238.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 238
 

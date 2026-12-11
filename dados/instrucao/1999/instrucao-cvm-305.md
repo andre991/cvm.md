@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-305"
+id: "cvm:instrucao:305"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "305"
 titulo: "Instrução CVM 305"
+data: "1999-05-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as demonstrações contábeis dos fundos de investimento em títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst305.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-05"
 data_publicacao_dou: "1999-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as demonstrações contábeis dos fundos de investimento em títulos e valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst305.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst305.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst305consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 305
 

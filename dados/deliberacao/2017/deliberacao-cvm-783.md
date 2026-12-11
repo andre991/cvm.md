@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-783"
+id: "cvm:deliberacao:783"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "783"
 titulo: "Deliberação CVM 783"
+data: "2017-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de consultores de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli783.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-11-17"
 data_publicacao_dou: "2017-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de consultores de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli783.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli783.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 783
 

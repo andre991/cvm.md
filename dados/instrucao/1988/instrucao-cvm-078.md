@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-78"
+id: "cvm:instrucao:78"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "78"
 titulo: "Instrução CVM 78"
+data: "1988-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre fundos de conversão de capital estrangeiro para investimento nas áreas incentivadas previstas no art. 2º da Resolução CMN 1.460/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-05-11"
 data_publicacao_dou: "1988-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre fundos de conversão de capital estrangeiro para investimento nas áreas incentivadas previstas no art. 2º da Resolução CMN 1.460/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst078.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst078.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 78
 

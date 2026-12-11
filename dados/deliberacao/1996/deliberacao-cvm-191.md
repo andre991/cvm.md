@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-191"
+id: "cvm:deliberacao:191"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "191"
 titulo: "Deliberação CVM 191"
+data: "1996-05-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem observados pelas instituições administradoras de Fundos Mútuos de Ações que incorporaram os antigos Fundos de Investimento Incentivados do Decreto-Lei 157/67."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli191.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-05-16"
 data_publicacao_dou: "1996-05-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem observados pelas instituições administradoras de Fundos Mútuos de Ações que incorporaram os antigos Fundos de Investimento Incentivados do Decreto-Lei 157/67."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli191.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli191.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 191
 

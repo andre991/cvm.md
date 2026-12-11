@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-420"
+id: "cvm:deliberacao:420"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "420"
 titulo: "Deliberação CVM 420"
+data: "2002-01-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa A. S. Froes Participações Empresariais Ltda. e Antonio da Silva Froes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. Alertar também sobre o fato de que o Antonio da Silva Froes teve cassada a autorização para o exercício da atividade de agente autônomo de investimento no julgamento do IA CVM 16/96, em 16.07.98."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli420.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-01-02"
 data_publicacao_dou: "2002-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa A. S. Froes Participações Empresariais Ltda. e Antonio da Silva Froes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. Alertar também sobre o fato de que o Antonio da Silva Froes teve cassada a autorização para o exercício da atividade de agente autônomo de investimento no julgamento do IA CVM 16/96, em 16.07.98."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli420.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli420.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 420
 

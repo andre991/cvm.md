@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-433"
+id: "cvm:deliberacao:433"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "433"
 titulo: "Deliberação CVM 433"
+data: "2002-04-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que José Miguel Celestino e Meyre Cristine Ferreira da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli433.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-04-30"
 data_publicacao_dou: "2002-05-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que José Miguel Celestino e Meyre Cristine Ferreira da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli433.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli433.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 433
 

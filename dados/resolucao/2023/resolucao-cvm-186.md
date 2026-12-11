@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-186"
+id: "cvm:resolucao:186"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "186"
 titulo: "Resolução CVM 186"
+data: "2023-07-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021. (Retificada no DOU de 21.07.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-07-14"
 data_publicacao_dou: "2023-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021. (Retificada no DOU de 21.07.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol186.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol186.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 186
 

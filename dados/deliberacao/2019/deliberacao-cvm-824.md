@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-824"
+id: "cvm:deliberacao:824"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "824"
 titulo: "Deliberação CVM 824"
+data: "2019-08-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga o item II da Deliberação CVM nº 443, de 16 de julho de 2002."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli824.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-06"
 data_publicacao_dou: "2019-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga o item II da Deliberação CVM nº 443, de 16 de julho de 2002."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli824.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli824.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 824
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-248"
+id: "cvm:resolucao:248"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "248"
 titulo: "Resolução CVM 248"
+data: "2026-10-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 67, de 10 de março de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol248.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-10-13"
 data_publicacao_dou: "2026-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 67, de 10 de março de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol248.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol248.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 248
 

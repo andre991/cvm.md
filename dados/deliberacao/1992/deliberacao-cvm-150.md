@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-150"
+id: "cvm:deliberacao:150"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "150"
 titulo: "Deliberação CVM 150"
+data: "1992-08-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a International Finance Corporation (IFC) a atuar como instituição integrante do sistema de distribuição de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-08-12"
 data_publicacao_dou: "1992-08-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a International Finance Corporation (IFC) a atuar como instituição integrante do sistema de distribuição de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli150.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli150.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 150
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-108"
+id: "cvm:instrucao:108"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "108"
 titulo: "Instrução CVM 108"
+data: "1989-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para a elaboração e publicação de demonstrações contábeis complementares em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. Revoga a Instrução 101/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst108.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-12-04"
 data_publicacao_dou: "1989-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para a elaboração e publicação de demonstrações contábeis complementares em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. Revoga a Instrução 101/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst108.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst108.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 108
 

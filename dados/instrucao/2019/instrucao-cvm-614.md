@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-614"
+id: "cvm:instrucao:614"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "614"
 titulo: "Instrução CVM 614"
+data: "2019-09-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 481, de 17 de dezembro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst614.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-09-03"
 data_publicacao_dou: "2019-09-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 481, de 17 de dezembro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst614.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst614.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 614
 

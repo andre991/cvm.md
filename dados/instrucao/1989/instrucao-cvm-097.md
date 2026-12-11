@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-97"
+id: "cvm:instrucao:97"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "97"
 titulo: "Instrução CVM 97"
+data: "1989-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "ALTERA dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-04-27"
 data_publicacao_dou: "1989-05-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "ALTERA dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst097.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst097.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 97
 

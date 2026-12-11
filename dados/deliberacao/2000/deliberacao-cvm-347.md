@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-347"
+id: "cvm:deliberacao:347"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "347"
 titulo: "Deliberação CVM 347"
+data: "2000-06-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Mauro Ramos dos Santos, Agente Autônomo de Investimento, não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli347.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-30"
 data_publicacao_dou: "2000-07-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Mauro Ramos dos Santos, Agente Autônomo de Investimento, não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli347.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli347.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 347
 

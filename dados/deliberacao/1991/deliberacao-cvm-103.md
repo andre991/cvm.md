@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-103"
+id: "cvm:deliberacao:103"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "103"
 titulo: "Deliberação CVM 103"
+data: "1991-01-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Transfere para Brasília-DF, a partir de 09.01.91, os componentes organizacionais que menciona."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-01-04"
 data_publicacao_dou: "1991-01-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Transfere para Brasília-DF, a partir de 09.01.91, os componentes organizacionais que menciona."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli103.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli103.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 103
 

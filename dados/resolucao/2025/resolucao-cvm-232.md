@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-232"
+id: "cvm:resolucao:232"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "232"
 titulo: "Resolução CVM 232"
+data: "2025-07-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as regras aplicáveis ao regime de Facilitação do Acesso a Capital e de Incentivos a Listagens – FÁCIL no âmbito do mercado de capitais."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-07-03"
 data_publicacao_dou: "2025-07-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as regras aplicáveis ao regime de Facilitação do Acesso a Capital e de Incentivos a Listagens – FÁCIL no âmbito do mercado de capitais."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol232.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol232.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol232consolid.htm"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 232
 

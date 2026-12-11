@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-710"
+id: "cvm:deliberacao:710"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "710"
 titulo: "Deliberação CVM 710"
+data: "2013-05-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos do acesso à informação previsto na lei nº 12.527/11, regulamentada pelo Decreto nº 7.724/12, no âmbito da CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli710.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-05-28"
 data_publicacao_dou: "2013-05-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos do acesso à informação previsto na lei nº 12.527/11, regulamentada pelo Decreto nº 7.724/12, no âmbito da CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli710.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli710.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 710
 

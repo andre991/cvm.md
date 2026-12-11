@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-510"
+id: "cvm:instrucao:510"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "510"
 titulo: "Instrução CVM 510"
+data: "2011-12-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários. Revoga o parágrafo único do art. 32 e o § 3º do art. 39 da Instrução 356/01; o § 2º do art. 44 e o § 3º do art. 55 da Instrução 399/03; e o § 2º do art. 1º e o art. 5º da Instrução 424/05. Altera o artigo 12 da Instrução 306/99. (Ree 03.05.12, em virtude da inclusão de participante)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst510.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-05"
 data_publicacao_dou: "2011-12-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários. Revoga o parágrafo único do art. 32 e o § 3º do art. 39 da Instrução 356/01; o § 2º do art. 44 e o § 3º do art. 55 da Instrução 399/03; e o § 2º do art. 1º e o art. 5º da Instrução 424/05. Altera o artigo 12 da Instrução 306/99. (Ree 03.05.12, em virtude da inclusão de participante)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst510.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst510.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst510consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 510
 

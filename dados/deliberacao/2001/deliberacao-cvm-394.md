@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-394"
+id: "cvm:deliberacao:394"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "394"
 titulo: "Deliberação CVM 394"
+data: "2001-06-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Teleações - Compra e Venda de Telefones Ltda. e suas sócias Maria das Neves Santos e Silistra dos Santos Mendes não estão autorizadas, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli394.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-06-12"
 data_publicacao_dou: "2001-06-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Teleações - Compra e Venda de Telefones Ltda. e suas sócias Maria das Neves Santos e Silistra dos Santos Mendes não estão autorizadas, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli394.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli394.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 394
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-588"
+id: "cvm:instrucao:588"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "588"
 titulo: "Instrução CVM 588"
+data: "2017-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo, e altera dispositivos da Instrução CVM nº 400, de 29 de dezembro de 2003, da Instrução CVM nº 480, de 7 de dezembro de 2009, da Instrução CVM nº 510, de 5 de dezembro de 2011, e da Instrução CVM nº 541, de 20 de dezembro de 2013. (Retificada no DOU de 24.07.17 e 04.08.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst588.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-07-13"
 data_publicacao_dou: "2017-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo, e altera dispositivos da Instrução CVM nº 400, de 29 de dezembro de 2003, da Instrução CVM nº 480, de 7 de dezembro de 2009, da Instrução CVM nº 510, de 5 de dezembro de 2011, e da Instrução CVM nº 541, de 20 de dezembro de 2013. (Retificada no DOU de 24.07.17 e 04.08.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst588.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst588.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst588consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 588
 

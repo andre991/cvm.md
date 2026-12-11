@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-12"
+id: "cvm:instrucao:12"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "12"
 titulo: "Instrução CVM 12"
-data_assinatura: "1980-09-04"
+data: "1980-09-04"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Define os tipos de ordem de compra ou de venda de valores mobiliários em bolsas de valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes na sua execução. (Publicada DOU 11.09.80)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst012.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1980-09-04"
 ementa: "Define os tipos de ordem de compra ou de venda de valores mobiliários em bolsas de valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes na sua execução. (Publicada DOU 11.09.80)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst012.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst012.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 12
 

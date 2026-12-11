@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-385"
+id: "cvm:deliberacao:385"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "385"
 titulo: "Deliberação CVM 385"
+data: "2001-04-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que DI 1000 Telefone e Auto Taxi Ltda., Arnaldo Ferreira Muller, Antonio Daniel Ribeiro, Elza Borba da Rocha, Eva Aparecida Candido de Souza, Júlio César Kopsch, Maria Isabel Nunes, Oscar Schweitzer Netto, Raieldo Borba da Rocha, Rosilene Soares de Oliveira Santos e WA Assessoria Financeira e Comércio Exterior Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. (Retificada no DOU de 24.04.01)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli385.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-04-17"
 data_publicacao_dou: "2001-04-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que DI 1000 Telefone e Auto Taxi Ltda., Arnaldo Ferreira Muller, Antonio Daniel Ribeiro, Elza Borba da Rocha, Eva Aparecida Candido de Souza, Júlio César Kopsch, Maria Isabel Nunes, Oscar Schweitzer Netto, Raieldo Borba da Rocha, Rosilene Soares de Oliveira Santos e WA Assessoria Financeira e Comércio Exterior Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. (Retificada no DOU de 24.04.01)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli385.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli385.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 385
 

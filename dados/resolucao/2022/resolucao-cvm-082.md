@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-82"
+id: "cvm:resolucao:82"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "82"
 titulo: "Resolução CVM 82"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol082.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço e revoga a Instrução CVM nº 462, de 26 de novembro de 2007."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol082.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol082.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 82
 

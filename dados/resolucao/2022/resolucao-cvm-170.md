@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-170"
+id: "cvm:resolucao:170"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "170"
 titulo: "Resolução CVM 170"
+data: "2022-10-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Resolução CVM nº 38, de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135, de 10 de junho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-10-13"
 data_publicacao_dou: "2022-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Resolução CVM nº 38, de 29 de junho de 2021, e altera a redação da Resolução CVM nº 135, de 10 de junho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol170.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol170.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 170
 

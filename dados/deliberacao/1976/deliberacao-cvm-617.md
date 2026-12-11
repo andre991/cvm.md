@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-617"
+id: "cvm:deliberacao:617"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "617"
 titulo: "Deliberação CVM 617"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 07 do Comitê de Pronunciamentos Contábeis, que trata de distribuição de lucros in natura."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 07 do Comitê de Pronunciamentos Contábeis, que trata de distribuição de lucros in natura."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli617.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli617.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 617
 

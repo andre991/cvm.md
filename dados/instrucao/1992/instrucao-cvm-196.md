@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-196"
+id: "cvm:instrucao:196"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "196"
 titulo: "Instrução CVM 196"
+data: "1992-08-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a redação do art. 13 da Instrução 93, de 26.12.88 (mercado de balcão)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-08-26"
 data_publicacao_dou: "1992-09-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a redação do art. 13 da Instrução 93, de 26.12.88 (mercado de balcão)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst196.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst196.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 196
 

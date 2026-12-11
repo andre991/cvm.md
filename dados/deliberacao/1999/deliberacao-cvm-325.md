@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-325"
+id: "cvm:deliberacao:325"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "325"
 titulo: "Deliberação CVM 325"
+data: "1999-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilmar Neves Iendrick não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público e sobre o fato de que José Augusto de Souza Filho, Mário Luís Barreto Monteiro, Paulo César da Silva Costa e Sidney Cardoso da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli325.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-12-30"
 data_publicacao_dou: "2000-01-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilmar Neves Iendrick não está autorizado, por esta Autarquia, a praticar operações com valores mobiliários em seu próprio nome, bem como manter escritório acessível ao público e sobre o fato de que José Augusto de Souza Filho, Mário Luís Barreto Monteiro, Paulo César da Silva Costa e Sidney Cardoso da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli325.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli325.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 325
 

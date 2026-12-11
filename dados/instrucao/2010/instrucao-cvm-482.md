@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-482"
+id: "cvm:instrucao:482"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "482"
 titulo: "Instrução CVM 482"
+data: "2010-04-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta artigos à Instrução 400/03 e à Instrução 476/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst482.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-04-05"
 data_publicacao_dou: "2010-04-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta artigos à Instrução 400/03 e à Instrução 476/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst482.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst482.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 482
 

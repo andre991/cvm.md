@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-678"
+id: "cvm:deliberacao:678"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "678"
 titulo: "Deliberação CVM 678"
+data: "2012-01-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - ACOMPANY CAPITAL & INVESTIMENTOS e Sr. MOACIR CHAVES JUNIOR."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli678.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-01-12"
 data_publicacao_dou: "2012-01-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - ACOMPANY CAPITAL & INVESTIMENTOS e Sr. MOACIR CHAVES JUNIOR."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli678.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli678.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 678
 

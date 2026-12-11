@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-687"
+id: "cvm:deliberacao:687"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "687"
 titulo: "Deliberação CVM 687"
+data: "2012-10-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 09(R1) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método da equivalência patrimonial. Revoga a Deliberação 618/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli687.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-10-02"
 data_publicacao_dou: "2012-10-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 09(R1) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método da equivalência patrimonial. Revoga a Deliberação 618/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli687.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli687.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 687
 

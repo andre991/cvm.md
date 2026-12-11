@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-746"
+id: "cvm:deliberacao:746"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "746"
 titulo: "Deliberação CVM 746"
+data: "2015-12-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º, e 23 da Lei nº 6.385, de 7 de dezembro de 1976, e arts. 7º e 17 da Instrução CVM nº 555, de 17 de dezembro de 2014, e art. 3º da Instrução CVM nº 306, de 5 de maio de 1999"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli746.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-12-10"
 data_publicacao_dou: "2015-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º, e 23 da Lei nº 6.385, de 7 de dezembro de 1976, e arts. 7º e 17 da Instrução CVM nº 555, de 17 de dezembro de 2014, e art. 3º da Instrução CVM nº 306, de 5 de maio de 1999"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli746.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli746.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 746
 

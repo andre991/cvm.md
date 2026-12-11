@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-638"
+id: "cvm:deliberacao:638"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "638"
 titulo: "Deliberação CVM 638"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 15 do Comitê de Pronunciamentos Contábeis, que trata de passivos decorrentes de participação em um mercado específico – resíduos de equipamentos eletroeletrônicos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2010-08-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 15 do Comitê de Pronunciamentos Contábeis, que trata de passivos decorrentes de participação em um mercado específico – resíduos de equipamentos eletroeletrônicos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli638.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli638.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 638
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-1"
+id: "cvm:instrucao:1"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "1"
 titulo: "Instrução CVM 1"
+data: "1978-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1978-04-27"
 data_publicacao_dou: "1978-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre normas e procedimentos para contabilização e elaboração de demonstrações financeiras, relativas a ajustes decorrentes da avaliação de investimentos relevantes de companhia aberta, sociedade coligada ou sociedade controlada."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst001.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst001.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 1
 

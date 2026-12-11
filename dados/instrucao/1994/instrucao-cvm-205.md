@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-205"
+id: "cvm:instrucao:205"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "205"
 titulo: "Instrução CVM 205"
+data: "1994-01-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento imobiliário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst205.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-01-14"
 data_publicacao_dou: "1994-01-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento imobiliário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst205.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst205.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst205consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 205
 

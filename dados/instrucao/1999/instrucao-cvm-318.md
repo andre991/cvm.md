@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-318"
+id: "cvm:instrucao:318"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "318"
 titulo: "Instrução CVM 318"
+data: "1999-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 286/98, que dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst318.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-10-15"
 data_publicacao_dou: "1999-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 286/98, que dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst318.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst318.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 318
 

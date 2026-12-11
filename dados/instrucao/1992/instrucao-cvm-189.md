@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-189"
+id: "cvm:instrucao:189"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "189"
 titulo: "Instrução CVM 189"
+data: "1992-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estipula o tratamento contábil a ser dado à reserva de reavaliação, inclusive impostos e contribuições incidentes, em consonância com os efeitos da Lei nº 8.200/91. Revoga os arts. 10 e 11 da Instrução 167/91; arts. 2º e 3º da Instrução 176/92 e o Item nº 70 do Pronunciamento do IBRACON, anexo à Deliberação 27/86."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst189.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-06-25"
 data_publicacao_dou: "1992-06-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estipula o tratamento contábil a ser dado à reserva de reavaliação, inclusive impostos e contribuições incidentes, em consonância com os efeitos da Lei nº 8.200/91. Revoga os arts. 10 e 11 da Instrução 167/91; arts. 2º e 3º da Instrução 176/92 e o Item nº 70 do Pronunciamento do IBRACON, anexo à Deliberação 27/86."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst189.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst189.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 189
 

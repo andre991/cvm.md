@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-273"
+id: "cvm:deliberacao:273"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "273"
 titulo: "Deliberação CVM 273"
+data: "1998-08-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento do IBRACON sobre a Contabilização do Imposto de Renda e da Contribuição Social."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli273.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-20"
 data_publicacao_dou: "1998-08-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento do IBRACON sobre a Contabilização do Imposto de Renda e da Contribuição Social."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli273.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli273.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 273
 

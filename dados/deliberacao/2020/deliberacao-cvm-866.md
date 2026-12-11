@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-866"
+id: "cvm:deliberacao:866"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "866"
 titulo: "Deliberação CVM 866"
+data: "2020-09-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensa do cumprimento do requisito previsto no artigo 55 da Instrução CVM nº 400/03, sob determinadas condições, no âmbito das ofertas públicas de distribuição de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli866.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-09-16"
 data_publicacao_dou: "2020-09-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensa do cumprimento do requisito previsto no artigo 55 da Instrução CVM nº 400/03, sob determinadas condições, no âmbito das ofertas públicas de distribuição de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli866.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli866.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 866
 

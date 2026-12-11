@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-515"
+id: "cvm:deliberacao:515"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "515"
 titulo: "Deliberação CVM 515"
+data: "2006-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro provisório para a distribuição junto ao público de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras e a liberação dos recursos captados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli515.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-27"
 data_publicacao_dou: "2006-12-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro provisório para a distribuição junto ao público de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras e a liberação dos recursos captados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli515.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli515.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 515
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-2"
+id: "cvm:resolucao:2"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "2"
 titulo: "Resolução CVM 2"
+data: "2020-08-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga atos normativos e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019, e altera a Instrução CVM nº 607, de 17 de junho de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-08-06"
 data_publicacao_dou: "2020-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga atos normativos e outros atos sem caráter normativo, como parte do processo de revisão e a consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019, e altera a Instrução CVM nº 607, de 17 de junho de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol002.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol002.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 2
 

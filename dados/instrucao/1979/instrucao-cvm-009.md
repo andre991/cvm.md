@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-9"
+id: "cvm:instrucao:9"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "9"
 titulo: "Instrução CVM 9"
+data: "1979-10-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Regulamento anexo que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão e divulgação de informações a ela referentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst009.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1979-10-11"
 data_publicacao_dou: "1979-10-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Regulamento anexo que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão e divulgação de informações a ela referentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst009.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst009.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 9
 

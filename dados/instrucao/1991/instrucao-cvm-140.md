@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-140"
+id: "cvm:instrucao:140"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "140"
 titulo: "Instrução CVM 140"
+data: "1991-03-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a composição da carteira de títulos e valores mobiliários dos fundos de conversão - Capital Estrangeiro e Fundos de Conversão - Capital Estrangeiro (Áreas Incentivadas). Altera os arts. 41 e 44 da Instrução 91/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst140.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-03-20"
 data_publicacao_dou: "1991-03-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a composição da carteira de títulos e valores mobiliários dos fundos de conversão - Capital Estrangeiro e Fundos de Conversão - Capital Estrangeiro (Áreas Incentivadas). Altera os arts. 41 e 44 da Instrução 91/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst140.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst140.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 140
 

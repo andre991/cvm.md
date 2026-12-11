@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-34"
+id: "cvm:resolucao:34"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "34"
 titulo: "Resolução CVM 34"
+data: "2021-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre empréstimo de valores mobiliários por câmaras e prestadores de serviço de compensação e liquidação de operações com valores mobiliários e revoga as Instruções CVM nº 441, de 10 de novembro de 2006, e CVM nº 466, de 12 de março de 2008."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol034.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-19"
 data_publicacao_dou: "2021-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre empréstimo de valores mobiliários por câmaras e prestadores de serviço de compensação e liquidação de operações com valores mobiliários e revoga as Instruções CVM nº 441, de 10 de novembro de 2006, e CVM nº 466, de 12 de março de 2008."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol034.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol034.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 34
 

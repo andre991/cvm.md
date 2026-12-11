@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-790"
+id: "cvm:deliberacao:790"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "790"
 titulo: "Deliberação CVM 790"
+data: "2018-02-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli790.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-02-28"
 data_publicacao_dou: "2018-03-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli790.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli790.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 790
 

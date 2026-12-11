@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-394"
+id: "cvm:instrucao:394"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "394"
 titulo: "Instrução CVM 394"
+data: "2003-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimento regulados pela CVM e destinados, exclusivamente, a investidores qualificados, e dá outras providências. Revoga a Instrução 314/99. Altera a Instrução 302/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst394.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-22"
 data_publicacao_dou: "2003-07-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimento regulados pela CVM e destinados, exclusivamente, a investidores qualificados, e dá outras providências. Revoga a Instrução 314/99. Altera a Instrução 302/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst394.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst394.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 394
 

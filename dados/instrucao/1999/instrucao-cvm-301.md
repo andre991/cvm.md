@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-301"
+id: "cvm:instrucao:301"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "301"
 titulo: "Instrução CVM 301"
+data: "1999-04-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a identificação, o cadastro, o registro, as operações, a comunicação, os limites e a responsabilidade administrativa de que tratam os incisos I e II do art. 10, I e II do art. 11 e os arts. 12 e 13, da Lei nº 9.613/98, referente aos crimes de lavagem ou ocultação de bens, direitos e valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst301.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-04-16"
 data_publicacao_dou: "1999-04-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a identificação, o cadastro, o registro, as operações, a comunicação, os limites e a responsabilidade administrativa de que tratam os incisos I e II do art. 10, I e II do art. 11 e os arts. 12 e 13, da Lei nº 9.613/98, referente aos crimes de lavagem ou ocultação de bens, direitos e valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst301.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst301.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst301consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 301
 

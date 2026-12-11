@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-530"
+id: "cvm:instrucao:530"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "530"
 titulo: "Instrução CVM 530"
+data: "2012-11-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre regras de proteção ao processo de formação de preços no âmbito de ofertas públicas de distribuição de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst530.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-11-22"
 data_publicacao_dou: "2012-11-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre regras de proteção ao processo de formação de preços no âmbito de ofertas públicas de distribuição de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst530.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst530.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 530
 

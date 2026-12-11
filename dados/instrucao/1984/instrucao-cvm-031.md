@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-31"
+id: "cvm:instrucao:31"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "31"
 titulo: "Instrução CVM 31"
+data: "1984-02-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca da divulgação e do uso de informações sobre ato ou fato relevante relativo às companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst031.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-02-08"
 data_publicacao_dou: "1984-02-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca da divulgação e do uso de informações sobre ato ou fato relevante relativo às companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst031.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst031.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 31
 

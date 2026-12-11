@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-397"
+id: "cvm:deliberacao:397"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "397"
 titulo: "Deliberação CVM 397"
+data: "2001-07-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Dario Ferreira de Andrade, Daiuzia Maria de Moraes e Silva, Dimas Pereira do Carmo, Francisco das Chagas Filho, Giovane Rodrigues Monteiro, Homero Rocha, Joaquim Savio Maia Pereira, José Raimundo Borgea França, Manoel Azevedo dos Santos Jr., Manoel Pereira do Carmo, Maria Cristina Gomes Basile, Marisa Albertini Silvestrini, Mauricio Villaça Leite de Barros, Ricardo Benedicto Martins, Sonia Maria Correia Sena e Vitória Regia de Jesus não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli397.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-07-03"
 data_publicacao_dou: "2001-07-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Dario Ferreira de Andrade, Daiuzia Maria de Moraes e Silva, Dimas Pereira do Carmo, Francisco das Chagas Filho, Giovane Rodrigues Monteiro, Homero Rocha, Joaquim Savio Maia Pereira, José Raimundo Borgea França, Manoel Azevedo dos Santos Jr., Manoel Pereira do Carmo, Maria Cristina Gomes Basile, Marisa Albertini Silvestrini, Mauricio Villaça Leite de Barros, Ricardo Benedicto Martins, Sonia Maria Correia Sena e Vitória Regia de Jesus não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli397.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli397.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 397
 

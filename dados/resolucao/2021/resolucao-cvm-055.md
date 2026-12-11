@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-55"
+id: "cvm:resolucao:55"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "55"
 titulo: "Resolução CVM 55"
+data: "2021-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre parcelamento de débitos e sobre dispensa de constituição e exigência de créditos tributários de valores cuja cobrança não justifique o respectivo custo, e revoga as Deliberações CVM nº 323, de 23 de novembro de 1999, CVM nº 447, de 24 de setembro de 2002; CVM nº 458, de 29 de abril de 2003; CVM nº 467, de 21 de janeiro de 2004; CVM nº 483, de 24 de junho de 2005; CVM nº 536, de 29 de fevereiro de 2008; CVM nº 543, de 29 de julho de 2008; CVM nº 548, de 4 de setembro de 2008; e CVM nº 776, de 20 de julho de 2017."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol055.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-10-20"
 data_publicacao_dou: "2021-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre parcelamento de débitos e sobre dispensa de constituição e exigência de créditos tributários de valores cuja cobrança não justifique o respectivo custo, e revoga as Deliberações CVM nº 323, de 23 de novembro de 1999, CVM nº 447, de 24 de setembro de 2002; CVM nº 458, de 29 de abril de 2003; CVM nº 467, de 21 de janeiro de 2004; CVM nº 483, de 24 de junho de 2005; CVM nº 536, de 29 de fevereiro de 2008; CVM nº 543, de 29 de julho de 2008; CVM nº 548, de 4 de setembro de 2008; e CVM nº 776, de 20 de julho de 2017."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol055.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol055.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 55
 

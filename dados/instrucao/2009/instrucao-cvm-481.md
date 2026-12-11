@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-481"
+id: "cvm:instrucao:481"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "481"
 titulo: "Instrução CVM 481"
+data: "2009-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instrução 341/00. (Retificada no DOU de 12.02.10)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst481.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-12-17"
 data_publicacao_dou: "2010-02-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instrução 341/00. (Retificada no DOU de 12.02.10)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst481.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst481.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst481consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 481
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-720"
+id: "cvm:deliberacao:720"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "720"
 titulo: "Deliberação CVM 720"
+data: "2014-04-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria o Núcleo de Estudos Comportamentais (NEC)."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli720.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-04-25"
 data_publicacao_dou: "2014-04-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria o Núcleo de Estudos Comportamentais (NEC)."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli720.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli720.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 720
 

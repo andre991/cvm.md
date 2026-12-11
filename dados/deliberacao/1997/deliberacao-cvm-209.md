@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-209"
+id: "cvm:deliberacao:209"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "209"
 titulo: "Deliberação CVM 209"
+data: "1997-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Composição da Comissão Consultiva sobre a Política de Divulgação de Informações das Companhias Abertas ao Mercado de Valores Mobiliários. Altera a Deliberação 204/96."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli209.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-02-13"
 data_publicacao_dou: "1997-02-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Composição da Comissão Consultiva sobre a Política de Divulgação de Informações das Companhias Abertas ao Mercado de Valores Mobiliários. Altera a Deliberação 204/96."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli209.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli209.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 209
 

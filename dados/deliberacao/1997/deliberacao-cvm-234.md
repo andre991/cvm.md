@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-234"
+id: "cvm:deliberacao:234"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "234"
 titulo: "Deliberação CVM 234"
+data: "1997-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a apresentação de informações dos aumentos de capital mediante subscrição particular de ações e subscrições particulares dos demais valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli234.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-12-30"
 data_publicacao_dou: "1998-01-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a apresentação de informações dos aumentos de capital mediante subscrição particular de ações e subscrições particulares dos demais valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli234.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli234.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 234
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-171"
+id: "cvm:instrucao:171"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "171"
 titulo: "Instrução CVM 171"
+data: "1992-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os fundos setoriais de investimento em ações do setor de mineração."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst171.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-23"
 data_publicacao_dou: "1992-01-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os fundos setoriais de investimento em ações do setor de mineração."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst171.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst171.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 171
 

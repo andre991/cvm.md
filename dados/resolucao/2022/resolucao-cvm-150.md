@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-150"
+id: "cvm:resolucao:150"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "150"
 titulo: "Resolução CVM 150"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Orientação Técnica OCPC 04 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da Interpretação Técnica ICPC 02 às entidades de incorporação imobiliária brasileiras."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Orientação Técnica OCPC 04 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da Interpretação Técnica ICPC 02 às entidades de incorporação imobiliária brasileiras."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol150.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol150.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 150
 

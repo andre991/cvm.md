@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-188"
+id: "cvm:instrucao:188"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "188"
 titulo: "Instrução CVM 188"
+data: "1992-06-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 181/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst188.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-06-17"
 data_publicacao_dou: "1992-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 181/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst188.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst188.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 188
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-86"
+id: "cvm:resolucao:86"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "86"
 titulo: "Resolução CVM 86"
+data: "2022-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602, de 27 de agosto de 2018. (Retificada no DOU de 08.07.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol086.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-31"
 data_publicacao_dou: "2022-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro e revoga a Instrução CVM nº 602, de 27 de agosto de 2018. (Retificada no DOU de 08.07.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol086.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol086.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol086consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 86
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-546"
+id: "cvm:instrucao:546"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "546"
 titulo: "Instrução CVM 546"
+data: "2003-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst546.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-12-29"
 data_publicacao_dou: "2014-02-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst546.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst546.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 546
 

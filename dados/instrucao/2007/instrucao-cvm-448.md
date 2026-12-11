@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-448"
+id: "cvm:instrucao:448"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "448"
 titulo: "Instrução CVM 448"
+data: "2007-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o Anexo III da Instrução 306/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-02-13"
 data_publicacao_dou: "2007-02-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o Anexo III da Instrução 306/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst448.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst448.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 448
 

@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-155"
+id: "cvm:deliberacao:155"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "155"
 titulo: "Deliberação CVM 155"
-data_assinatura: "1977-07-11"
+data: "1977-07-11"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação. Revoga as Deliberações 124/91; 145/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli155.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1977-07-11"
 ementa: "Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação. Revoga as Deliberações 124/91; 145/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli155.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli155.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 155
 

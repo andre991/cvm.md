@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-671"
+id: "cvm:deliberacao:671"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "671"
 titulo: "Deliberação CVM 671"
+data: "2011-10-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Stroll Marketing e Entretenimento Ltda e ao Sr. Aislan Rolim Gomes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli671.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-10-05"
 data_publicacao_dou: "2011-10-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Stroll Marketing e Entretenimento Ltda e ao Sr. Aislan Rolim Gomes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli671.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli671.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 671
 

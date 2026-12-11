@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-747"
+id: "cvm:deliberacao:747"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "747"
 titulo: "Deliberação CVM 747"
+data: "2015-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de Negociação de Cotas de Fundo de Investimento em Direitos Creditórios Não-Padronizados, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli747.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-12-23"
 data_publicacao_dou: "2015-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de Negociação de Cotas de Fundo de Investimento em Direitos Creditórios Não-Padronizados, nos termos do art. 9°, § 1°, inciso I, da Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli747.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli747.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 747
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-200"
+id: "cvm:instrucao:200"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "200"
 titulo: "Instrução CVM 200"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Fixa prazos para autorização pela CVM dos atos que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst200.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "1993-08-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Fixa prazos para autorização pela CVM dos atos que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst200.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst200.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 200
 

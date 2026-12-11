@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-143"
+id: "cvm:deliberacao:143"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "143"
 titulo: "Deliberação CVM 143"
+data: "1992-02-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a reabertura das negociações em Bolsas de Valores com ações de emissão da Politeno Indústria e Comércio S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-27"
 data_publicacao_dou: "1992-03-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a reabertura das negociações em Bolsas de Valores com ações de emissão da Politeno Indústria e Comércio S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli143.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli143.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 143
 

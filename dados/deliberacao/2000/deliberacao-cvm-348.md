@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-348"
+id: "cvm:deliberacao:348"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "348"
 titulo: "Deliberação CVM 348"
+data: "2000-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre a Elaboração e Apresentação de Informações Contábeis dos Fundos de Investimentos em Títulos e Valores Mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli348.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-07-13"
 data_publicacao_dou: "2000-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre a Elaboração e Apresentação de Informações Contábeis dos Fundos de Investimentos em Títulos e Valores Mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli348.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli348.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 348
 

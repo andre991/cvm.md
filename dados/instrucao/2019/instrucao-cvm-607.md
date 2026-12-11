@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-607"
+id: "cvm:instrucao:607"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "607"
 titulo: "Instrução CVM 607"
+data: "2019-06-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst607.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-06-17"
 data_publicacao_dou: "2019-06-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst607.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst607.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst607consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 607
 

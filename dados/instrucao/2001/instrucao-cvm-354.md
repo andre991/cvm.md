@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-354"
+id: "cvm:instrucao:354"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "354"
 titulo: "Instrução CVM 354"
+data: "2001-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst354.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-07-24"
 data_publicacao_dou: "2001-08-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst354.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst354.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 354
 

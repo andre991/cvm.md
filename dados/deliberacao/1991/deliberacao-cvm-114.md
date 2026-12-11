@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-114"
+id: "cvm:deliberacao:114"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "114"
 titulo: "Deliberação CVM 114"
+data: "1991-04-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-04-24"
 data_publicacao_dou: "1991-04-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli114.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli114.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 114
 

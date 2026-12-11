@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-232"
+id: "cvm:deliberacao:232"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "232"
 titulo: "Deliberação CVM 232"
+data: "1997-11-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta os participantes do mercado de valores mobiliários e o público em geral de que a Assinvest Assessoria Ltda. não está autorizada, por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli232.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-11-13"
 data_publicacao_dou: "1997-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta os participantes do mercado de valores mobiliários e o público em geral de que a Assinvest Assessoria Ltda. não está autorizada, por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli232.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli232.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 232
 

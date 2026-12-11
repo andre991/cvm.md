@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-266"
+id: "cvm:instrucao:266"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "266"
 titulo: "Instrução CVM 266"
+data: "1997-07-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre constituição, funcionamento e administração de Fundos Mútuos de Investimento em Ações - Carteira livre destinados à participação em programas de privatização de companhia específica. Revoga a Instrução 241/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst266.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-07-18"
 data_publicacao_dou: "1997-07-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre constituição, funcionamento e administração de Fundos Mútuos de Investimento em Ações - Carteira livre destinados à participação em programas de privatização de companhia específica. Revoga a Instrução 241/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst266.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst266.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst266consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 266
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-44"
+id: "cvm:resolucao:44"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "44"
 titulo: "Resolução CVM 44"
+data: "2021-08-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação de informações sobre ato ou fato relevante, a negociação de valores mobiliários na pendência de ato ou fato relevante não divulgado e a divulgação de informações sobre a negociação de valores mobiliários, e revoga as Instruções CVM nº 358, de 3 de janeiro de 2002, nº 369, de 11 de junho de 2002, e nº 449, de 15 de março de 2007."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-23"
 data_publicacao_dou: "2021-08-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação de informações sobre ato ou fato relevante, a negociação de valores mobiliários na pendência de ato ou fato relevante não divulgado e a divulgação de informações sobre a negociação de valores mobiliários, e revoga as Instruções CVM nº 358, de 3 de janeiro de 2002, nº 369, de 11 de junho de 2002, e nº 449, de 15 de março de 2007."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol044.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol044.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol044consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 44
 

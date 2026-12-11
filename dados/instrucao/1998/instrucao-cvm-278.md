@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-278"
+id: "cvm:instrucao:278"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "278"
 titulo: "Instrução CVM 278"
+data: "1998-05-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas emergentes - Capital Estrangeiro."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst278.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-08"
 data_publicacao_dou: "1998-05-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas emergentes - Capital Estrangeiro."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst278.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst278.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst278consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 278
 

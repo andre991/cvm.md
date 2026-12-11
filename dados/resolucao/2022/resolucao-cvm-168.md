@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-168"
+id: "cvm:resolucao:168"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "168"
 titulo: "Resolução CVM 168"
+data: "2022-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVMº 59, de 22 de dezembro de 2021, e 80, de 29 de março de 2022. (Retificada no DOU de 03.10.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol168.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-09-20"
 data_publicacao_dou: "2022-09-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVMº 59, de 22 de dezembro de 2021, e 80, de 29 de março de 2022. (Retificada no DOU de 03.10.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol168.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol168.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 168
 

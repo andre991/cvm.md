@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-200"
+id: "cvm:resolucao:200"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "200"
 titulo: "Resolução CVM 200"
+data: "2024-03-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-03-12"
 data_publicacao_dou: "2024-03-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol200.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol200.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 200
 

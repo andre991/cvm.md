@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-803"
+id: "cvm:deliberacao:803"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "803"
 titulo: "Deliberação CVM 803"
+data: "2018-12-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 598, de 03 de maio de 2018."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli803.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-12-21"
 data_publicacao_dou: "2018-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 598, de 03 de maio de 2018."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli803.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli803.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 803
 

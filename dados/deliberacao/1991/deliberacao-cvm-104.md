@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-104"
+id: "cvm:deliberacao:104"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "104"
 titulo: "Deliberação CVM 104"
-data_assinatura: "1991-01-17"
+data: "1991-01-17"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria, na Delegacia Regional de São Paulo, as Gerências de Acompanhamento de Mercado e de Fiscalização Externa."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-01-17"
 ementa: "Cria, na Delegacia Regional de São Paulo, as Gerências de Acompanhamento de Mercado e de Fiscalização Externa."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli104.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli104.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 104
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-53"
+id: "cvm:resolucao:53"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "53"
 titulo: "Resolução CVM 53"
+data: "2021-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários e revoga a Deliberação CVM nº 757, de 24 de novembro de 2016."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol053.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-10-15"
 data_publicacao_dou: "2021-10-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o Sistema Integrado de Gestão de Riscos da Comissão de Valores Mobiliários e revoga a Deliberação CVM nº 757, de 24 de novembro de 2016."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol053.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol053.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol053consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 53
 

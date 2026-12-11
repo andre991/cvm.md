@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-691"
+id: "cvm:deliberacao:691"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "691"
 titulo: "Deliberação CVM 691"
+data: "2012-11-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 17(R1) do Comitê de Pronunciamentos Contábeis, que trata de contratos de construção. Revoga a Deliberação 576/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli691.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-11-06"
 data_publicacao_dou: "2012-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 17(R1) do Comitê de Pronunciamentos Contábeis, que trata de contratos de construção. Revoga a Deliberação 576/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli691.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli691.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 691
 

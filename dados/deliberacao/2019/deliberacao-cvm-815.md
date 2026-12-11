@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-815"
+id: "cvm:deliberacao:815"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "815"
 titulo: "Deliberação CVM 815"
+data: "2019-04-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ofertas públicas de valores mobiliários sem os competentes registros previstos na Lei nº 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli815.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-04-09"
 data_publicacao_dou: "2019-04-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ofertas públicas de valores mobiliários sem os competentes registros previstos na Lei nº 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli815.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli815.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 815
 

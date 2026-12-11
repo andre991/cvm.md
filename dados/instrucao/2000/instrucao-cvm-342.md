@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-342"
+id: "cvm:instrucao:342"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "342"
 titulo: "Instrução CVM 342"
+data: "2000-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 317/99, que dispõe sobre os Programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst342.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-07-13"
 data_publicacao_dou: "2000-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 317/99, que dispõe sobre os Programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst342.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst342.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 342
 

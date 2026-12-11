@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-177"
+id: "cvm:instrucao:177"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "177"
 titulo: "Instrução CVM 177"
+data: "1992-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações - carteira livre."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-06"
 data_publicacao_dou: "1992-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em ações - carteira livre."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst177.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst177.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 177
 

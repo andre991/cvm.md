@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-145"
+id: "cvm:instrucao:145"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "145"
 titulo: "Instrução CVM 145"
+data: "1991-05-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as normas técnicas de auditoria independente a serem observadas pelos Auditores Independentes registrados na CVM, em complemento às disposições contidas nas Instruções 04/78 e 38/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst145.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-05-10"
 data_publicacao_dou: "1991-05-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as normas técnicas de auditoria independente a serem observadas pelos Auditores Independentes registrados na CVM, em complemento às disposições contidas nas Instruções 04/78 e 38/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst145.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst145.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 145
 

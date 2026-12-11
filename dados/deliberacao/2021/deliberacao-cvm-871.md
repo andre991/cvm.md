@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-871"
+id: "cvm:deliberacao:871"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "871"
 titulo: "Deliberação CVM 871"
+data: "2021-02-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga as deliberações que especifica."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli871.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-23"
 data_publicacao_dou: "2021-03-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga as deliberações que especifica."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli871.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli871.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 871
 

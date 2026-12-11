@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-474"
+id: "cvm:deliberacao:474"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "474"
 titulo: "Deliberação CVM 474"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Top Avestruz Criação, Comércio, Importação e Exportação Ltda. não se encontra registrada perante esta CVM como companhia aberta, não estando, portanto, habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "2004-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Top Avestruz Criação, Comércio, Importação e Exportação Ltda. não se encontra registrada perante esta CVM como companhia aberta, não estando, portanto, habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli474.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli474.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 474
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-498"
+id: "cvm:instrucao:498"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "498"
 titulo: "Instrução CVM 498"
+data: "2011-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 153/91; 209/94; 356/01; 391/03; 398/03; 399/03; 472/08. Revoga os §§ 1º e 2º do art. 22 da Instrução 209/94; e o inciso II do art. 3º da Instrução 399/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst498.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-06-13"
 data_publicacao_dou: "2011-06-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 153/91; 209/94; 356/01; 391/03; 398/03; 399/03; 472/08. Revoga os §§ 1º e 2º do art. 22 da Instrução 209/94; e o inciso II do art. 3º da Instrução 399/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst498.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst498.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 498
 

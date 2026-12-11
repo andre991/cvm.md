@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-129"
+id: "cvm:instrucao:129"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "129"
 titulo: "Instrução CVM 129"
+data: "1990-07-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a remessa de relação de comitentes à CVM. Revoga a Instrução 99/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst129.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-07-26"
 data_publicacao_dou: "1990-08-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a remessa de relação de comitentes à CVM. Revoga a Instrução 99/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst129.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst129.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 129
 

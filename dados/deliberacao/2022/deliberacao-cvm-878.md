@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-878"
+id: "cvm:deliberacao:878"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "878"
 titulo: "Deliberação CVM 878"
+data: "2022-02-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 875, de 30 de setembro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli878.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-02-15"
 data_publicacao_dou: "2022-02-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 875, de 30 de setembro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli878.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli878.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 878
 

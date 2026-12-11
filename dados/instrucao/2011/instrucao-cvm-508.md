@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-508"
+id: "cvm:instrucao:508"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "508"
 titulo: "Instrução CVM 508"
+data: "2011-10-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta artigo à Instrução 461/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst508.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-10-19"
 data_publicacao_dou: "2011-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta artigo à Instrução 461/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst508.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst508.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 508
 

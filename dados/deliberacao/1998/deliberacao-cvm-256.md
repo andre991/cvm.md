@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-256"
+id: "cvm:deliberacao:256"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "256"
 titulo: "Deliberação CVM 256"
+data: "1998-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determinar que a Companhia Força e Luz Cataguases Leopoldina suspenda a publicação em contas de energia elétrica por ela emitidas de propaganda de oferta de compra de valores mobiliários por parte da P. R. Corretora e Consultoria Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli256.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-20"
 data_publicacao_dou: "1998-05-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determinar que a Companhia Força e Luz Cataguases Leopoldina suspenda a publicação em contas de energia elétrica por ela emitidas de propaganda de oferta de compra de valores mobiliários por parte da P. R. Corretora e Consultoria Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli256.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli256.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 256
 

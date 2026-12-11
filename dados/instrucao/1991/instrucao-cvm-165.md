@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-165"
+id: "cvm:instrucao:165"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "165"
 titulo: "Instrução CVM 165"
+data: "1991-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao requerimento do processo de voto múltiplo para a eleição dos membros do conselho de administração de companhia aberta. Revoga a Instrução 164/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst165.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-11"
 data_publicacao_dou: "1991-12-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao requerimento do processo de voto múltiplo para a eleição dos membros do conselho de administração de companhia aberta. Revoga a Instrução 164/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst165.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst165.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst165consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 165
 

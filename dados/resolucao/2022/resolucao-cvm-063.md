@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-63"
+id: "cvm:resolucao:63"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "63"
 titulo: "Resolução CVM 63"
+data: "2022-01-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instrução CVM nº 7, de 21 de setembro de 1979; a Instrução CVM nº 14, de 17 de outubro de 1980; a Deliberação CVM nº 9, de 24 de outubro de 1980; a Deliberação CVM nº 443, de 16 de julho de 2002; a Nota Explicativa CVM nº 14, de 8 de outubro de 1979; e a Nota Explicativa CVM nº 20, de 17 de outubro de 1980, em função do processo de revisão e de consolidação de normas determinado pelo Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol063.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-01-19"
 data_publicacao_dou: "2022-01-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instrução CVM nº 7, de 21 de setembro de 1979; a Instrução CVM nº 14, de 17 de outubro de 1980; a Deliberação CVM nº 9, de 24 de outubro de 1980; a Deliberação CVM nº 443, de 16 de julho de 2002; a Nota Explicativa CVM nº 14, de 8 de outubro de 1979; e a Nota Explicativa CVM nº 20, de 17 de outubro de 1980, em função do processo de revisão e de consolidação de normas determinado pelo Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol063.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol063.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 63
 

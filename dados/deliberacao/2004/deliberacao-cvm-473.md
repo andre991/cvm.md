@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-473"
+id: "cvm:deliberacao:473"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "473"
 titulo: "Deliberação CVM 473"
+data: "2004-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarecimento ao público sobre a colocação de Cédulas de Produtor Rural - CPR representativas de venda para entrega futura de avestruz, pela empresa Avestruz Master Agro-Comercial Importação e Exportação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-11-30"
 data_publicacao_dou: "2004-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarecimento ao público sobre a colocação de Cédulas de Produtor Rural - CPR representativas de venda para entrega futura de avestruz, pela empresa Avestruz Master Agro-Comercial Importação e Exportação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli473.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli473.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 473
 

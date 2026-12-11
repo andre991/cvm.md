@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-161"
+id: "cvm:instrucao:161"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "161"
 titulo: "Instrução CVM 161"
+data: "1991-08-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 102/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst161.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-29"
 data_publicacao_dou: "1991-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 102/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst161.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst161.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 161
 

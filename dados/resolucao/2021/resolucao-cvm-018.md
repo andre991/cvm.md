@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-18"
+id: "cvm:resolucao:18"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "18"
 titulo: "Resolução CVM 18"
+data: "2021-02-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 17 emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol018.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-11"
 data_publicacao_dou: "2021-02-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 17 emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol018.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol018.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 18
 

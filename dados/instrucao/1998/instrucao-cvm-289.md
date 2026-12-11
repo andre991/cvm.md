@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-289"
+id: "cvm:instrucao:289"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "289"
 titulo: "Instrução CVM 289"
+data: "1998-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 243/96, que disciplina o mercado de balcão organizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst289.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-07"
 data_publicacao_dou: "1998-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 243/96, que disciplina o mercado de balcão organizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst289.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst289.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 289
 

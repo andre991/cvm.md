@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-296"
+id: "cvm:instrucao:296"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "296"
 titulo: "Instrução CVM 296"
+data: "1998-12-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de distribuição pública de contratos de investimento coletivo."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst296.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-12-18"
 data_publicacao_dou: "1998-12-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de distribuição pública de contratos de investimento coletivo."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst296.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst296.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst296consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 296
 

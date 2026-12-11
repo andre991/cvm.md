@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-50"
+id: "cvm:instrucao:50"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "50"
 titulo: "Instrução CVM 50"
+data: "1986-04-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a correção monetária especial de Demonstrações Financeiras Extraordinárias de 28.02.86."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst050.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-04-24"
 data_publicacao_dou: "1986-04-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a correção monetária especial de Demonstrações Financeiras Extraordinárias de 28.02.86."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst050.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst050.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 50
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-37"
+id: "cvm:instrucao:37"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "37"
 titulo: "Instrução CVM 37"
+data: "1984-08-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a carteira própria de ações mantida por sociedade corretora e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst037.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-08-23"
 data_publicacao_dou: "1984-08-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a carteira própria de ações mantida por sociedade corretora e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst037.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst037.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 37
 

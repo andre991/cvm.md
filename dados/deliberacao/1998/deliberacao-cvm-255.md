@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-255"
+id: "cvm:deliberacao:255"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "255"
 titulo: "Deliberação CVM 255"
+data: "1998-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determinar que Paulo Jorge Coury Júnior suspenda imediatamente a oferta de venda de ações de emissão da RIOTUR - Empresa de Turismo do Município do Rio de Janeiro S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli255.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-20"
 data_publicacao_dou: "1998-05-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determinar que Paulo Jorge Coury Júnior suspenda imediatamente a oferta de venda de ações de emissão da RIOTUR - Empresa de Turismo do Município do Rio de Janeiro S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli255.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli255.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 255
 

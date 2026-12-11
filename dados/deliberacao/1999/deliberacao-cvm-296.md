@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-296"
+id: "cvm:deliberacao:296"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "296"
 titulo: "Deliberação CVM 296"
+data: "1999-04-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Riobrás-Administração de Valores Ltda., Nelson Pedro Zambon, Nilce Terezinha dos Santos e Rogério Manoel de Souza, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli296.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-04-09"
 data_publicacao_dou: "1999-04-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Riobrás-Administração de Valores Ltda., Nelson Pedro Zambon, Nilce Terezinha dos Santos e Rogério Manoel de Souza, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli296.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli296.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 296
 

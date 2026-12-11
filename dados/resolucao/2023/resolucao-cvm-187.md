@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-187"
+id: "cvm:resolucao:187"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "187"
 titulo: "Resolução CVM 187"
+data: "2023-09-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022. (Retificada no DOU de 03.10.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-09-27"
 data_publicacao_dou: "2023-09-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 175, de 23 de dezembro de 2022. (Retificada no DOU de 03.10.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol187.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol187.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 187
 

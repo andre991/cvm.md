@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-479"
+id: "cvm:instrucao:479"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "479"
 titulo: "Instrução CVM 479"
+data: "2009-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 422/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst479.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-12-07"
 data_publicacao_dou: "2009-12-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 422/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst479.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst479.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 479
 

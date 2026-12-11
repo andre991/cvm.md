@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-352"
+id: "cvm:deliberacao:352"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "352"
 titulo: "Deliberação CVM 352"
+data: "2000-08-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarecer aos participantes do mercado de valores mobiliários e ao público em geral que a Deliberação 304/99 perdeu sua eficácia em virtude do credenciamento da Sagitta Administração e Participações Ltda. Marcos Pinheiro de Andrade como administradores de carteira, através dos Atos Declaratórios 5.637/99 e 5.638/99."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli352.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-08-25"
 data_publicacao_dou: "2000-08-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarecer aos participantes do mercado de valores mobiliários e ao público em geral que a Deliberação 304/99 perdeu sua eficácia em virtude do credenciamento da Sagitta Administração e Participações Ltda. Marcos Pinheiro de Andrade como administradores de carteira, através dos Atos Declaratórios 5.637/99 e 5.638/99."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli352.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli352.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 352
 

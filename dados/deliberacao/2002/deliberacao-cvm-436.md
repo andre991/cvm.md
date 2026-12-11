@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-436"
+id: "cvm:deliberacao:436"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "436"
 titulo: "Deliberação CVM 436"
+data: "2002-05-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio de Pádua Collet e Silva Filho, Luiz Carlos Santiago, Marcelo Luiz Santiago, Nelson Izecson e Nilce Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli436.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-14"
 data_publicacao_dou: "2002-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio de Pádua Collet e Silva Filho, Luiz Carlos Santiago, Marcelo Luiz Santiago, Nelson Izecson e Nilce Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli436.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli436.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 436
 

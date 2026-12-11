@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-341"
+id: "cvm:instrucao:341"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "341"
 titulo: "Instrução CVM 341"
+data: "2000-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o anúncio de convocação de Assembléia Geral."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst341.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-07-13"
 data_publicacao_dou: "2000-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o anúncio de convocação de Assembléia Geral."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst341.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst341.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 341
 

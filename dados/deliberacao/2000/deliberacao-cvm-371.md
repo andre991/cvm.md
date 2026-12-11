@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-371"
+id: "cvm:deliberacao:371"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "371"
 titulo: "Deliberação CVM 371"
+data: "2000-12-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento do IBRACON sobre a Contabilização de Benefícios a Empregados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli371.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-12-13"
 data_publicacao_dou: "2000-12-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento do IBRACON sobre a Contabilização de Benefícios a Empregados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli371.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli371.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 371
 

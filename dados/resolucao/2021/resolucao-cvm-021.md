@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-21"
+id: "cvm:resolucao:21"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "21"
 titulo: "Resolução CVM 21"
+data: "2021-02-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários e revoga a Instrução CVM nº 426, de 28 de dezembro de 2005, a Instrução CVM nº 557, de 27 de janeiro de 2015, a Instrução CVM nº 558, de 26 de março de 2015, a Instrução CVM nº 597, de 26 de abril de 2018, a Deliberação CVM nº 51, de 25 de junho de 1987, a Deliberação CVM nº 740, de 11 de novembro de 2015 e a Deliberação CVM nº 764, de 4 de abril de 2017. (Retificada no DOU de 04.03.2021 e de 09.03.2021)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-25"
 data_publicacao_dou: "2021-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários e revoga a Instrução CVM nº 426, de 28 de dezembro de 2005, a Instrução CVM nº 557, de 27 de janeiro de 2015, a Instrução CVM nº 558, de 26 de março de 2015, a Instrução CVM nº 597, de 26 de abril de 2018, a Deliberação CVM nº 51, de 25 de junho de 1987, a Deliberação CVM nº 740, de 11 de novembro de 2015 e a Deliberação CVM nº 764, de 4 de abril de 2017. (Retificada no DOU de 04.03.2021 e de 09.03.2021)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol021.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol021.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol021consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 21
 

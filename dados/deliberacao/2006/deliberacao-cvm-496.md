@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-496"
+id: "cvm:deliberacao:496"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "496"
 titulo: "Deliberação CVM 496"
+data: "2006-01-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga a entrada em vigor da Deliberação 488/05, que aprovou o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-01-03"
 data_publicacao_dou: "2006-01-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga a entrada em vigor da Deliberação 488/05, que aprovou o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli496.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli496.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 496
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-20"
+id: "cvm:resolucao:20"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "20"
 titulo: "Resolução CVM 20"
+data: "2021-02-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de analista de valores mobiliários e revoga a Deliberação CVM nº 633, de 6 de julho de 2010, e a Instrução CVM nº 598, de 3 de maio de 2018."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-25"
 data_publicacao_dou: "2021-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de analista de valores mobiliários e revoga a Deliberação CVM nº 633, de 6 de julho de 2010, e a Instrução CVM nº 598, de 3 de maio de 2018."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol020.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol020.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol020consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 20
 

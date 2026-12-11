@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-323"
+id: "cvm:deliberacao:323"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "323"
 titulo: "Deliberação CVM 323"
+data: "1999-11-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimento a ser seguido para a cobrança de multas aplicadas pela CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-11-23"
 data_publicacao_dou: "1999-11-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimento a ser seguido para a cobrança de multas aplicadas pela CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli323.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli323.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 323
 

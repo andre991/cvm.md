@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-404"
+id: "cvm:deliberacao:404"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "404"
 titulo: "Deliberação CVM 404"
+data: "2001-09-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli404.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-09-27"
 data_publicacao_dou: "2001-10-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli404.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli404.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 404
 

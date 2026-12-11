@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-205"
+id: "cvm:deliberacao:205"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "205"
 titulo: "Deliberação CVM 205"
+data: "1996-11-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre Regulação de Instrumentos de investimento Coletivo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli205.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-11-14"
 data_publicacao_dou: "1996-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre Regulação de Instrumentos de investimento Coletivo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli205.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli205.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 205
 

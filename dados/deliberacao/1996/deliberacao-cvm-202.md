@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-202"
+id: "cvm:deliberacao:202"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "202"
 titulo: "Deliberação CVM 202"
+data: "1996-10-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem seguidos nos pedidos de recurso ao Colegiado de decisões dos Superintendentes da CVM. Revoga as Deliberações 07/79; 97/90; 152/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli202.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-10-25"
 data_publicacao_dou: "1996-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem seguidos nos pedidos de recurso ao Colegiado de decisões dos Superintendentes da CVM. Revoga as Deliberações 07/79; 97/90; 152/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli202.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli202.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 202
 

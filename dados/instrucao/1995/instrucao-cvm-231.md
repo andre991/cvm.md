@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-231"
+id: "cvm:instrucao:231"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "231"
 titulo: "Instrução CVM 231"
+data: "1995-01-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a vedação da Instrução 82/88, que dispõe sobre a administração de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst231.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-01-16"
 data_publicacao_dou: "1995-01-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a vedação da Instrução 82/88, que dispõe sobre a administração de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst231.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst231.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 231
 

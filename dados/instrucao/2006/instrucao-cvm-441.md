@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-441"
+id: "cvm:instrucao:441"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "441"
 titulo: "Instrução CVM 441"
+data: "2006-11-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre empréstimo de valores mobiliários por entidades de compensação e liquidação de operações com valores mobiliários, altera as Instruções 40/84 e 310/99 e revoga as Instruções 249/96, 277/98 e 300/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-11-10"
 data_publicacao_dou: "2006-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre empréstimo de valores mobiliários por entidades de compensação e liquidação de operações com valores mobiliários, altera as Instruções 40/84 e 310/99 e revoga as Instruções 249/96, 277/98 e 300/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst441.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst441.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst441consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 441
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-197"
+id: "cvm:instrucao:197"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "197"
 titulo: "Instrução CVM 197"
+data: "1993-01-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aplicação dos arts 1º e 2º da Instrução 189/92 (reserva de reavaliação) e revoga a Instrução 192/92 (atualização monetária)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-01-19"
 data_publicacao_dou: "1993-01-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aplicação dos arts 1º e 2º da Instrução 189/92 (reserva de reavaliação) e revoga a Instrução 192/92 (atualização monetária)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst197.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst197.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 197
 

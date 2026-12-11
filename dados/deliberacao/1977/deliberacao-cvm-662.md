@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-662"
+id: "cvm:deliberacao:662"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "662"
 titulo: "Deliberação CVM 662"
+data: "1977-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 655/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli662.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1977-07-11"
 data_publicacao_dou: "2011-06-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 655/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli662.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli662.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 662
 

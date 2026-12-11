@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-110"
+id: "cvm:resolucao:110"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "110"
 titulo: "Resolução CVM 110"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 33 (R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de benefícios a empregados. (Retificada no DOU de 19.07.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 33 (R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de benefícios a empregados. (Retificada no DOU de 19.07.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol110.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol110.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 110
 

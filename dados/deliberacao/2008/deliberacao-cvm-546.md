@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-546"
+id: "cvm:deliberacao:546"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "546"
 titulo: "Deliberação CVM 546"
+data: "2008-08-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder autorização para negociação privada de ativos detidos por fundos de investimento, nos moldes do art. 110, I, e em exceção às disposições dos arts. 12 e 64, VI, da Instrução 409/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli546.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-08-04"
 data_publicacao_dou: "2008-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder autorização para negociação privada de ativos detidos por fundos de investimento, nos moldes do art. 110, I, e em exceção às disposições dos arts. 12 e 64, VI, da Instrução 409/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli546.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli546.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 546
 

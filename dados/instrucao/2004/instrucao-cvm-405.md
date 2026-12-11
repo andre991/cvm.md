@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-405"
+id: "cvm:instrucao:405"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "405"
 titulo: "Instrução CVM 405"
+data: "2004-02-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o envio de informações e o registro na CVM dos fundos de investimento que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-02-27"
 data_publicacao_dou: "2004-03-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o envio de informações e o registro na CVM dos fundos de investimento que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst405.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst405.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst405consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 405
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-323"
+id: "cvm:instrucao:323"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "323"
 titulo: "Instrução CVM 323"
+data: "2000-01-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Define hipóteses de exercício abusivo do poder de controle e de infração grave."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-01-19"
 data_publicacao_dou: "2000-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Define hipóteses de exercício abusivo do poder de controle e de infração grave."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst323.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst323.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 323
 

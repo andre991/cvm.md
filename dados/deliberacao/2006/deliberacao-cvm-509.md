@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-509"
+id: "cvm:deliberacao:509"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "509"
 titulo: "Deliberação CVM 509"
+data: "2006-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM - Fidelitas Investimentos Ltda., Sr. Fabrizio Domingos Costa Ferreira e Sr. Frederick Domingos Costa Ferreira."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli509.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-09-29"
 data_publicacao_dou: "2006-10-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM - Fidelitas Investimentos Ltda., Sr. Fabrizio Domingos Costa Ferreira e Sr. Frederick Domingos Costa Ferreira."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli509.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli509.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 509
 

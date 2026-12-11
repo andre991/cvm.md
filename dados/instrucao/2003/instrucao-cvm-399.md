@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-399"
+id: "cvm:instrucao:399"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "399"
 titulo: "Instrução CVM 399"
+data: "2003-11-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Regulamenta a constituição e o funcionamento de fundos de Investimento em direitos creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, nos termos da Lei nº 10.735/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst399.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-11-21"
 data_publicacao_dou: "2003-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Regulamenta a constituição e o funcionamento de fundos de Investimento em direitos creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, nos termos da Lei nº 10.735/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst399.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst399.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst399consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 399
 

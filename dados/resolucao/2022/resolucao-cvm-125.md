@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-125"
+id: "cvm:resolucao:125"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "125"
 titulo: "Resolução CVM 125"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação da Interpretação Técnica ICPC 12 do Comitê de Pronunciamentos Contábeis – CPC, que trata de mudanças em passivos por desativação, restauração e outros passivos similares."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação da Interpretação Técnica ICPC 12 do Comitê de Pronunciamentos Contábeis – CPC, que trata de mudanças em passivos por desativação, restauração e outros passivos similares."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol125.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol125.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 125
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-906"
+id: "cvm:deliberacao:906"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "906"
 titulo: "Deliberação CVM 906"
+data: "2026-03-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa requisitos normativos para a constituição, funcionamento e divulgação de informações de fundos de investimento constituídos no âmbito do Programa de Mobilização de Capital Privado Externo e Proteção Cambial – Programa Eco Invest Brasil, instituído pela Lei nº 14.995, de 10 de outubro de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-03-11"
 data_publicacao_dou: "2026-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa requisitos normativos para a constituição, funcionamento e divulgação de informações de fundos de investimento constituídos no âmbito do Programa de Mobilização de Capital Privado Externo e Proteção Cambial – Programa Eco Invest Brasil, instituído pela Lei nº 14.995, de 10 de outubro de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli906.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli906.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 906
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-802"
+id: "cvm:deliberacao:802"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "802"
 titulo: "Deliberação CVM 802"
+data: "2018-11-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 13 referente aos Pronunciamentos Técnicos CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 11, CPC 15 (R1), CPC 16 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 33 (R1), CPC 37 (R1), CPC 39, CPC 40 (R1), CPC 47 e CPC 48 e às Interpretações Técnicas ICPC 01 (R1) e ICPC 12 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC. (Retificada no DOU de 06.11.18)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli802.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-11-01"
 data_publicacao_dou: "2018-11-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 13 referente aos Pronunciamentos Técnicos CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 11, CPC 15 (R1), CPC 16 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 33 (R1), CPC 37 (R1), CPC 39, CPC 40 (R1), CPC 47 e CPC 48 e às Interpretações Técnicas ICPC 01 (R1) e ICPC 12 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC. (Retificada no DOU de 06.11.18)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli802.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli802.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 802
 

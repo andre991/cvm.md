@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-585"
+id: "cvm:instrucao:585"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "585"
 titulo: "Instrução CVM 585"
+data: "2017-04-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 332, de 4 de abril de 2000, à Instrução CVM nº 476, de 16 de janeiro de 2009, à Instrução CVM nº 480, de 7 de dezembro de 2009, e à Instrução CVM nº 494, de 20 de abril de 2011."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst585.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-04-05"
 data_publicacao_dou: "2017-04-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 332, de 4 de abril de 2000, à Instrução CVM nº 476, de 16 de janeiro de 2009, à Instrução CVM nº 480, de 7 de dezembro de 2009, e à Instrução CVM nº 494, de 20 de abril de 2011."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst585.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst585.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst585consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 585
 

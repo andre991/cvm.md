@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-263"
+id: "cvm:deliberacao:263"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "263"
 titulo: "Deliberação CVM 263"
+data: "1998-06-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que Aristóteles de Morais e Silva não está autorizado por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli263.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-19"
 data_publicacao_dou: "1998-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que Aristóteles de Morais e Silva não está autorizado por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli263.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli263.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 263
 

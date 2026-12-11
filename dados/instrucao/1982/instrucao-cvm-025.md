@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-25"
+id: "cvm:instrucao:25"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "25"
 titulo: "Instrução CVM 25"
+data: "1982-10-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece limites operacionais para investidores e corretoras nas bolsas de valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst025.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-10-11"
 data_publicacao_dou: "1982-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece limites operacionais para investidores e corretoras nas bolsas de valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst025.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst025.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 25
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-415"
+id: "cvm:instrucao:415"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "415"
 titulo: "Instrução CVM 415"
+data: "2005-02-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta dispositivos à Instrução 209/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-02-22"
 data_publicacao_dou: "2005-02-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta dispositivos à Instrução 209/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst415.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst415.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 415
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-208"
+id: "cvm:instrucao:208"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "208"
 titulo: "Instrução CVM 208"
+data: "1994-02-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst208.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-02-07"
 data_publicacao_dou: "1994-02-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a emissão e distribuição de certificados de investimento para a produção, distribuição, exibição e infra-estrutura técnica, de obras audiovisuais cinematográficas brasileiras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst208.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst208.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 208
 

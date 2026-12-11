@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-30"
+id: "cvm:instrucao:30"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "30"
 titulo: "Instrução CVM 30"
+data: "1984-01-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o disposto na letra \"c\" do inciso XXVI da Norma anexa à Instrução 01/78, de 27.04.78."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst030.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-01-17"
 data_publicacao_dou: "1984-01-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o disposto na letra \"c\" do inciso XXVI da Norma anexa à Instrução 01/78, de 27.04.78."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst030.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst030.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 30
 

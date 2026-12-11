@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-516"
+id: "cvm:deliberacao:516"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "516"
 titulo: "Deliberação CVM 516"
+data: "2007-02-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Acquajoin Camarões do Brasil Ltda., e seus sócios Eduardo Mesquita Cauduro e Cristiane Fernandes Costa."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli516.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-02-05"
 data_publicacao_dou: "2007-02-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Acquajoin Camarões do Brasil Ltda., e seus sócios Eduardo Mesquita Cauduro e Cristiane Fernandes Costa."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli516.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli516.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 516
 

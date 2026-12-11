@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-131"
+id: "cvm:deliberacao:131"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "131"
 titulo: "Deliberação CVM 131"
+data: "1991-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as informações trimestrais das instituições financeiras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-21"
 data_publicacao_dou: "1991-08-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as informações trimestrais das instituições financeiras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli131.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli131.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 131
 

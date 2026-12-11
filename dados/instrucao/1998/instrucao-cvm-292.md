@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-292"
+id: "cvm:instrucao:292"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "292"
 titulo: "Instrução CVM 292"
+data: "1998-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 134/90, que dispõe acerca da emissão de nota promissória para distribuição pública. (Retificada no DOU de 05.11.98)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst292.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-10-15"
 data_publicacao_dou: "1998-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 134/90, que dispõe acerca da emissão de nota promissória para distribuição pública. (Retificada no DOU de 05.11.98)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst292.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst292.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 292
 

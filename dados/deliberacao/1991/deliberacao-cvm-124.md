@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-124"
+id: "cvm:deliberacao:124"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "124"
 titulo: "Deliberação CVM 124"
-data_assinatura: "1991-07-16"
+data: "1991-07-16"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera em parte a Deliberação 83/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-07-16"
 ementa: "Altera em parte a Deliberação 83/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli124.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli124.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 124
 

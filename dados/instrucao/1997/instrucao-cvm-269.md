@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-269"
+id: "cvm:instrucao:269"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "269"
 titulo: "Instrução CVM 269"
+data: "1997-12-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 247/96, que dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação de demonstrações contábeis consolidadas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst269.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-12-01"
 data_publicacao_dou: "1997-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 247/96, que dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação de demonstrações contábeis consolidadas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst269.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst269.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 269
 

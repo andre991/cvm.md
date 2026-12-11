@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-231"
+id: "cvm:resolucao:231"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "231"
 titulo: "Resolução CVM 231"
+data: "2025-07-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 80, de 29 de março de 2022, e CVM nº 166, de 1º de setembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol231.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-07-03"
 data_publicacao_dou: "2025-07-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 80, de 29 de março de 2022, e CVM nº 166, de 1º de setembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol231.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol231.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 231
 

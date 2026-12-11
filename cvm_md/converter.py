@@ -1,7 +1,39 @@
 """Converte uma norma da CVM (metadados da página + HTML do texto) em Markdown."""
 import re
 from .cvm import TIPOS, data_extenso
+from .comum import ordenar
 from .markdown import frontmatter, html_md
+
+FONTE_NOME = "Comissão de Valores Mobiliários - Legislação"
+CHAVE_DO_TIPO = {nome: chave for chave, (_, nome) in TIPOS.items()}
+
+
+def padronizar(meta):
+    """Leva os metadados de uma norma (formato antigo ou novo) para o formato comum."""
+    tipo = meta.get("tipo", "")
+    numero = str(meta.get("numero", ""))
+    revogada = bool(meta.get("revogada"))
+    data = meta.get("data_assinatura") or meta.get("data_publicacao_dou") or meta.get("data", "")
+    ementa = meta.get("ementa") or meta.get("resumo", "")
+    comuns = {
+        "id": f"cvm:{CHAVE_DO_TIPO.get(tipo, tipo)}:{numero}",
+        "fonte": "cvm",
+        "categoria": "norma",
+        "tipo": tipo,
+        "numero": numero,
+        "titulo": meta.get("titulo", ""),
+        "data": data,
+        "orgao": meta.get("orgao", "Comissão de Valores Mobiliários"),
+        "resumo": ementa,
+        "situacao": "revogada" if revogada else "vigente",
+        "url": meta.get("url", ""),
+        "atualizado_em": meta.get("atualizado_em", ""),
+        "fonte_nome": FONTE_NOME,
+    }
+    proprios = {k: meta.get(k, "") for k in ("data_assinatura", "data_publicacao_dou", "ementa", "revogada",
+                                              "url_pdf", "url_consolidada", "texto_extraido_de")}
+    proprios["ementa"], proprios["revogada"] = ementa, revogada
+    return ordenar(comuns, proprios)
 
 
 def limpar_word(html):
@@ -20,7 +52,6 @@ def converter_norma(tipo, numero, meta, texto_html, url_pagina, texto_md="", ori
     data = data_extenso(corpo_md[:600]) or meta.get("data", "")
     titulo = meta.get("titulo") or f"{nome} {numero}"
     fm = {
-        "id": f"{tipo}-cvm-{numero}",
         "tipo": nome,
         "numero": str(numero),
         "titulo": titulo,
@@ -33,7 +64,6 @@ def converter_norma(tipo, numero, meta, texto_html, url_pagina, texto_md="", ori
         "url_pdf": meta.get("url_pdf", ""),
         "url_consolidada": meta.get("url_consolidada", ""),
         "texto_extraido_de": origem if corpo_md else "",
-        "fonte": "Comissão de Valores Mobiliários - Legislação",
     }
     partes = [f"# {titulo}", ""]
     if fm["ementa"]:
@@ -45,4 +75,4 @@ def converter_norma(tipo, numero, meta, texto_html, url_pagina, texto_md="", ori
     partes.append(corpo_md or f"_Texto não disponível na fonte. PDF: {fm['url_pdf'] or 'não encontrado'}_")
     ano = (data or "sem-data")[:4]
     caminho = f"{tipo}/{ano}/{tipo}-cvm-{int(numero):03d}.md"
-    return caminho, frontmatter(fm) + "\n".join(partes).rstrip() + "\n"
+    return caminho, frontmatter(padronizar(fm)) + "\n".join(partes).rstrip() + "\n"

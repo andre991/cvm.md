@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-658"
+id: "cvm:deliberacao:658"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "658"
 titulo: "Deliberação CVM 658"
+data: "2011-02-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Investors Trust Assurance SPC e Sr. Alan Albelo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli658.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-02-18"
 data_publicacao_dou: "2011-02-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Investors Trust Assurance SPC e Sr. Alan Albelo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli658.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli658.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 658
 

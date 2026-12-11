@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-262"
+id: "cvm:deliberacao:262"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "262"
 titulo: "Deliberação CVM 262"
+data: "1998-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias de emissão da Companhia Riograndense de Telecomunicações - CRT."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli262.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-18"
 data_publicacao_dou: "1998-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias de emissão da Companhia Riograndense de Telecomunicações - CRT."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli262.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli262.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 262
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-33"
+id: "cvm:instrucao:33"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "33"
 titulo: "Instrução CVM 33"
+data: "1984-03-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Define os tipos de ordem de compra ou de venda de valores mobiliários em Bolsas de Valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes. Revoga a Instrução 12/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst033.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-03-26"
 data_publicacao_dou: "1984-04-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Define os tipos de ordem de compra ou de venda de valores mobiliários em Bolsas de Valores e estabelece normas e procedimentos a serem observados pelas sociedades corretoras e seus clientes. Revoga a Instrução 12/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst033.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst033.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 33
 

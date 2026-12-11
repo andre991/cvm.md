@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-569"
+id: "cvm:instrucao:569"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "569"
 titulo: "Instrução CVM 569"
+data: "2015-10-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de Certificado de Operações Estruturadas – COE realizada com dispensa de registro, e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 541, de 20 de dezembro de 2013."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst569.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-10-14"
 data_publicacao_dou: "2015-10-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de Certificado de Operações Estruturadas – COE realizada com dispensa de registro, e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 541, de 20 de dezembro de 2013."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst569.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/Inst569.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst569consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 569
 

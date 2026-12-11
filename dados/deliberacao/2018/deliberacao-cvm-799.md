@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-799"
+id: "cvm:deliberacao:799"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "799"
 titulo: "Deliberação CVM 799"
+data: "2018-08-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli799.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-27"
 data_publicacao_dou: "2018-08-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli799.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli799.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 799
 

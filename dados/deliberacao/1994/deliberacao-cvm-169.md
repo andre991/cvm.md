@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-169"
+id: "cvm:deliberacao:169"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "169"
 titulo: "Deliberação CVM 169"
+data: "1994-05-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre Relações Internacionalização dos Mercados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli169.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-05-10"
 data_publicacao_dou: "1994-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre Relações Internacionalização dos Mercados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli169.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli169.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 169
 

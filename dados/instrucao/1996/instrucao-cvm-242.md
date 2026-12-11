@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-242"
+id: "cvm:instrucao:242"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "242"
 titulo: "Instrução CVM 242"
+data: "1996-01-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de informações pelos administradores das carteiras de investidores institucionais estrangeiros, regulamentados na forma do Anexo IV à Resolução CMN 1.289/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst242.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-01-26"
 data_publicacao_dou: "1996-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de informações pelos administradores das carteiras de investidores institucionais estrangeiros, regulamentados na forma do Anexo IV à Resolução CMN 1.289/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst242.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst242.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 242
 

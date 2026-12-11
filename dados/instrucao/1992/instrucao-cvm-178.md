@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-178"
+id: "cvm:instrucao:178"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "178"
 titulo: "Instrução CVM 178"
+data: "1992-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 171/92 (fundos setoriais de investimento em ações do setor de mineração)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-13"
 data_publicacao_dou: "1992-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 171/92 (fundos setoriais de investimento em ações do setor de mineração)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst178.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst178.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 178
 

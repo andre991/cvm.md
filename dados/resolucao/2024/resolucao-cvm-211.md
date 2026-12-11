@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-211"
+id: "cvm:resolucao:211"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "211"
 titulo: "Resolução CVM 211"
+data: "2024-09-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamentos Técnicos CPC 18 (R3) – Investimento em Coligada e em Empreendimento Controlado em Conjunto, emitido pelo Comitê de Pronunciamentos Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol211.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-09-23"
 data_publicacao_dou: "2024-09-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamentos Técnicos CPC 18 (R3) – Investimento em Coligada e em Empreendimento Controlado em Conjunto, emitido pelo Comitê de Pronunciamentos Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol211.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol211.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 211
 

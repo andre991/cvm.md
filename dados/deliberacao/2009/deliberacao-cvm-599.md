@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-599"
+id: "cvm:deliberacao:599"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "599"
 titulo: "Deliberação CVM 599"
+data: "2009-09-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis, que trata de tributos sobre o lucro. Revoga a Deliberação 273/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli599.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-09-08"
 data_publicacao_dou: "2009-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis, que trata de tributos sobre o lucro. Revoga a Deliberação 273/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli599.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli599.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 599
 

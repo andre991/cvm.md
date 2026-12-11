@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-543"
+id: "cvm:instrucao:543"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "543"
 titulo: "Instrução CVM 543"
+data: "2013-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst543.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-12-04"
 data_publicacao_dou: "2013-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst543.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst543.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst543consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 543
 

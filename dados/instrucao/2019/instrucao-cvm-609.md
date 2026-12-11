@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-609"
+id: "cvm:instrucao:609"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "609"
 titulo: "Instrução CVM 609"
+data: "2019-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instrução CVM nº 113, de 13 de março de 1990, e a Instrução CVM nº 276, de 8 de maio de 1998, e altera e acrescenta dispositivos à Instrução CVM nº 260, de 9 de abril de 1997, Instrução CVM nº 265, de 18 de julho de 1997, Instrução CVM nº 279, de 14 de maio de 1998, Instrução CVM nº 280, de 14 de maio de 1998, Instrução CVM nº 308, de 14 de maio de 1999, Instrução CVM nº 356, de 17 de dezembro de 2001, Instrução CVM nº 359, de 22 de janeiro de 2002, Instrução CVM nº 398, de 28 de outubro de 2003, Instrução CVM nº 399, de 21 de novembro de 2003, Instrução CVM nº 401, de 29 de dezembro de 2003, Instrução CVM nº 423, de 28 de setembro de 2005, Instrução CVM nº 426, de 28 de dezembro de 2005, Instrução CVM nº 462, de 26 de novembro de 2007, Instrução CVM nº 472, de 31 de outubro de 2008, Instrução CVM nº 480, de 7 de dezembro de 2009, Instrução CVM nº 504, de 21 de setembro de 2011, Instrução CVM nº 510, de 5 de dezembro de 2011, Instrução CVM nº 521, de 25 de abril de 2012, Instrução CVM nº 555, de 17 de dezembro de 2014, Instrução CVM nº 558, de 26 de março de 2015, Instrução CVM nº 560, de 27 de março de 2015, Instrução CVM nº 578, de 30 de agosto de 2016, Instrução CVM nº 588, de 13 de julho de 2017, e Instrução CVM nº 592, de 17 de novembro de 2017."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst609.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-06-25"
 data_publicacao_dou: "2019-06-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instrução CVM nº 113, de 13 de março de 1990, e a Instrução CVM nº 276, de 8 de maio de 1998, e altera e acrescenta dispositivos à Instrução CVM nº 260, de 9 de abril de 1997, Instrução CVM nº 265, de 18 de julho de 1997, Instrução CVM nº 279, de 14 de maio de 1998, Instrução CVM nº 280, de 14 de maio de 1998, Instrução CVM nº 308, de 14 de maio de 1999, Instrução CVM nº 356, de 17 de dezembro de 2001, Instrução CVM nº 359, de 22 de janeiro de 2002, Instrução CVM nº 398, de 28 de outubro de 2003, Instrução CVM nº 399, de 21 de novembro de 2003, Instrução CVM nº 401, de 29 de dezembro de 2003, Instrução CVM nº 423, de 28 de setembro de 2005, Instrução CVM nº 426, de 28 de dezembro de 2005, Instrução CVM nº 462, de 26 de novembro de 2007, Instrução CVM nº 472, de 31 de outubro de 2008, Instrução CVM nº 480, de 7 de dezembro de 2009, Instrução CVM nº 504, de 21 de setembro de 2011, Instrução CVM nº 510, de 5 de dezembro de 2011, Instrução CVM nº 521, de 25 de abril de 2012, Instrução CVM nº 555, de 17 de dezembro de 2014, Instrução CVM nº 558, de 26 de março de 2015, Instrução CVM nº 560, de 27 de março de 2015, Instrução CVM nº 578, de 30 de agosto de 2016, Instrução CVM nº 588, de 13 de julho de 2017, e Instrução CVM nº 592, de 17 de novembro de 2017."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst609.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst609.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst609consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 609
 

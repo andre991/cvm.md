@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-406"
+id: "cvm:deliberacao:406"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "406"
 titulo: "Deliberação CVM 406"
+data: "2001-10-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a distribuição pública de Contratos de Investimento Coletivo (CIC) e ações de emissão de Fazendas Reunidas Boi Gordo S.A. no mercado de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli406.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-10-17"
 data_publicacao_dou: "2001-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a distribuição pública de Contratos de Investimento Coletivo (CIC) e ações de emissão de Fazendas Reunidas Boi Gordo S.A. no mercado de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli406.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli406.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 406
 

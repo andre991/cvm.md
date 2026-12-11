@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-101"
+id: "cvm:instrucao:101"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "101"
 titulo: "Instrução CVM 101"
+data: "1989-07-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. Revoga a Instrução 97/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst101.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-07-17"
 data_publicacao_dou: "1989-07-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. Revoga a Instrução 97/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst101.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst101.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 101
 

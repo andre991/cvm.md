@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-480"
+id: "cvm:deliberacao:480"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "480"
 titulo: "Deliberação CVM 480"
+data: "2005-02-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Empresas - SEP para conceder dispensa de divulgação de fato relevante na hipótese de que trata o art. 12, §5°, da Instrução 358/02."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-02-22"
 data_publicacao_dou: "2005-02-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Empresas - SEP para conceder dispensa de divulgação de fato relevante na hipótese de que trata o art. 12, §5°, da Instrução 358/02."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli480.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli480.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 480
 

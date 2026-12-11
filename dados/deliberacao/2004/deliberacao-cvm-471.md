@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-471"
+id: "cvm:deliberacao:471"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "471"
 titulo: "Deliberação CVM 471"
+data: "2004-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o empréstimo de PIBBs - Papéis de Índice Brasil Bovespa, registrados para negociação em bolsa de valores, mediante sua equiparação a ações, para esse efeito."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-07-23"
 data_publicacao_dou: "2004-07-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o empréstimo de PIBBs - Papéis de Índice Brasil Bovespa, registrados para negociação em bolsa de valores, mediante sua equiparação a ações, para esse efeito."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli471.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli471.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 471
 

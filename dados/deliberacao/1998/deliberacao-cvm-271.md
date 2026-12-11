@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-271"
+id: "cvm:deliberacao:271"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "271"
 titulo: "Deliberação CVM 271"
+data: "1998-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 257/98."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli271.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-14"
 data_publicacao_dou: "1998-08-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 257/98."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli271.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli271.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 271
 

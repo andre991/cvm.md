@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-337"
+id: "cvm:deliberacao:337"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "337"
 titulo: "Deliberação CVM 337"
+data: "2000-04-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a suspensão do registro de oferta pública voluntária de compra de ações emitidas por S.A. White Martins e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não ao leilão."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli337.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-14"
 data_publicacao_dou: "2000-04-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a suspensão do registro de oferta pública voluntária de compra de ações emitidas por S.A. White Martins e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não ao leilão."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli337.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli337.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 337
 

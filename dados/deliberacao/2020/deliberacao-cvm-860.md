@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-860"
+id: "cvm:deliberacao:860"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "860"
 titulo: "Deliberação CVM 860"
+data: "2020-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para dispensar a necessidade de apresentação do boletim de subscrição, documento previsto no item 4, Anexo II da Instrução CVM nº 400/03, no âmbito das ofertas públicas de distribuição."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli860.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-07-22"
 data_publicacao_dou: "2020-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para dispensar a necessidade de apresentação do boletim de subscrição, documento previsto no item 4, Anexo II da Instrução CVM nº 400/03, no âmbito das ofertas públicas de distribuição."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli860.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli860.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 860
 

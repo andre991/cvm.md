@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-213"
+id: "cvm:resolucao:213"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "213"
 titulo: "Resolução CVM 213"
+data: "2024-09-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 27, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol213.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-09-23"
 data_publicacao_dou: "2024-09-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 27, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol213.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol213.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 213
 

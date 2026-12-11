@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-269"
+id: "cvm:deliberacao:269"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "269"
 titulo: "Deliberação CVM 269"
+data: "1998-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 267/98."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli269.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-07"
 data_publicacao_dou: "1998-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 267/98."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli269.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli269.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 269
 

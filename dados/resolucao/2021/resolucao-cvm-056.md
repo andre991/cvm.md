@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-56"
+id: "cvm:resolucao:56"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "56"
 titulo: "Resolução CVM 56"
+data: "2021-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas sobre restituição e compensação no âmbito da Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol056.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-10-20"
 data_publicacao_dou: "2021-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas sobre restituição e compensação no âmbito da Comissão de Valores Mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol056.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol056.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 56
 

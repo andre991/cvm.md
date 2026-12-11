@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-381"
+id: "cvm:instrucao:381"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "381"
 titulo: "Instrução CVM 381"
+data: "2003-01-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação, pelas Entidades Auditadas, de informações sobre a prestação, pelo auditor independente, de outros serviços que não sejam de auditoria externa."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst381.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-01-14"
 data_publicacao_dou: "2003-01-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação, pelas Entidades Auditadas, de informações sobre a prestação, pelo auditor independente, de outros serviços que não sejam de auditoria externa."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst381.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst381.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 381
 

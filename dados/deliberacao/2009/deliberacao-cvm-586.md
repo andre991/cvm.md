@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-586"
+id: "cvm:deliberacao:586"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "586"
 titulo: "Deliberação CVM 586"
+data: "2009-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Forex Macro."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli586.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-08-11"
 data_publicacao_dou: "2009-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Forex Macro."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli586.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli586.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 586
 

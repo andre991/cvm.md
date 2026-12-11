@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-572"
+id: "cvm:deliberacao:572"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "572"
 titulo: "Deliberação CVM 572"
+data: "2009-04-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Thylon Consultoria Financeira Ltda., Sr. Cristian Carvalho Silva e Sr. Julio Reginato."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli572.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-04-14"
 data_publicacao_dou: "2009-04-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Thylon Consultoria Financeira Ltda., Sr. Cristian Carvalho Silva e Sr. Julio Reginato."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli572.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli572.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 572
 

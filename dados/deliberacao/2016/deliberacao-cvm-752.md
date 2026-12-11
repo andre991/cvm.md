@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-752"
+id: "cvm:deliberacao:752"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "752"
 titulo: "Deliberação CVM 752"
+data: "2016-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 734, de 17 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli752.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-04-15"
 data_publicacao_dou: "2016-04-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 734, de 17 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli752.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli752.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 752
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-577"
+id: "cvm:instrucao:577"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "577"
 titulo: "Instrução CVM 577"
+data: "2006-07-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o Plano Contábil dos Fundos de Investimento - COFI, anexo à Instrução CVM nº 438, de 12 de julho de 2006."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst577.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-07-12"
 data_publicacao_dou: "2016-07-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o Plano Contábil dos Fundos de Investimento - COFI, anexo à Instrução CVM nº 438, de 12 de julho de 2006."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst577.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst577.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 577
 

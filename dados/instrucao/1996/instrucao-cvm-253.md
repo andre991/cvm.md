@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-253"
+id: "cvm:instrucao:253"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "253"
 titulo: "Instrução CVM 253"
+data: "1996-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Amplia o conceito de empresa emergente e reduz o valor da quota dos Fundos de que trata a Instrução 209/94. Revoga a Instrução 246/96. Altera a Instrução 209/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst253.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-14"
 data_publicacao_dou: "1996-08-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Amplia o conceito de empresa emergente e reduz o valor da quota dos Fundos de que trata a Instrução 209/94. Revoga a Instrução 246/96. Altera a Instrução 209/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst253.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst253.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 253
 

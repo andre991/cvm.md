@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-379"
+id: "cvm:instrucao:379"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "379"
 titulo: "Instrução CVM 379"
+data: "2002-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a obrigatoriedade de prestação de informações sobre operações com valores mobiliários à CVM, pelas bolsas de valores, pelas bolsas de mercadorias e futuros, pelas entidades do mercado de balcão organizado e pelas câmaras de compensação e liquidação de operações com valores mobiliários. Revoga a Instrução 252/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst379.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-11-12"
 data_publicacao_dou: "2002-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a obrigatoriedade de prestação de informações sobre operações com valores mobiliários à CVM, pelas bolsas de valores, pelas bolsas de mercadorias e futuros, pelas entidades do mercado de balcão organizado e pelas câmaras de compensação e liquidação de operações com valores mobiliários. Revoga a Instrução 252/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst379.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst379.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 379
 

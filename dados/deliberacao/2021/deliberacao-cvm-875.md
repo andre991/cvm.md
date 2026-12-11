@@ -1,16 +1,20 @@
 ---
-id: "deliberacao-cvm-875"
+id: "cvm:deliberacao:875"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "875"
 titulo: "Deliberação CVM 875"
-data_assinatura: "2021-09-30"
+data: "2021-09-30"
 orgao: "Comissão de Valores Mobiliários"
-revogada: false
+situacao: "vigente"
 url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli875.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2021-09-30"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli875.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli875_consolidada.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 875
 

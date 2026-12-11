@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-438"
+id: "cvm:instrucao:438"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "438"
 titulo: "Instrução CVM 438"
+data: "2006-07-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Plano Contábil dos Fundos de Investimento - COFI. Revoga as Instruções 305/99; 340/00; 365/02; 375/02."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-07-12"
 data_publicacao_dou: "2006-07-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Plano Contábil dos Fundos de Investimento - COFI. Revoga as Instruções 305/99; 340/00; 365/02; 375/02."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst438.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst438.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst438consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 438
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-308"
+id: "cvm:deliberacao:308"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "308"
 titulo: "Deliberação CVM 308"
+data: "1999-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Chalet Agropecuária Ltda."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli308.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-07-16"
 data_publicacao_dou: "1999-07-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Chalet Agropecuária Ltda."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli308.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli308.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 308
 

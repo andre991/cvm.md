@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-229"
+id: "cvm:resolucao:229"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "229"
 titulo: "Resolução CVM 229"
+data: "2025-05-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 209, de 26 de agosto de 2024, e a Resolução CVM nº 210, de 26 de agosto de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol229.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-05-22"
 data_publicacao_dou: "2025-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 209, de 26 de agosto de 2024, e a Resolução CVM nº 210, de 26 de agosto de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol229.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol229.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 229
 

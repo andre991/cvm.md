@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-444"
+id: "cvm:instrucao:444"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "444"
 titulo: "Instrução CVM 444"
+data: "2006-12-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o funcionamento de Fundos de Investimento em Direitos Creditórios Não-Padronizados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-08"
 data_publicacao_dou: "2006-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o funcionamento de Fundos de Investimento em Direitos Creditórios Não-Padronizados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst444.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst444.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst444consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 444
 

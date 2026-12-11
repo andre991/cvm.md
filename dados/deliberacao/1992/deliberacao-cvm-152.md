@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-152"
+id: "cvm:deliberacao:152"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "152"
 titulo: "Deliberação CVM 152"
+data: "1992-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem seguidos nos casos de refazimento ou republicação de demonstrações contábeis das companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-09-17"
 data_publicacao_dou: "1992-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem seguidos nos casos de refazimento ou republicação de demonstrações contábeis das companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli152.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli152.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 152
 

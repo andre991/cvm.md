@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-218"
+id: "cvm:resolucao:218"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "218"
 titulo: "Resolução CVM 218"
+data: "2024-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CBPS nº 02 – Divulgações Relacionadas ao Clima, emitido pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade – CBPS. (Retificada no DOU de 01.11.2024)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol218.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-10-29"
 data_publicacao_dou: "2024-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CBPS nº 02 – Divulgações Relacionadas ao Clima, emitido pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade – CBPS. (Retificada no DOU de 01.11.2024)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol218.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol218.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 218
 

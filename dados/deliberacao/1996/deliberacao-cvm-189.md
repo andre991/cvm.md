@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-189"
+id: "cvm:deliberacao:189"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "189"
 titulo: "Deliberação CVM 189"
+data: "1996-04-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva de Assuntos Tributários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli189.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-04-26"
 data_publicacao_dou: "1996-05-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva de Assuntos Tributários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli189.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli189.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 189
 

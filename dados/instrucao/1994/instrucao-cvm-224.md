@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-224"
+id: "cvm:instrucao:224"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "224"
 titulo: "Instrução CVM 224"
+data: "1994-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera disposições na Instrução 40/84, que dispõe sobre a constituição e operação de clubes de investimento. Revoga a Instrução 66/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst224.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-12-20"
 data_publicacao_dou: "1994-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera disposições na Instrução 40/84, que dispõe sobre a constituição e operação de clubes de investimento. Revoga a Instrução 66/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst224.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst224.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 224
 

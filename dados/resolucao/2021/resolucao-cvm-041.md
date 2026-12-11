@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-41"
+id: "cvm:resolucao:41"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "41"
 titulo: "Resolução CVM 41"
+data: "2021-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamento Técnico nº 18, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol041.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-07-22"
 data_publicacao_dou: "2021-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamento Técnico nº 18, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol041.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol041.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 41
 

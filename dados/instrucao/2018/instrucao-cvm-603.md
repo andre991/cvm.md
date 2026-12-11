@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-603"
+id: "cvm:instrucao:603"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "603"
 titulo: "Instrução CVM 603"
+data: "2018-10-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos das Instruções CVM nº 414, de 30 de dezembro de 2004, nº 480, de 7 de dezembro de 2009, e nº 600, de 1º de agosto de 2018."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst603.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-10-31"
 data_publicacao_dou: "2018-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos das Instruções CVM nº 414, de 30 de dezembro de 2004, nº 480, de 7 de dezembro de 2009, e nº 600, de 1º de agosto de 2018."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst603.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst603.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 603
 

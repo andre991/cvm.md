@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-641"
+id: "cvm:deliberacao:641"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "641"
 titulo: "Deliberação CVM 641"
+data: "2010-10-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 03(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre demonstração dos fluxos de caixa. Revoga a Deliberação 547/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-10-05"
 data_publicacao_dou: "2010-10-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 03(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre demonstração dos fluxos de caixa. Revoga a Deliberação 547/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli641.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli641.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 641
 

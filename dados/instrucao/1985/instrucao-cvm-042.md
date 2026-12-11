@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-42"
+id: "cvm:instrucao:42"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "42"
 titulo: "Instrução CVM 42"
+data: "1985-02-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Regulamenta a prestação de informações relativas às negociações com ações realizadas no Mercado Secundário de Balcão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1985-02-28"
 data_publicacao_dou: "1985-03-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Regulamenta a prestação de informações relativas às negociações com ações realizadas no Mercado Secundário de Balcão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst042.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst042.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 42
 

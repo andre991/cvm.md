@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-329"
+id: "cvm:instrucao:329"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "329"
 titulo: "Instrução CVM 329"
+data: "2000-02-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o art. 109 da Instrução 302/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst329.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-02-28"
 data_publicacao_dou: "2000-03-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o art. 109 da Instrução 302/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst329.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst329.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 329
 

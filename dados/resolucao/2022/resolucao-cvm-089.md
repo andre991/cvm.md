@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-89"
+id: "cvm:resolucao:89"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "89"
 titulo: "Resolução CVM 89"
+data: "2022-05-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 20, emitido pelo Comitê de Pronunciamentos Contábeis – CPC. (Retificada no DOU de 11.05.2022 e de 12.05.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol089.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-06"
 data_publicacao_dou: "2022-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 20, emitido pelo Comitê de Pronunciamentos Contábeis – CPC. (Retificada no DOU de 11.05.2022 e de 12.05.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol089.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol089.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 89
 

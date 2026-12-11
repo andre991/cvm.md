@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-212"
+id: "cvm:instrucao:212"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "212"
 titulo: "Instrução CVM 212"
+data: "1994-05-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agentes emissor de certificados. Altera o disposto no art. 21 da Instrução 89/88. (Retificada no DOU de 12.05.94)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst212.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-05-06"
 data_publicacao_dou: "1994-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agentes emissor de certificados. Altera o disposto no art. 21 da Instrução 89/88. (Retificada no DOU de 12.05.94)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst212.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst212.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 212
 

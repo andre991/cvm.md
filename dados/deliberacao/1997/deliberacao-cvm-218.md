@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-218"
+id: "cvm:deliberacao:218"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "218"
 titulo: "Deliberação CVM 218"
+data: "1997-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 197/96, no que diz respeito à subordinação das Gerências de Orientação a Investidores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli218.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-07-24"
 data_publicacao_dou: "1997-07-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 197/96, no que diz respeito à subordinação das Gerências de Orientação a Investidores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli218.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli218.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 218
 

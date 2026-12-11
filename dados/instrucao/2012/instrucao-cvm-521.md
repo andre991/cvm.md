@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-521"
+id: "cvm:instrucao:521"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "521"
 titulo: "Instrução CVM 521"
+data: "2012-04-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst521.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-04-25"
 data_publicacao_dou: "2012-04-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst521.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst521.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst521consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 521
 

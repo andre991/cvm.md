@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-241"
+id: "cvm:instrucao:241"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "241"
 titulo: "Instrução CVM 241"
+data: "1996-01-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre constituição, funcionamento e administração de fundos mútuos de investimento em ações - carteira livre destinados à participação no leilão de privatização de companhia aberta específica incluída no Programa Nacional de Desestatização - PND."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst241.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-01-12"
 data_publicacao_dou: "1996-01-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre constituição, funcionamento e administração de fundos mútuos de investimento em ações - carteira livre destinados à participação no leilão de privatização de companhia aberta específica incluída no Programa Nacional de Desestatização - PND."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst241.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst241.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 241
 

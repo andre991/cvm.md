@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-900"
+id: "cvm:deliberacao:900"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "900"
 titulo: "Deliberação CVM 900"
+data: "2025-07-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 21, de 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-07-08"
 data_publicacao_dou: "2025-07-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 21, de 25 de fevereiro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli900.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli900.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 900
 

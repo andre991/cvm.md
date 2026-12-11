@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-728"
+id: "cvm:deliberacao:728"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "728"
 titulo: "Deliberação CVM 728"
+data: "2014-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o documento de Revisão de Pronunciamentos Técnicos nº 06 referente aos Pronunciamentos CPC 04, CPC 05, CPC 10, CPC 15, CPC 22, CPC 25, CPC 26, CPC 27, CPC 28, CPC 33, CPC 38, CPC 39 e CPC 46 emitidos pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli728.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-11-25"
 data_publicacao_dou: "2014-11-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o documento de Revisão de Pronunciamentos Técnicos nº 06 referente aos Pronunciamentos CPC 04, CPC 05, CPC 10, CPC 15, CPC 22, CPC 25, CPC 26, CPC 27, CPC 28, CPC 33, CPC 38, CPC 39 e CPC 46 emitidos pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli728.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli728.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 728
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-556"
+id: "cvm:instrucao:556"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "556"
 titulo: "Instrução CVM 556"
+data: "2015-01-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 265/97 e da Instrução 427/06. (Retificada no DOU de 26.01.15)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst556.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-01-22"
 data_publicacao_dou: "2015-01-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 265/97 e da Instrução 427/06. (Retificada no DOU de 26.01.15)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst556.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst556.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 556
 

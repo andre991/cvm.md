@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-370"
+id: "cvm:instrucao:370"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "370"
 titulo: "Instrução CVM 370"
+data: "2002-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera os arts. 25 e 26 da Instrução 13/80, acrescenta o § 1º e renumera o parágrafo único do art. 20 da Instrução 88/88, e altera o art. 6º da Instrução 286/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst370.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-18"
 data_publicacao_dou: "2002-06-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera os arts. 25 e 26 da Instrução 13/80, acrescenta o § 1º e renumera o parágrafo único do art. 20 da Instrução 88/88, e altera o art. 6º da Instrução 286/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst370.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst370.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 370
 

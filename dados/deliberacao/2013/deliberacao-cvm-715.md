@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-715"
+id: "cvm:deliberacao:715"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "715"
 titulo: "Deliberação CVM 715"
+data: "2013-10-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - kairos Consultoria e Investimentos Ltda, Sr. Kairton Batista Lima, Sr. Willians Rafael Faria e Sr. Robson de Paula Santos."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli715.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-10-08"
 data_publicacao_dou: "2013-10-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - kairos Consultoria e Investimentos Ltda, Sr. Kairton Batista Lima, Sr. Willians Rafael Faria e Sr. Robson de Paula Santos."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli715.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli715.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 715
 

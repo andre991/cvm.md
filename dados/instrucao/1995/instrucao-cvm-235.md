@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-235"
+id: "cvm:instrucao:235"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "235"
 titulo: "Instrução CVM 235"
+data: "1995-03-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação, em Nota Explicativa, do valor de mercado dos instrumentos financeiros, reconhecidos ou não nas demonstrações financeiras das companhias abertas e dá outras providências. (Retificada no DOU de 31.03.95)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst235.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-03-23"
 data_publicacao_dou: "1995-03-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação, em Nota Explicativa, do valor de mercado dos instrumentos financeiros, reconhecidos ou não nas demonstrações financeiras das companhias abertas e dá outras providências. (Retificada no DOU de 31.03.95)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst235.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst235.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 235
 

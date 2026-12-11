@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-260"
+id: "cvm:deliberacao:260"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "260"
 titulo: "Deliberação CVM 260"
+data: "1998-06-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Margem Distribuidora de Títulos e Valores Mobiliários, a Margem Corretora de Valores e Armando Margem Filho não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli260.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-04"
 data_publicacao_dou: "1998-06-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Margem Distribuidora de Títulos e Valores Mobiliários, a Margem Corretora de Valores e Armando Margem Filho não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli260.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli260.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 260
 

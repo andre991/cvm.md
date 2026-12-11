@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-848"
+id: "cvm:deliberacao:848"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "848"
 titulo: "Deliberação CVM 848"
+data: "2020-03-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga determinados prazos com vencimento no exercício de 2020 previstos em regulamentação editada pela CVM, bem como o término do período de vacância da Instrução CVM nº 617, de 5 de dezembro de 2019, dispõe sobre a suspensão dos prazos dos processos administrativos sancionadores, de que trata a Medida Provisória n° 928, de 2020, enquanto perdurar o estado de calamidade de que trata o Decreto Legislativo nº 6, de 2020, e promove alterações temporárias na Instrução CVM nº 476, de 16 de janeiro de 2009 e na Instrução CVM nº 566, de 31 de julho de 2015. (Retificada no DOU de 30.03.2020)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli848.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-25"
 data_publicacao_dou: "2020-03-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga determinados prazos com vencimento no exercício de 2020 previstos em regulamentação editada pela CVM, bem como o término do período de vacância da Instrução CVM nº 617, de 5 de dezembro de 2019, dispõe sobre a suspensão dos prazos dos processos administrativos sancionadores, de que trata a Medida Provisória n° 928, de 2020, enquanto perdurar o estado de calamidade de que trata o Decreto Legislativo nº 6, de 2020, e promove alterações temporárias na Instrução CVM nº 476, de 16 de janeiro de 2009 e na Instrução CVM nº 566, de 31 de julho de 2015. (Retificada no DOU de 30.03.2020)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli848.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli848.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 848
 

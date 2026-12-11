@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-104"
+id: "cvm:resolucao:104"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "104"
 titulo: "Resolução CVM 104"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 23 do Comitê de Pronunciamentos Contábeis – CPC, que trata de políticas contábeis, mudança de estimativa e retificação de erro."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 23 do Comitê de Pronunciamentos Contábeis – CPC, que trata de políticas contábeis, mudança de estimativa e retificação de erro."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol104.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol104.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 104
 

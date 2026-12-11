@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-333"
+id: "cvm:instrucao:333"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "333"
 titulo: "Instrução CVM 333"
+data: "2000-04-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações irregulares no mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst333.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-06"
 data_publicacao_dou: "2000-04-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações irregulares no mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst333.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst333.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 333
 

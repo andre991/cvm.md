@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-134"
+id: "cvm:deliberacao:134"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "134"
 titulo: "Deliberação CVM 134"
+data: "1991-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Transfere para Brasília-DF, a partir desta data, a GNC."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-09-17"
 data_publicacao_dou: "1991-09-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Transfere para Brasília-DF, a partir desta data, a GNC."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli134.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli134.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 134
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-853"
+id: "cvm:deliberacao:853"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "853"
 titulo: "Deliberação CVM 853"
+data: "2020-04-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Promove alteração temporária de determinados prazos previstos na Instrução CVM n° 356, de 17 de dezembro de 2001 e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli853.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-22"
 data_publicacao_dou: "2020-04-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Promove alteração temporária de determinados prazos previstos na Instrução CVM n° 356, de 17 de dezembro de 2001 e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli853.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli853.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 853
 

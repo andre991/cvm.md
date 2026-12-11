@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-385"
+id: "cvm:instrucao:385"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "385"
 titulo: "Instrução CVM 385"
+data: "2003-03-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga o término do prazo a que se refere o inciso I do art. 21 da Instrução 382/03, que estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro de operações em bolsas de valores e de bolsas de mercadorias e futuros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst385.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-03-25"
 data_publicacao_dou: "2003-03-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga o término do prazo a que se refere o inciso I do art. 21 da Instrução 382/03, que estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro de operações em bolsas de valores e de bolsas de mercadorias e futuros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst385.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst385.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 385
 

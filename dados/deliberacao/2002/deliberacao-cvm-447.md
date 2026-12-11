@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-447"
+id: "cvm:deliberacao:447"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "447"
 titulo: "Deliberação CVM 447"
+data: "2002-09-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o parcelamento de débitos relativos à taxa de fiscalização de que trata a Lei nº 7.940/89, dos débitos originários de multa aplicada em Inquérito Administrativo, nos termos do inciso II da Lei nº 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. Revoga a Deliberação 293/99. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli447.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-09-24"
 data_publicacao_dou: "2002-09-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o parcelamento de débitos relativos à taxa de fiscalização de que trata a Lei nº 7.940/89, dos débitos originários de multa aplicada em Inquérito Administrativo, nos termos do inciso II da Lei nº 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. Revoga a Deliberação 293/99. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli447.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli447.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli447consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 447
 

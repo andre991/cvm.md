@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-517"
+id: "cvm:deliberacao:517"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "517"
 titulo: "Deliberação CVM 517"
+data: "2007-03-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta Pública Irregular de Ações mediante a utilização de publicidade - Mineração Titã Minas S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli517.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-03-07"
 data_publicacao_dou: "2007-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta Pública Irregular de Ações mediante a utilização de publicidade - Mineração Titã Minas S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli517.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli517.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 517
 

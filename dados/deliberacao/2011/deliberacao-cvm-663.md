@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-663"
+id: "cvm:deliberacao:663"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "663"
 titulo: "Deliberação CVM 663"
+data: "2011-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Privatiers Asset Management e Sr. Cristiano Zen."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli663.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-07-13"
 data_publicacao_dou: "2011-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Privatiers Asset Management e Sr. Cristiano Zen."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli663.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli663.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 663
 

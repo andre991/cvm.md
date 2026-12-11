@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-644"
+id: "cvm:deliberacao:644"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "644"
 titulo: "Deliberação CVM 644"
+data: "2010-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis sobre ativo intangível. Revoga a Deliberação 553/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-11-30"
 data_publicacao_dou: "2010-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis sobre ativo intangível. Revoga a Deliberação 553/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli644.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli644.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 644
 

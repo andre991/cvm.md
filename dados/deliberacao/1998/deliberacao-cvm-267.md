@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-267"
+id: "cvm:deliberacao:267"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "267"
 titulo: "Deliberação CVM 267"
+data: "1998-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias e preferenciais de emissão da CETERP - Centrais Telefônicas de Ribeirão Preto S/A."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli267.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-24"
 data_publicacao_dou: "1998-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias e preferenciais de emissão da CETERP - Centrais Telefônicas de Ribeirão Preto S/A."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli267.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli267.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 267
 

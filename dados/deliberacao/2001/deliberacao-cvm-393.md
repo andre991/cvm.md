@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-393"
+id: "cvm:deliberacao:393"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "393"
 titulo: "Deliberação CVM 393"
+data: "2001-05-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 308/99, que suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo de emissão de Chalet Agropecuária Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli393.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-05-16"
 data_publicacao_dou: "2001-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 308/99, que suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo de emissão de Chalet Agropecuária Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli393.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli393.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 393
 

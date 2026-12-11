@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-602"
+id: "cvm:instrucao:602"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "602"
 titulo: "Instrução CVM 602"
+data: "2018-08-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro. Revoga a Deliberação 734/15."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst602.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-27"
 data_publicacao_dou: "2018-08-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de contratos de investimento coletivo hoteleiro. Revoga a Deliberação 734/15."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst602.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst602.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 602
 

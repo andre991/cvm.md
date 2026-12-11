@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-156"
+id: "cvm:deliberacao:156"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "156"
 titulo: "Deliberação CVM 156"
+data: "1993-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Internacionalização e Desenvolvimento para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Carteira de Títulos e Valores Mobiliários - Conta Coletiva - na forma prevista no Regulamento Anexo IV. (Retificada no DOU 27.07.93)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli156.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-07-16"
 data_publicacao_dou: "1993-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Internacionalização e Desenvolvimento para o fim de baixar Atos Declaratórios autorizando a constituição, no Brasil, de Carteira de Títulos e Valores Mobiliários e Carteira de Títulos e Valores Mobiliários - Conta Coletiva - na forma prevista no Regulamento Anexo IV. (Retificada no DOU 27.07.93)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli156.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli156.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 156
 

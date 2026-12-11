@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-156"
+id: "cvm:resolucao:156"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "156"
 titulo: "Resolução CVM 156"
+data: "2022-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol156.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-23"
 data_publicacao_dou: "2022-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol156.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol156.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 156
 

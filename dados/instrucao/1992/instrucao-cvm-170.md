@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-170"
+id: "cvm:instrucao:170"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "170"
 titulo: "Instrução CVM 170"
+data: "1992-01-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece critérios contábeis a serem adotados no registro da reserva de reavaliação e na escrituração do resultado da equivalência patrimonial de investimento no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst170.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-03"
 data_publicacao_dou: "1992-01-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece critérios contábeis a serem adotados no registro da reserva de reavaliação e na escrituração do resultado da equivalência patrimonial de investimento no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst170.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst170.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst170consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 170
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-99"
+id: "cvm:instrucao:99"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "99"
 titulo: "Instrução CVM 99"
+data: "1989-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a remessa de relação de comitentes à CVM. ."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-06-13"
 data_publicacao_dou: "1989-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a remessa de relação de comitentes à CVM. ."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst099.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst099.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 99
 

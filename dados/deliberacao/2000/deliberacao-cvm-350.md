@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-350"
+id: "cvm:deliberacao:350"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "350"
 titulo: "Deliberação CVM 350"
+data: "2000-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a dispensa de realização da assembléia geral de cotistas para a aprovação da incorporação de Fundos Mútuos de Privatização - FGTS, constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli350.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-08-11"
 data_publicacao_dou: "2000-08-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a dispensa de realização da assembléia geral de cotistas para a aprovação da incorporação de Fundos Mútuos de Privatização - FGTS, constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli350.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli350.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 350
 

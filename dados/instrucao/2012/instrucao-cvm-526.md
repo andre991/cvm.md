@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-526"
+id: "cvm:instrucao:526"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "526"
 titulo: "Instrução CVM 526"
+data: "2012-09-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera artigo da Instrução 505/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst526.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-09-21"
 data_publicacao_dou: "2012-09-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera artigo da Instrução 505/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst526.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst526.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 526
 

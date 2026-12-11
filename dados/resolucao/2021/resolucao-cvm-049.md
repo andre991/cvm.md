@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-49"
+id: "cvm:resolucao:49"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "49"
 titulo: "Resolução CVM 49"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Revoga as Deliberações CVM nº 749, de 15 de janeiro de 2016, e nº 857, de 2 de junho de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol049.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Revoga as Deliberações CVM nº 749, de 15 de janeiro de 2016, e nº 857, de 2 de junho de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol049.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol049.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 49
 

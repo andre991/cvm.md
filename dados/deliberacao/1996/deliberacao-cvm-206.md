@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-206"
+id: "cvm:deliberacao:206"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "206"
 titulo: "Deliberação CVM 206"
+data: "1996-11-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o prazo previsto na Deliberação 183/95 para reversão das reavaliações contabilizadas antes de 1º de julho de 1995, sobre a possibilidade de reversão da Reserva de Correção Especial - Lei 8.200/91, e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-11-29"
 data_publicacao_dou: "1996-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o prazo previsto na Deliberação 183/95 para reversão das reavaliações contabilizadas antes de 1º de julho de 1995, sobre a possibilidade de reversão da Reserva de Correção Especial - Lei 8.200/91, e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli206.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli206.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 206
 

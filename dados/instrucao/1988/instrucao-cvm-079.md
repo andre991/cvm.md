@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-79"
+id: "cvm:instrucao:79"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "79"
 titulo: "Instrução CVM 79"
+data: "1988-05-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "ALTERA disposições da Instrução 56/86 e da Instrução 62/87, que dispõem sobre valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-05-31"
 data_publicacao_dou: "1988-06-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "ALTERA disposições da Instrução 56/86 e da Instrução 62/87, que dispõem sobre valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst079.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst079.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 79
 

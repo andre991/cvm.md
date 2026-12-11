@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-298"
+id: "cvm:instrucao:298"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "298"
 titulo: "Instrução CVM 298"
+data: "1999-01-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta o art. 6º-A à Instrução 174/92 que dispõe sobre negociação de carteiras selecionadas de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst298.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-01-18"
 data_publicacao_dou: "1999-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta o art. 6º-A à Instrução 174/92 que dispõe sobre negociação de carteiras selecionadas de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst298.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst298.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 298
 

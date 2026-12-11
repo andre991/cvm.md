@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-251"
+id: "cvm:deliberacao:251"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "251"
 titulo: "Deliberação CVM 251"
+data: "1998-05-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Câmara Comercial Industrial e Administrativa de São Paulo Ltda., Marco Antônio Miranda Carranca, Pedro Luiz Ricci, José Ivan Gibin de Mattos, Edgar da Roz Jr., Maurício Martins, Ruy Xavier de Barros, Robson B. Silva e Sônia Regina Manzoni não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli251.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-18"
 data_publicacao_dou: "1998-05-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Câmara Comercial Industrial e Administrativa de São Paulo Ltda., Marco Antônio Miranda Carranca, Pedro Luiz Ricci, José Ivan Gibin de Mattos, Edgar da Roz Jr., Maurício Martins, Ruy Xavier de Barros, Robson B. Silva e Sônia Regina Manzoni não estão autorizados por esta Autarquia a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli251.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli251.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 251
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-579"
+id: "cvm:instrucao:579"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "579"
 titulo: "Instrução CVM 579"
+data: "2016-08-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das demonstrações contábeis dos Fundos de Investimento em Participações. (Retificada no DOU de 15.12.16)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst579.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-08-30"
 data_publicacao_dou: "2016-08-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das demonstrações contábeis dos Fundos de Investimento em Participações. (Retificada no DOU de 15.12.16)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst579.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst579.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 579
 

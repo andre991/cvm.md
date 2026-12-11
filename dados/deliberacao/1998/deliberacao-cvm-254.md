@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-254"
+id: "cvm:deliberacao:254"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "254"
 titulo: "Deliberação CVM 254"
+data: "1998-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a P. R. Corretora e Consultoria Ltda., Rogério Silva de Sousa e Maria do Nascimento Coury, e o procurador da empresa, Paulo Jorge Coury Júnior, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli254.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-20"
 data_publicacao_dou: "1998-05-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a P. R. Corretora e Consultoria Ltda., Rogério Silva de Sousa e Maria do Nascimento Coury, e o procurador da empresa, Paulo Jorge Coury Júnior, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli254.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli254.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 254
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-212"
+id: "cvm:resolucao:212"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "212"
 titulo: "Resolução CVM 212"
+data: "2024-09-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 09 (R3) – Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial, emitida pelo Comitê de Pronunciamentos Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol212.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-09-23"
 data_publicacao_dou: "2024-09-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 09 (R3) – Demonstrações Contábeis Individuais, Demonstrações Separadas, Demonstrações Consolidadas e Aplicação do Método da Equivalência Patrimonial, emitida pelo Comitê de Pronunciamentos Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol212.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol212.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 212
 

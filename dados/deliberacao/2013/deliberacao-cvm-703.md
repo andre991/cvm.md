@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-703"
+id: "cvm:deliberacao:703"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "703"
 titulo: "Deliberação CVM 703"
+data: "2013-02-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Genesis Consultoria Ltda - ME e Sr. Aigo Judson Pyles."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli703.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-02-21"
 data_publicacao_dou: "2013-02-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Genesis Consultoria Ltda - ME e Sr. Aigo Judson Pyles."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli703.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli703.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 703
 

@@ -1,15 +1,19 @@
 ---
-id: "resolucao-cvm-122"
+id: "cvm:resolucao:122"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "122"
 titulo: "Resolução CVM 122"
-data_assinatura: "2022-06-03"
+data: "2022-06-03"
 orgao: "Comissão de Valores Mobiliários"
-revogada: false
+situacao: "vigente"
 url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol122.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2022-06-03"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol122.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 122
 

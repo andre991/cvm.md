@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-151"
+id: "cvm:deliberacao:151"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "151"
 titulo: "Deliberação CVM 151"
+data: "1992-09-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa a aplicação da condição estabelecida no inciso I, do artigo 6º da Instrução 82/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli151.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-09-03"
 data_publicacao_dou: "1992-09-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa a aplicação da condição estabelecida no inciso I, do artigo 6º da Instrução 82/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli151.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli151.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 151
 

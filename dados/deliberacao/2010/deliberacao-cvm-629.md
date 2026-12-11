@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-629"
+id: "cvm:deliberacao:629"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "629"
 titulo: "Deliberação CVM 629"
+data: "2010-05-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 569/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-05-18"
 data_publicacao_dou: "2010-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 569/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli629.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli629.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 629
 

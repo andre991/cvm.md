@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-538"
+id: "cvm:deliberacao:538"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "538"
 titulo: "Deliberação CVM 538"
+data: "2008-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os processos administrativos sancionadores. Revoga as Deliberações 457/02; 470/04; 490/05; 504/06; 514/06; 523/07. Altera a Deliberação 486/05. (Retificada no DOU de 23.07.09)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli538.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-03-05"
 data_publicacao_dou: "2008-03-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os processos administrativos sancionadores. Revoga as Deliberações 457/02; 470/04; 490/05; 504/06; 514/06; 523/07. Altera a Deliberação 486/05. (Retificada no DOU de 23.07.09)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli538.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli538.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli538consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 538
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-65"
+id: "cvm:resolucao:65"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "65"
 titulo: "Resolução CVM 65"
+data: "2022-02-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 45, de 31 de agosto de 2021, e CVM nº 46, de 31 de agosto de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-02-10"
 data_publicacao_dou: "2022-02-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 45, de 31 de agosto de 2021, e CVM nº 46, de 31 de agosto de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol065.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol065.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 65
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-178"
+id: "cvm:deliberacao:178"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "178"
 titulo: "Deliberação CVM 178"
+data: "1995-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação periódica ao mercado da denominação das companhias abertas que não mantiverem atualizado o seu registro de companhia."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli178.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-13"
 data_publicacao_dou: "1995-02-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação periódica ao mercado da denominação das companhias abertas que não mantiverem atualizado o seu registro de companhia."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli178.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli178.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 178
 

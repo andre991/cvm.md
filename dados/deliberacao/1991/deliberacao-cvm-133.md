@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-133"
+id: "cvm:deliberacao:133"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "133"
 titulo: "Deliberação CVM 133"
+data: "1991-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina a suspensão das negociações por parte do comitente Prescontrol Prestações de Serviços Técnicos S/C Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-09-17"
 data_publicacao_dou: "1991-09-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina a suspensão das negociações por parte do comitente Prescontrol Prestações de Serviços Técnicos S/C Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli133.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli133.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 133
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-518"
+id: "cvm:instrucao:518"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "518"
 titulo: "Instrução CVM 518"
+data: "2012-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst518.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-01-23"
 data_publicacao_dou: "2012-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst518.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst518.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 518
 

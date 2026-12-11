@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-578"
+id: "cvm:instrucao:578"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "578"
 titulo: "Instrução CVM 578"
+data: "2016-08-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações. Revoga as Instruções 209/94, 225/94, 236/95, 253/96, 278/98, 363/02, 368/02, 391/03, 406/04; os arts. 1º, 2,º 5º e 6º da Instrução 435/06; o art. 15 da Instrução 450/07; as Instruções 453/07, 460/07, 496/11; os arts. 2º e 4º da Instrução 498/11; as Instruções 501/11, 535/13, 540/13. (Retificada no DOU de 02.09.16) (Retificada no DOU de 13.09.16)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst578.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-08-30"
 data_publicacao_dou: "2016-08-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações. Revoga as Instruções 209/94, 225/94, 236/95, 253/96, 278/98, 363/02, 368/02, 391/03, 406/04; os arts. 1º, 2,º 5º e 6º da Instrução 435/06; o art. 15 da Instrução 450/07; as Instruções 453/07, 460/07, 496/11; os arts. 2º e 4º da Instrução 498/11; as Instruções 501/11, 535/13, 540/13. (Retificada no DOU de 02.09.16) (Retificada no DOU de 13.09.16)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst578.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst578.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst578consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 578
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-139"
+id: "cvm:resolucao:139"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "139"
 titulo: "Resolução CVM 139"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica o Pronunciamento Técnico CPC 42 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre contabilidade em economia hiperinflacionária."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica o Pronunciamento Técnico CPC 42 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre contabilidade em economia hiperinflacionária."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol139.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol139.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 139
 

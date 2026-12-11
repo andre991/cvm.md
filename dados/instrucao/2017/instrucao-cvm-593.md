@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-593"
+id: "cvm:instrucao:593"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "593"
 titulo: "Instrução CVM 593"
+data: "2017-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos das Instruções CVM nº 497, de 3 de junho de 2011, nº 539, de 13 de novembro de 2013, e nº 558, de 26 de março de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst593.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-11-17"
 data_publicacao_dou: "2017-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos das Instruções CVM nº 497, de 3 de junho de 2011, nº 539, de 13 de novembro de 2013, e nº 558, de 26 de março de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst593.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst593.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst593consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 593
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-277"
+id: "cvm:deliberacao:277"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "277"
 titulo: "Deliberação CVM 277"
+data: "1998-08-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli277.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-28"
 data_publicacao_dou: "1998-09-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli277.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli277.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 277
 

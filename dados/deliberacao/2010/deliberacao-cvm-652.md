@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-652"
+id: "cvm:deliberacao:652"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "652"
 titulo: "Deliberação CVM 652"
+data: "2010-12-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 16 do Comitê de Pronunciamentos Contábeis, que trata da extinção de passivos financeiros com instrumentos patrimoniais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli652.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-14"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 16 do Comitê de Pronunciamentos Contábeis, que trata da extinção de passivos financeiros com instrumentos patrimoniais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli652.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli652.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 652
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-823"
+id: "cvm:deliberacao:823"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "823"
 titulo: "Deliberação CVM 823"
+data: "2019-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 598, de 03 de maio de 2018."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli823.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-07-16"
 data_publicacao_dou: "2019-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 598, de 03 de maio de 2018."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli823.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli823.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 823
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-126"
+id: "cvm:resolucao:126"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "126"
 titulo: "Resolução CVM 126"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação da Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis – CPC, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação da Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis – CPC, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol126.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol126.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 126
 

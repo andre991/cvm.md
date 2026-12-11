@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-64"
+id: "cvm:resolucao:64"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "64"
 titulo: "Resolução CVM 64"
+data: "2022-02-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 13, de 18 de novembro de 2020. (Retificada no DOU de 09.02.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol064.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-02-07"
 data_publicacao_dou: "2022-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 13, de 18 de novembro de 2020. (Retificada no DOU de 09.02.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol064.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol064.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 64
 

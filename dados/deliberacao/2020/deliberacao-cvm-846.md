@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-846"
+id: "cvm:deliberacao:846"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "846"
 titulo: "Deliberação CVM 846"
+data: "2020-03-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga o período de interrupção do prazo de análise das ofertas públicas de distribuição de valores mobiliários submetidas a registro bem como aquele referente ao registro de emissor."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli846.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-16"
 data_publicacao_dou: "2020-03-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga o período de interrupção do prazo de análise das ofertas públicas de distribuição de valores mobiliários submetidas a registro bem como aquele referente ao registro de emissor."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli846.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli846.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 846
 

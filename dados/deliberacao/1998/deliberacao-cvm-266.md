@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-266"
+id: "cvm:deliberacao:266"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "266"
 titulo: "Deliberação CVM 266"
+data: "1998-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias de emissão da ELEKTRO - Eletricidade e Serviços S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli266.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-10"
 data_publicacao_dou: "1998-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de ações ordinárias de emissão da ELEKTRO - Eletricidade e Serviços S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli266.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli266.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 266
 

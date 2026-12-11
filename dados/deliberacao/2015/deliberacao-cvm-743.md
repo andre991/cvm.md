@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-743"
+id: "cvm:deliberacao:743"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "743"
 titulo: "Deliberação CVM 743"
+data: "2015-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976 e do art. 3º da Instrução CVM nº 306, de 5 de maio de 1999."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli743.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-25"
 data_publicacao_dou: "2015-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976 e do art. 3º da Instrução CVM nº 306, de 5 de maio de 1999."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli743.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli743.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 743
 

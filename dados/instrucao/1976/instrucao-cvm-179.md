@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-179"
+id: "cvm:instrucao:179"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "179"
 titulo: "Instrução CVM 179"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre fluxo de informações para acompanhamento de mercado, consideradas relevantes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "1992-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre fluxo de informações para acompanhamento de mercado, consideradas relevantes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst179.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst179.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst179consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 179
 

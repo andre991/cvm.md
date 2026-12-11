@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-722"
+id: "cvm:deliberacao:722"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "722"
 titulo: "Deliberação CVM 722"
+data: "2014-06-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – American Business Corporation Shares Brasil Ltda e Sr. Fabio Gustavo Mio Saito."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli722.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-06-24"
 data_publicacao_dou: "2014-06-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – American Business Corporation Shares Brasil Ltda e Sr. Fabio Gustavo Mio Saito."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli722.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli722.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 722
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-407"
+id: "cvm:instrucao:407"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "407"
 titulo: "Instrução CVM 407"
+data: "2004-05-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 405/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-05-10"
 data_publicacao_dou: "2004-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 405/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst407.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst407.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 407
 

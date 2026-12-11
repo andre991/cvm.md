@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-739"
+id: "cvm:deliberacao:739"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "739"
 titulo: "Deliberação CVM 739"
+data: "2015-11-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 08 referente aos Pronunciamentos CPC 01 (R1), CPC 04 (R1), CPC 06 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 21 (R1), CPC 22, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 33 (R1), CPC 36 (R3), CPC 37 (R1), CPC 40 (R1) e CPC 45 emitidos pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli739.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-05"
 data_publicacao_dou: "2015-11-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 08 referente aos Pronunciamentos CPC 01 (R1), CPC 04 (R1), CPC 06 (R1), CPC 18 (R2), CPC 19 (R2), CPC 20 (R1), CPC 21 (R1), CPC 22, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 33 (R1), CPC 36 (R3), CPC 37 (R1), CPC 40 (R1) e CPC 45 emitidos pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli739.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli739.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 739
 

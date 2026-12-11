@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-829"
+id: "cvm:deliberacao:829"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "829"
 titulo: "Deliberação CVM 829"
+data: "2019-09-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a realização, pelas companhias abertas, das publicações ordenadas na Lei nº 6.404, de 15 de dezembro de 1976, de acordo com a nova redação dada ao art. 289 pela Medida Provisória nº 892, de 5 de agosto de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli829.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-09-27"
 data_publicacao_dou: "2019-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a realização, pelas companhias abertas, das publicações ordenadas na Lei nº 6.404, de 15 de dezembro de 1976, de acordo com a nova redação dada ao art. 289 pela Medida Provisória nº 892, de 5 de agosto de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli829.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli829.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 829
 

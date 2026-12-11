@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-167"
+id: "cvm:deliberacao:167"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "167"
 titulo: "Deliberação CVM 167"
+data: "1994-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre relações institucionais internacionais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli167.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-03-29"
 data_publicacao_dou: "1994-04-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre relações institucionais internacionais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli167.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli167.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 167
 

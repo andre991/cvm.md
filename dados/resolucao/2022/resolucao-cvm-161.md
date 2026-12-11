@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-161"
+id: "cvm:resolucao:161"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "161"
 titulo: "Resolução CVM 161"
+data: "2022-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários e sobre as regras, procedimentos e controles internos a serem observados na intermediação de tais ofertas."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-07-13"
 data_publicacao_dou: "2022-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de coordenadores de ofertas públicas de distribuição de valores mobiliários e sobre as regras, procedimentos e controles internos a serem observados na intermediação de tais ofertas."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol161.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol161.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol161consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 161
 

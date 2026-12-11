@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-315"
+id: "cvm:instrucao:315"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "315"
 titulo: "Instrução CVM 315"
+data: "1999-09-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece o procedimento de análise preliminar confidencial de pedidos de registro de emissão e distribuição pública de valores mobiliários e de companhia aberta nas condições que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst315.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-09-24"
 data_publicacao_dou: "1999-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece o procedimento de análise preliminar confidencial de pedidos de registro de emissão e distribuição pública de valores mobiliários e de companhia aberta nas condições que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst315.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst315.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 315
 

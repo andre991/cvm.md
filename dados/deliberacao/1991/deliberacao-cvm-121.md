@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-121"
+id: "cvm:deliberacao:121"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "121"
 titulo: "Deliberação CVM 121"
+data: "1991-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Relações com os Investidores para autorizar a administração de carteiras de valores mobiliários mantidas no País por investidores institucionais estrangeiros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-06-13"
 data_publicacao_dou: "1991-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Relações com os Investidores para autorizar a administração de carteiras de valores mobiliários mantidas no País por investidores institucionais estrangeiros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli121.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli121.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 121
 

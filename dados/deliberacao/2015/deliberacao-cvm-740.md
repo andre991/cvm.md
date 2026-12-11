@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-740"
+id: "cvm:deliberacao:740"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "740"
 titulo: "Deliberação CVM 740"
+data: "2015-11-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de administradores de carteiras de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli740.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-11"
 data_publicacao_dou: "2015-11-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova exames para a comprovação de qualificação técnica no processo de obtenção de autorização de administradores de carteiras de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli740.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli740.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 740
 

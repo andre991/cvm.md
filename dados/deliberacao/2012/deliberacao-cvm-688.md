@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-688"
+id: "cvm:deliberacao:688"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "688"
 titulo: "Deliberação CVM 688"
+data: "2012-10-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 18(R1) do Comitê de Pronunciamentos Contábeis, que trata de Investimento em coligada e em controlada. Revoga a Deliberação 605/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli688.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-10-02"
 data_publicacao_dou: "2012-10-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 18(R1) do Comitê de Pronunciamentos Contábeis, que trata de Investimento em coligada e em controlada. Revoga a Deliberação 605/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli688.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli688.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 688
 

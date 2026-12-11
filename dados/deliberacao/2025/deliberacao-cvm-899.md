@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-899"
+id: "cvm:deliberacao:899"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "899"
 titulo: "Deliberação CVM 899"
+data: "2025-07-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 21, de 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli899.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-07-01"
 data_publicacao_dou: "2025-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 27-E da Lei nº 6.385, de 7 de dezembro de 1976, e na Resolução CVM nº 21, de 25 de fevereiro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli899.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli899.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 899
 

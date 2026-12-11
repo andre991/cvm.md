@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-130"
+id: "cvm:instrucao:130"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "130"
 titulo: "Instrução CVM 130"
+data: "1990-08-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 67/87, dispensando as entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86, de terem como seu objeto exclusivo a aplicação de recursos no mercado de capitais brasileiro. (carteira de títulos e valores mobiliários)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst130.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-08-08"
 data_publicacao_dou: "1990-08-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 67/87, dispensando as entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86, de terem como seu objeto exclusivo a aplicação de recursos no mercado de capitais brasileiro. (carteira de títulos e valores mobiliários)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst130.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst130.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 130
 

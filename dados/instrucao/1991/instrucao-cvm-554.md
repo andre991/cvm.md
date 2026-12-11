@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-554"
+id: "cvm:instrucao:554"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "554"
 titulo: "Instrução CVM 554"
+data: "1991-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Inclui, revoga e altera dispositivos nas Instruções 155/91, 209/94, 278/98, 332/00, 356/01, 391/03, 399/03, 414/04, 429/06, 444/06, 461/07, 472/08, 476/09 e 539/13."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst554.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-07"
 data_publicacao_dou: "2014-12-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Inclui, revoga e altera dispositivos nas Instruções 155/91, 209/94, 278/98, 332/00, 356/01, 391/03, 399/03, 414/04, 429/06, 444/06, 461/07, 472/08, 476/09 e 539/13."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst554.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst554.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst554consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 554
 

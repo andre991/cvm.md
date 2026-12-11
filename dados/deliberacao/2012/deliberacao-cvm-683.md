@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-683"
+id: "cvm:deliberacao:683"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "683"
 titulo: "Deliberação CVM 683"
+data: "2012-08-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 08(R1) do Comitê de Pronunciamentos Contábeis, que trata da contabilização da proposta de pagamento de dividendos. Revoga as Deliberações 207/96 e 601/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli683.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-08-30"
 data_publicacao_dou: "2012-08-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 08(R1) do Comitê de Pronunciamentos Contábeis, que trata da contabilização da proposta de pagamento de dividendos. Revoga as Deliberações 207/96 e 601/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli683.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli683.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 683
 

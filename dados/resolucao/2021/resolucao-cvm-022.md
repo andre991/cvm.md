@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-22"
+id: "cvm:resolucao:22"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "22"
 titulo: "Resolução CVM 22"
+data: "2021-02-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a administração e as operações de Planos de Poupança e Investimento – PAIT, fixa o patrimônio líquido da instituição administradora e revoga a Instrução CVM nº 61, de 17 de fevereiro de 1987, e a Instrução CVM nº 87, de 3 de novembro de 1988."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol022.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-25"
 data_publicacao_dou: "2021-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a administração e as operações de Planos de Poupança e Investimento – PAIT, fixa o patrimônio líquido da instituição administradora e revoga a Instrução CVM nº 61, de 17 de fevereiro de 1987, e a Instrução CVM nº 87, de 3 de novembro de 1988."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol022.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol022.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 22
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-226"
+id: "cvm:instrucao:226"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "226"
 titulo: "Instrução CVM 226"
+data: "1994-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst226.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-12-20"
 data_publicacao_dou: "1994-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst226.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst226.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 226
 

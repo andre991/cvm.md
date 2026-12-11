@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-166"
+id: "cvm:instrucao:166"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "166"
 titulo: "Instrução CVM 166"
+data: "1991-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a execução de pequenas ordens de compra e venda de valores mobiliários. Revoga a Instrução 84/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst166.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-11"
 data_publicacao_dou: "1991-12-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a execução de pequenas ordens de compra e venda de valores mobiliários. Revoga a Instrução 84/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst166.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst166.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 166
 

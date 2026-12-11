@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-763"
+id: "cvm:deliberacao:763"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "763"
 titulo: "Deliberação CVM 763"
+data: "2016-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 48 do Comitê de Pronunciamentos Contábeis, que trata de instrumentos financeiros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli763.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-22"
 data_publicacao_dou: "2016-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 48 do Comitê de Pronunciamentos Contábeis, que trata de instrumentos financeiros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli763.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli763.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 763
 

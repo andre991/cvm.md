@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-476"
+id: "cvm:instrucao:476"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "476"
 titulo: "Instrução CVM 476"
+data: "2009-01-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as ofertas públicas de valores mobiliários distribuídas com esforços restritos e a negociação desses valores mobiliários nos mercados regulamentados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst476.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-01-16"
 data_publicacao_dou: "2009-01-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as ofertas públicas de valores mobiliários distribuídas com esforços restritos e a negociação desses valores mobiliários nos mercados regulamentados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst476.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst476.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst476consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 476
 

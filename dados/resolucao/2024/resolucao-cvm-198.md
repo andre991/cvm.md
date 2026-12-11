@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-198"
+id: "cvm:resolucao:198"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "198"
 titulo: "Resolução CVM 198"
+data: "2024-01-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 80, de 29 de março de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-01-31"
 data_publicacao_dou: "2024-02-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 80, de 29 de março de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol198.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol198.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 198
 

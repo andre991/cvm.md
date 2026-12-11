@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-676"
+id: "cvm:deliberacao:676"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "676"
 titulo: "Deliberação CVM 676"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis, que trata da Apresentação das Demonstrações Contábeis. Revoga a Deliberação 595/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli676.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2011-12-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis, que trata da Apresentação das Demonstrações Contábeis. Revoga a Deliberação 595/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli676.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli676.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 676
 

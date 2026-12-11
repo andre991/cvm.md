@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-328"
+id: "cvm:instrucao:328"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "328"
 titulo: "Instrução CVM 328"
+data: "2000-02-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 223/94, que dispõe sobre a emissão de opções não padronizadas (\"Warrants\")."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst328.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-02-18"
 data_publicacao_dou: "2000-02-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 223/94, que dispõe sobre a emissão de opções não padronizadas (\"Warrants\")."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst328.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst328.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 328
 

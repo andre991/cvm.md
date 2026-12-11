@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-251"
+id: "cvm:instrucao:251"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "251"
 titulo: "Instrução CVM 251"
+data: "1996-06-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo. Revoga a Instrução 135/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst251.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-06-14"
 data_publicacao_dou: "1996-06-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo. Revoga a Instrução 135/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst251.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst251.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst251consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 251
 

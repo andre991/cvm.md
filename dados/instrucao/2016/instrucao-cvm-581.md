@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-581"
+id: "cvm:instrucao:581"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "581"
 titulo: "Instrução CVM 581"
+data: "2016-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM 505, de 27 de setembro de 2011."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst581.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-09-29"
 data_publicacao_dou: "2016-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM 505, de 27 de setembro de 2011."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst581.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst581.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 581
 

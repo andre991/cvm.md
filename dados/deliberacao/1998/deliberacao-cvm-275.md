@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-275"
+id: "cvm:deliberacao:275"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "275"
 titulo: "Deliberação CVM 275"
+data: "1998-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marta Maria Hanser não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli275.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-21"
 data_publicacao_dou: "1998-08-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Marta Maria Hanser não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli275.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli275.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 275
 

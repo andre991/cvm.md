@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-140"
+id: "cvm:deliberacao:140"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "140"
 titulo: "Deliberação CVM 140"
+data: "1991-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre leilões de ações de empresas privatizadas de propriedade de entidades fechadas de previdência privada, sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-23"
 data_publicacao_dou: "1992-01-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre leilões de ações de empresas privatizadas de propriedade de entidades fechadas de previdência privada, sociedades seguradoras, sociedades de capitalização e entidades abertas de previdência privada."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli140.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli140.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 140
 

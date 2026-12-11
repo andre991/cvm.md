@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-455"
+id: "cvm:deliberacao:455"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "455"
 titulo: "Deliberação CVM 455"
+data: "2002-10-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delegar competência à SMI para responder por intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei nº 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a Instrução 355/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-10-10"
 data_publicacao_dou: "2002-10-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delegar competência à SMI para responder por intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei nº 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a Instrução 355/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli455.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli455.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 455
 

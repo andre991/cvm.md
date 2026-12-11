@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-341"
+id: "cvm:deliberacao:341"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "341"
 titulo: "Deliberação CVM 341"
+data: "2000-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo - Bovinus Tecnologia em Pecuária Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli341.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-05-19"
 data_publicacao_dou: "2000-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo - Bovinus Tecnologia em Pecuária Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli341.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli341.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 341
 

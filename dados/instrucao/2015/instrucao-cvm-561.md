@@ -1,16 +1,20 @@
 ---
-id: "instrucao-cvm-561"
+id: "cvm:instrucao:561"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "561"
 titulo: "Instrução CVM 561"
-data_assinatura: "2015-04-07"
+data: "2015-04-07"
 orgao: "Comissão de Valores Mobiliários"
-revogada: true
+situacao: "revogada"
 url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst561.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2015-04-07"
+revogada: true
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst561.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst561consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 561
 

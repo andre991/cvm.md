@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-226"
+id: "cvm:resolucao:226"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "226"
 titulo: "Resolução CVM 226"
+data: "2025-03-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 60, de 23 de dezembro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 88, de 27 de abril de 2022, e CVM nº 160, de 13 de julho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol226.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-03-06"
 data_publicacao_dou: "2025-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 60, de 23 de dezembro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 88, de 27 de abril de 2022, e CVM nº 160, de 13 de julho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol226.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol226.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 226
 

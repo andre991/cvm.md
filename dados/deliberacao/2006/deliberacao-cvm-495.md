@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-495"
+id: "cvm:deliberacao:495"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "495"
 titulo: "Deliberação CVM 495"
+data: "2006-01-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Tropical Flora Reflorestadora Ltda. não se encontra habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo, conforme definidos no inciso IX do art.2º da Lei nº 6.385/76, tendo em vista não estar registrada como emissora de valores mobiliários nesta Comissão."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-01-03"
 data_publicacao_dou: "2006-01-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Tropical Flora Reflorestadora Ltda. não se encontra habilitada a oferecer publicamente quaisquer títulos ou contratos de investimento coletivo, conforme definidos no inciso IX do art.2º da Lei nº 6.385/76, tendo em vista não estar registrada como emissora de valores mobiliários nesta Comissão."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli495.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli495.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 495
 

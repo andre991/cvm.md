@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-390"
+id: "cvm:instrucao:390"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "390"
 titulo: "Instrução CVM 390"
+data: "2003-07-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a negociação, por companhias abertas, de ações de sua própria emissão, mediante operações com opções. Altera a Instrução 10/80. Revoga as Instruções 290/98 e 291/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst390.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-08"
 data_publicacao_dou: "2003-07-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a negociação, por companhias abertas, de ações de sua própria emissão, mediante operações com opções. Altera a Instrução 10/80. Revoga as Instruções 290/98 e 291/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst390.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst390.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst390consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 390
 

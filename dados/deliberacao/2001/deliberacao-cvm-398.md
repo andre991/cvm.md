@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-398"
+id: "cvm:deliberacao:398"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "398"
 titulo: "Deliberação CVM 398"
+data: "2001-07-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Claudinei Treyman, Deise Maria de Mello Leal, Ednéia Marchesini, Luciane do Pilar Alves Wolff, Marcelo José Predis dos Santos, Reginaldo de Albuquerque Santos, Rodrigo Araújo Ferreira, Rozimary Santos Dias, Salustiano Pereira Magalhães Filho, Vilma Dantas da Silva Damasceno e Zilma Maria do Carmo Fonseca não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. (Retificada no DOU de 23.07.01)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-07-17"
 data_publicacao_dou: "2001-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Claudinei Treyman, Deise Maria de Mello Leal, Ednéia Marchesini, Luciane do Pilar Alves Wolff, Marcelo José Predis dos Santos, Reginaldo de Albuquerque Santos, Rodrigo Araújo Ferreira, Rozimary Santos Dias, Salustiano Pereira Magalhães Filho, Vilma Dantas da Silva Damasceno e Zilma Maria do Carmo Fonseca não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários. (Retificada no DOU de 23.07.01)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli398.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli398.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 398
 

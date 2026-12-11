@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-434"
+id: "cvm:instrucao:434"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "434"
 titulo: "Instrução CVM 434"
+data: "2006-06-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de agente autônomo de investimento e revoga as Instruções 355/01 e 366/02. (Retificada no DOU de 26.06.06) (Retificada no DOU de 27.06.06)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-06-22"
 data_publicacao_dou: "2006-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de agente autônomo de investimento e revoga as Instruções 355/01 e 366/02. (Retificada no DOU de 26.06.06) (Retificada no DOU de 27.06.06)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst434.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst434.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 434
 

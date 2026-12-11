@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-60"
+id: "cvm:resolucao:60"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "60"
 titulo: "Resolução CVM 60"
+data: "2021-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018. (Retificada no DOU de 06.01.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol060.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-12-23"
 data_publicacao_dou: "2021-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as companhias securitizadoras de direitos creditórios registradas na CVM e revoga as Instruções CVM nºs. 414, de 30 de dezembro de 2004, 443, de 8 de dezembro de 2006, 600, de 1º de agosto de 2018, e 603, de 31 de outubro de 2018. (Retificada no DOU de 06.01.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol060.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol060.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol060consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 60
 

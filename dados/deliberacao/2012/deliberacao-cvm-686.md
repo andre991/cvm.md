@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-686"
+id: "cvm:deliberacao:686"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "686"
 titulo: "Deliberação CVM 686"
+data: "2012-09-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - OTX Investimentos e Sr. Rafael Munhoz Cunha Dal Acqua."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli686.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-09-19"
 data_publicacao_dou: "2012-09-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - OTX Investimentos e Sr. Rafael Munhoz Cunha Dal Acqua."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli686.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli686.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 686
 

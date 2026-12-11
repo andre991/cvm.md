@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-231"
+id: "cvm:deliberacao:231"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "231"
 titulo: "Deliberação CVM 231"
+data: "1997-10-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Companhia Paulista de Força e Luz - CPFL."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli231.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-10-24"
 data_publicacao_dou: "1997-10-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Companhia Paulista de Força e Luz - CPFL."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli231.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli231.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 231
 

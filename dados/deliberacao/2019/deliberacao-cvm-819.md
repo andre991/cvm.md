@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-819"
+id: "cvm:deliberacao:819"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "819"
 titulo: "Deliberação CVM 819"
+data: "2019-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 463, de 25 de julho de 2003, que estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli819.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-06-25"
 data_publicacao_dou: "2019-06-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 463, de 25 de julho de 2003, que estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli819.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli819.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 819
 

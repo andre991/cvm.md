@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-100"
+id: "cvm:instrucao:100"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "100"
 titulo: "Instrução CVM 100"
+data: "1989-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o limite previsto no art. 3º da Instrução 10/80. (Aquisição por companhias abertas de ações de sua própria emissão)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst100.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-06-13"
 data_publicacao_dou: "1989-06-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o limite previsto no art. 3º da Instrução 10/80. (Aquisição por companhias abertas de ações de sua própria emissão)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst100.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst100.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 100
 

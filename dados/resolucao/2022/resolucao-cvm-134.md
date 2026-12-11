@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-134"
+id: "cvm:resolucao:134"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "134"
 titulo: "Resolução CVM 134"
+data: "2022-06-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM Nº 35, de 26 de maio de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-10"
 data_publicacao_dou: "2022-06-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM Nº 35, de 26 de maio de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol134.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol134.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 134
 

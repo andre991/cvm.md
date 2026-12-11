@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-104"
+id: "cvm:instrucao:104"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "104"
 titulo: "Instrução CVM 104"
+data: "1989-10-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os mercados futuros, a termo e de opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst104.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-10-26"
 data_publicacao_dou: "1989-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os mercados futuros, a termo e de opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst104.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst104.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 104
 

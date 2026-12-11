@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-470"
+id: "cvm:instrucao:470"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "470"
 titulo: "Instrução CVM 470"
+data: "2008-05-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Empresas Emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst470.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-05-06"
 data_publicacao_dou: "2008-05-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Empresas Emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst470.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst470.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 470
 

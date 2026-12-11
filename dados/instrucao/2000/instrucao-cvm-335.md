@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-335"
+id: "cvm:instrucao:335"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "335"
 titulo: "Instrução CVM 335"
+data: "2000-05-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 251/96 que dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst335.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-05-04"
 data_publicacao_dou: "2000-04-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 251/96 que dispõe sobre as hipóteses de aplicação do rito sumário no processo administrativo."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst335.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst335.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 335
 

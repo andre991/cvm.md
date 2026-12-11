@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-240"
+id: "cvm:resolucao:240"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "240"
 titulo: "Resolução CVM 240"
+data: "2026-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o Anexo Normativo II da Resolução CVM nº 175, de 23 de dezembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol240.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-03-05"
 data_publicacao_dou: "2026-03-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o Anexo Normativo II da Resolução CVM nº 175, de 23 de dezembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol240.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol240.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 240
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-156"
+id: "cvm:instrucao:156"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "156"
 titulo: "Instrução CVM 156"
+data: "1991-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de Incentivos Fiscais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst156.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-14"
 data_publicacao_dou: "1991-08-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de Incentivos Fiscais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst156.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst156.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 156
 

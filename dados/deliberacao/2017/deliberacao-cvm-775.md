@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-775"
+id: "cvm:deliberacao:775"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "775"
 titulo: "Deliberação CVM 775"
+data: "2017-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o rito simplificado de processo administrativo sancionador e acrescenta dispositivos à Deliberação CVM nº 538, de 5 de março de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli775.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-07-10"
 data_publicacao_dou: "2017-07-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o rito simplificado de processo administrativo sancionador e acrescenta dispositivos à Deliberação CVM nº 538, de 5 de março de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli775.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli775.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 775
 

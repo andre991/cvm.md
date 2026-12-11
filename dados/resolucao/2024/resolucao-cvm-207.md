@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-207"
+id: "cvm:resolucao:207"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "207"
 titulo: "Resolução CVM 207"
+data: "2024-08-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 47, de 31 de agosto de 2021, Resolução CVM nº 80, de 29 de março de 2002, e CVM nº 161, de 13 de julho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol207.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-08-13"
 data_publicacao_dou: "2024-08-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 47, de 31 de agosto de 2021, Resolução CVM nº 80, de 29 de março de 2002, e CVM nº 161, de 13 de julho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol207.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol207.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 207
 

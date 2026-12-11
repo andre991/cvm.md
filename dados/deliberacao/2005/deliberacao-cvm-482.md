@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-482"
+id: "cvm:deliberacao:482"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "482"
 titulo: "Deliberação CVM 482"
+data: "2005-05-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Nomeia administrador temporário para os fundos sob a administração do Banco Santos S.A. - em liquidação extrajudicial, e dá outras providências."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-05-09"
 data_publicacao_dou: "2005-05-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Nomeia administrador temporário para os fundos sob a administração do Banco Santos S.A. - em liquidação extrajudicial, e dá outras providências."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli482.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli482.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 482
 

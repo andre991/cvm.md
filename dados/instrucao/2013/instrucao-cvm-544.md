@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-544"
+id: "cvm:instrucao:544"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "544"
 titulo: "Instrução CVM 544"
+data: "2013-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 461/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst544.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-12-20"
 data_publicacao_dou: "2013-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 461/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst544.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst544.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 544
 

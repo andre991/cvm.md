@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-168"
+id: "cvm:instrucao:168"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "168"
 titulo: "Instrução CVM 168"
+data: "1991-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações sujeitas a procedimentos especiais nas Bolsas de Valores. Revoga a Instrução 35/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst168.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-23"
 data_publicacao_dou: "1992-01-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações sujeitas a procedimentos especiais nas Bolsas de Valores. Revoga a Instrução 35/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst168.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst168.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst168consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 168
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-89"
+id: "cvm:instrucao:89"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "89"
 titulo: "Instrução CVM 89"
+data: "1988-11-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agente emissor de certificados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst089.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-11-08"
 data_publicacao_dou: "1988-12-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para prestação de serviços de ações escriturais, de custódia de valores mobiliários e de agente emissor de certificados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst089.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst089.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst089consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 89
 

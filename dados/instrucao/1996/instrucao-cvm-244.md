@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-244"
+id: "cvm:instrucao:244"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "244"
 titulo: "Instrução CVM 244"
+data: "1996-03-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a função de formação de mercado para títulos e valores mobiliários em Bolsa de Valores ou mercado de balcão organizado e dá outras providências. Revoga a Instrução 121/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst244.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-03-01"
 data_publicacao_dou: "1996-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a função de formação de mercado para títulos e valores mobiliários em Bolsa de Valores ou mercado de balcão organizado e dá outras providências. Revoga a Instrução 121/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst244.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst244.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 244
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-622"
+id: "cvm:deliberacao:622"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "622"
 titulo: "Deliberação CVM 622"
+data: "2010-01-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - New Life Corretora de Seguros Ltda. e Srs. Sonia Macedo de Oliveira e José Carlos Cunha de Oliveira."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-01-05"
 data_publicacao_dou: "2010-01-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - New Life Corretora de Seguros Ltda. e Srs. Sonia Macedo de Oliveira e José Carlos Cunha de Oliveira."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli622.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli622.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 622
 

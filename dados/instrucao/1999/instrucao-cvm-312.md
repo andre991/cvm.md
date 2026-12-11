@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-312"
+id: "cvm:instrucao:312"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "312"
 titulo: "Instrução CVM 312"
+data: "1999-08-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a admissão à negociação de valores mobiliários em bolsas de valores. Revoga as Instruções 05/78; 136/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst312.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-08-13"
 data_publicacao_dou: "1999-08-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a admissão à negociação de valores mobiliários em bolsas de valores. Revoga as Instruções 05/78; 136/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst312.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst312.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst312consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 312
 

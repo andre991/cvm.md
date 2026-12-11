@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-264"
+id: "cvm:deliberacao:264"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "264"
 titulo: "Deliberação CVM 264"
+data: "1998-06-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Bolsa de Parceria Rural - Agropecuária e Comercial Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli264.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-26"
 data_publicacao_dou: "1998-07-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Bolsa de Parceria Rural - Agropecuária e Comercial Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli264.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli264.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 264
 

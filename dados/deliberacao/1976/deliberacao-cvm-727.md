@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-727"
+id: "cvm:deliberacao:727"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "727"
 titulo: "Deliberação CVM 727"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata da evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli727.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2014-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata da evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli727.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli727.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 727
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-39"
+id: "cvm:resolucao:39"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "39"
 titulo: "Resolução CVM 39"
+data: "2021-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe, de forma temporária e em caráter experimental, sobre o registro do Fundo de Investimento nas Cadeias Produtivas Agroindustriais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol039.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-07-13"
 data_publicacao_dou: "2021-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe, de forma temporária e em caráter experimental, sobre o registro do Fundo de Investimento nas Cadeias Produtivas Agroindustriais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol039.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol039.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 39
 

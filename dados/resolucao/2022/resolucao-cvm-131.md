@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-131"
+id: "cvm:resolucao:131"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "131"
 titulo: "Resolução CVM 131"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação da Orientação Técnica OCPC 01 (R1) do Comitê de Pronunciamentos Contábeis, que trata sobre entidades de incorporação imobiliária."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação da Orientação Técnica OCPC 01 (R1) do Comitê de Pronunciamentos Contábeis, que trata sobre entidades de incorporação imobiliária."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol131.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol131.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 131
 

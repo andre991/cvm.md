@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-227"
+id: "cvm:resolucao:227"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "227"
 titulo: "Resolução CVM 227"
+data: "2025-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol227.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-03-31"
 data_publicacao_dou: "2025-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol227.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol227.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 227
 

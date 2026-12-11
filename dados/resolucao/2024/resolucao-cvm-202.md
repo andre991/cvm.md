@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-202"
+id: "cvm:resolucao:202"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "202"
 titulo: "Resolução CVM 202"
+data: "2024-05-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga determinados prazos com vencimento nos meses de maio e junho de 2024 em razão do estado de calamidade decorrente de eventos climáticos no Estado do Rio Grande do Sul."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol202.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-05-10"
 data_publicacao_dou: "2024-05-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga determinados prazos com vencimento nos meses de maio e junho de 2024 em razão do estado de calamidade decorrente de eventos climáticos no Estado do Rio Grande do Sul."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol202.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol202.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 202
 

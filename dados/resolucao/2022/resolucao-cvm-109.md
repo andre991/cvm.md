@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-109"
+id: "cvm:resolucao:109"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "109"
 titulo: "Resolução CVM 109"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos sobre o lucro."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 32 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos sobre o lucro."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol109.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol109.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 109
 

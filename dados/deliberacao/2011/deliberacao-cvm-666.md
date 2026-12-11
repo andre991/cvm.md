@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-666"
+id: "cvm:deliberacao:666"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "666"
 titulo: "Deliberação CVM 666"
+data: "2011-08-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 19(R1) do Comitê de Pronunciamentos Contábeis, que trata de investimento em empreendimento controlado em conjunto. Revoga a Deliberação 606/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli666.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-08-02"
 data_publicacao_dou: "2011-08-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 19(R1) do Comitê de Pronunciamentos Contábeis, que trata de investimento em empreendimento controlado em conjunto. Revoga a Deliberação 606/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli666.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli666.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 666
 

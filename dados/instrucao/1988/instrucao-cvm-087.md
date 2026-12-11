@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-87"
+id: "cvm:instrucao:87"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "87"
 titulo: "Instrução CVM 87"
-data_assinatura: "1988-11-03"
+data: "1988-11-03"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre planos de poupança e investimento - PAIT."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst087.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1988-11-03"
 ementa: "Dispõe sobre planos de poupança e investimento - PAIT."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst087.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst087.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 87
 

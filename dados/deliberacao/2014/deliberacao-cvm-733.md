@@ -1,16 +1,20 @@
 ---
-id: "deliberacao-cvm-733"
+id: "cvm:deliberacao:733"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "733"
 titulo: "Deliberação CVM 733"
+data: "2014-12-23"
+orgao: "Comissão de Valores Mobiliários"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli733.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-12-23"
 data_publicacao_dou: "2014-12-24"
-orgao: "Comissão de Valores Mobiliários"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli733.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli733.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 733
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-505"
+id: "cvm:deliberacao:505"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "505"
 titulo: "Deliberação CVM 505"
+data: "2006-06-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento do IBRACON sobre Eventos Subseqüentes à Data do Balanço Patrimonial."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli505.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-06-19"
 data_publicacao_dou: "2006-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento do IBRACON sobre Eventos Subseqüentes à Data do Balanço Patrimonial."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli505.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli505.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 505
 

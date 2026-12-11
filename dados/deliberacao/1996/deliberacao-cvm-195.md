@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-195"
+id: "cvm:deliberacao:195"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "195"
 titulo: "Deliberação CVM 195"
+data: "1996-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina que o Sr. Michel Rubeiz suspenda a oferta de venda de ações de emissão da Autolatina Brasil S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli195.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-14"
 data_publicacao_dou: "1996-08-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina que o Sr. Michel Rubeiz suspenda a oferta de venda de ações de emissão da Autolatina Brasil S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli195.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli195.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 195
 

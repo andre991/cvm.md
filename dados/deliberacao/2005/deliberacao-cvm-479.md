@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-479"
+id: "cvm:deliberacao:479"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "479"
 titulo: "Deliberação CVM 479"
+data: "2005-02-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza à Embratel Participações S.A. a prática dos atos proibidos pela Deliberação 478/05."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-02-18"
 data_publicacao_dou: "2005-02-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza à Embratel Participações S.A. a prática dos atos proibidos pela Deliberação 478/05."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli479.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli479.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 479
 

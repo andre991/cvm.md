@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-131"
+id: "cvm:instrucao:131"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "131"
 titulo: "Instrução CVM 131"
+data: "1990-08-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Define como infração grave o descumprimento dos arts. da Lei nº 6.404/76 que cita."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-08-17"
 data_publicacao_dou: "1990-08-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Define como infração grave o descumprimento dos arts. da Lei nº 6.404/76 que cita."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst131.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst131.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 131
 

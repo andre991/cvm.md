@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-207"
+id: "cvm:instrucao:207"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "207"
 titulo: "Instrução CVM 207"
+data: "1994-02-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76. Revoga a Instrução 02/78."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst207.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-02-01"
 data_publicacao_dou: "1994-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76. Revoga a Instrução 02/78."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst207.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst207.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst207consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 207
 

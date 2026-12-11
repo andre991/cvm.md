@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-48"
+id: "cvm:resolucao:48"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "48"
 titulo: "Resolução CVM 48"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a concessão de vista de processos administrativos e sobre os procedimentos de acesso à informação previstos na Lei nº 12.527, de 18 de novembro de 2011, no âmbito da CVM, e revoga as Deliberações CVM nº 481, de 29 de abril de 2005, e nº 710, de 28 de maio de 2013."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol048.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a concessão de vista de processos administrativos e sobre os procedimentos de acesso à informação previstos na Lei nº 12.527, de 18 de novembro de 2011, no âmbito da CVM, e revoga as Deliberações CVM nº 481, de 29 de abril de 2005, e nº 710, de 28 de maio de 2013."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol048.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol048.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 48
 

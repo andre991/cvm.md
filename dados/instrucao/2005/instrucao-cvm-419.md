@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-419"
+id: "cvm:instrucao:419"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "419"
 titulo: "Instrução CVM 419"
+data: "2005-05-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastramento de investidores não-residentes, altera e acrescenta dispositivo à Instrução 387/03, e acrescenta dispositivo à Instrução 325/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-05-02"
 data_publicacao_dou: "2005-05-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastramento de investidores não-residentes, altera e acrescenta dispositivo à Instrução 387/03, e acrescenta dispositivo à Instrução 325/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst419.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst419.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst419consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 419
 

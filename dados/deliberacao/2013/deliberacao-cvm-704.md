@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-704"
+id: "cvm:deliberacao:704"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "704"
 titulo: "Deliberação CVM 704"
+data: "2013-02-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Inside Administradora e Participações Ltda. - ME, Inside Gestão de Recursos Ltda., Sr. Edmar de Assis, Sr. Edmilson de Assis e o Sr. Anderson de Almeida."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli704.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-02-28"
 data_publicacao_dou: "2013-03-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Inside Administradora e Participações Ltda. - ME, Inside Gestão de Recursos Ltda., Sr. Edmar de Assis, Sr. Edmilson de Assis e o Sr. Anderson de Almeida."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli704.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli704.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 704
 

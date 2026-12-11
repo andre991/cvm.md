@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-428"
+id: "cvm:deliberacao:428"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "428"
 titulo: "Deliberação CVM 428"
+data: "2002-04-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de distribuição de ações de emissão da Global Brasil Participações S.A. no mercado de valores mobiliários, sem o registro de Distribuição Pública na CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli428.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-04-10"
 data_publicacao_dou: "2002-04-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de distribuição de ações de emissão da Global Brasil Participações S.A. no mercado de valores mobiliários, sem o registro de Distribuição Pública na CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli428.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli428.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 428
 

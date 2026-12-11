@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-177"
+id: "cvm:resolucao:177"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "177"
 titulo: "Resolução CVM 177"
+data: "2023-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-01-23"
 data_publicacao_dou: "2023-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol177.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/Resol177.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 177
 

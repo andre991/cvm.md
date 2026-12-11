@@ -5,7 +5,8 @@ import time
 from pathlib import Path
 
 from . import cvm
-from .converter import converter_norma
+from .comum import ler_frontmatter
+from .converter import converter_norma, padronizar
 from .extrair import docx_md, pdf_md
 
 
@@ -57,6 +58,24 @@ def coletar(args):
     return 1 if ok == 0 else 0
 
 
+def normalizar(args):
+    """Reescreve o frontmatter dos arquivos já gravados no formato comum, sem baixar nada."""
+    from .markdown import frontmatter
+    mudados = total = 0
+    for arq in sorted(Path(args.saida).rglob("*.md")):
+        texto = arq.read_text(encoding="utf-8")
+        meta, corpo = ler_frontmatter(texto)
+        if not meta:
+            continue
+        total += 1
+        novo = frontmatter(padronizar(meta)) + corpo
+        if novo != texto:
+            arq.write_text(novo, encoding="utf-8")
+            mudados += 1
+    print(f"{total} arquivos, {mudados} atualizados")
+    return 0
+
+
 def main(argv=None):
     p = argparse.ArgumentParser(prog="cvm_md")
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -65,8 +84,10 @@ def main(argv=None):
     c.add_argument("--de", type=int, default=1); c.add_argument("--ate", type=int, default=999)
     c.add_argument("--saida", default="dados"); c.add_argument("--pausa", type=float, default=0.3)
     c.add_argument("--parar-apos", type=int, default=10, help="para depois de N números seguidos sem página (0 = nunca)")
+    n = sub.add_parser("normalizar", help="leva o frontmatter dos arquivos existentes ao formato comum")
+    n.add_argument("--saida", default="dados")
     a = p.parse_args(argv)
-    return {"coletar": coletar}[a.cmd](a)
+    return {"coletar": coletar, "normalizar": normalizar}[a.cmd](a)
 
 
 if __name__ == "__main__":

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-411"
+id: "cvm:deliberacao:411"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "411"
 titulo: "Deliberação CVM 411"
+data: "2001-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandre Magno, Anderson José Correia Sena, Arsenio Scherer, Carla Cristina Martinazzo Urbancic, Jorair Fernandes de Moraes, Laudemira Souza Monteiro, Manoel Azevedo dos Santos, Maria da Penha Miguel Ribeiro Scaramal, Menia Rejane Monteiro, Nilson Macedo, Rita Bernadete Carvalho Pampolha, Roberto Gonçalves Vellozo, Sueli da Silva e Victor Luiz Leite Pastana não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli411.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-11-12"
 data_publicacao_dou: "2001-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandre Magno, Anderson José Correia Sena, Arsenio Scherer, Carla Cristina Martinazzo Urbancic, Jorair Fernandes de Moraes, Laudemira Souza Monteiro, Manoel Azevedo dos Santos, Maria da Penha Miguel Ribeiro Scaramal, Menia Rejane Monteiro, Nilson Macedo, Rita Bernadete Carvalho Pampolha, Roberto Gonçalves Vellozo, Sueli da Silva e Victor Luiz Leite Pastana não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli411.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli411.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 411
 

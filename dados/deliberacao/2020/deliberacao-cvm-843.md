@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-843"
+id: "cvm:deliberacao:843"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "843"
 titulo: "Deliberação CVM 843"
+data: "2020-02-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a data de divulgação do calendário de entrega de informações previsto no art. 3º da Instrução CVM nº 608, de 25 de junho de 2019, em seu primeiro ano de vigência."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli843.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-02-05"
 data_publicacao_dou: "2020-02-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a data de divulgação do calendário de entrega de informações previsto no art. 3º da Instrução CVM nº 608, de 25 de junho de 2019, em seu primeiro ano de vigência."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli843.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli843.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 843
 

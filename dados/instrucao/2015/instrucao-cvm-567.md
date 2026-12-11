@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-567"
+id: "cvm:instrucao:567"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "567"
 titulo: "Instrução CVM 567"
+data: "2015-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a negociação por companhias abertas de ações de sua própria emissão e derivativos nelas referenciados e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009, da Instrução CVM nº 481, de 17 de dezembro de 2009, e da Instrução CVM nº 552, de 9 de outubro de 2014. Revoga as Instruções 10/80 e 390/03, Nota Explicativa 16/80 e o item 19.4 do Anexo A da Instrução 552/14."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst567.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-09-17"
 data_publicacao_dou: "2015-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a negociação por companhias abertas de ações de sua própria emissão e derivativos nelas referenciados e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009, da Instrução CVM nº 481, de 17 de dezembro de 2009, e da Instrução CVM nº 552, de 9 de outubro de 2014. Revoga as Instruções 10/80 e 390/03, Nota Explicativa 16/80 e o item 19.4 do Anexo A da Instrução 552/14."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst567.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst567.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 567
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-270"
+id: "cvm:deliberacao:270"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "270"
 titulo: "Deliberação CVM 270"
+data: "1998-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Degraus Assessoria de Investimentos Ltda., Maria Ivanilda dos Santos e Ivanildo Dantas Victor, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli270.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-07"
 data_publicacao_dou: "1998-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Degraus Assessoria de Investimentos Ltda., Maria Ivanilda dos Santos e Ivanildo Dantas Victor, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli270.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli270.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 270
 

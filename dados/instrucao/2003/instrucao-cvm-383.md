@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-383"
+id: "cvm:instrucao:383"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "383"
 titulo: "Instrução CVM 383"
+data: "2003-02-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a redação do inciso III do art. 21 da Instrução 382/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst383.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-02-03"
 data_publicacao_dou: "2003-02-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a redação do inciso III do art. 21 da Instrução 382/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst383.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst383.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 383
 

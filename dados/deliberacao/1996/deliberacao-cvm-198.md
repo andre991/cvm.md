@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-198"
+id: "cvm:deliberacao:198"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "198"
 titulo: "Deliberação CVM 198"
+data: "1996-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Composição da Comissão Consultiva sobre Normas Contábeis. Altera a Deliberação 161/94."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli198.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-14"
 data_publicacao_dou: "1996-08-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Composição da Comissão Consultiva sobre Normas Contábeis. Altera a Deliberação 161/94."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli198.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli198.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 198
 

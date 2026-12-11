@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-534"
+id: "cvm:deliberacao:534"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "534"
 titulo: "Deliberação CVM 534"
+data: "2008-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 02 do Comitê de Pronunciamentos Contábeis, que trata dos Efeitos nas Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis. Revoga a Deliberação 28/86, a partir de dezembro de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli534.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-29"
 data_publicacao_dou: "2008-02-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 02 do Comitê de Pronunciamentos Contábeis, que trata dos Efeitos nas Mudanças nas Taxas de Câmbio e Conversão de Demonstrações Contábeis. Revoga a Deliberação 28/86, a partir de dezembro de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli534.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli534.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli534consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 534
 

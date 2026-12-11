@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-494"
+id: "cvm:instrucao:494"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "494"
 titulo: "Instrução CVM 494"
+data: "2011-04-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento, a divulgação de informações e a distribuição de cotas dos Clubes de Investimento. Revoga as Instruções 40/84; 45/85; 54/86; 224/94; 259/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst494.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-04-20"
 data_publicacao_dou: "2011-04-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento, a divulgação de informações e a distribuição de cotas dos Clubes de Investimento. Revoga as Instruções 40/84; 45/85; 54/86; 224/94; 259/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst494.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst494.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst494consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 494
 

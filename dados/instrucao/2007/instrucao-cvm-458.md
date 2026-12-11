@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-458"
+id: "cvm:instrucao:458"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "458"
 titulo: "Instrução CVM 458"
+data: "2007-08-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 356/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst458.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-08-16"
 data_publicacao_dou: "2007-08-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 356/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst458.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst458.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 458
 

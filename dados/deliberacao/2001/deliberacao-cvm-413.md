@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-413"
+id: "cvm:deliberacao:413"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "413"
 titulo: "Deliberação CVM 413"
+data: "2001-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Parinvest Consultoria E Participações Ltda., Armando Santone, Rodrigo Ferreira Santone, Henrique Malta Smaal, Paulo Tarso Costa, Natalino Rodrigues, Gilson José de Souza, Otto Luiz da Costa Menezes e Edson Oliveira Dias não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli413.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-11-12"
 data_publicacao_dou: "2001-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a empresa Parinvest Consultoria E Participações Ltda., Armando Santone, Rodrigo Ferreira Santone, Henrique Malta Smaal, Paulo Tarso Costa, Natalino Rodrigues, Gilson José de Souza, Otto Luiz da Costa Menezes e Edson Oliveira Dias não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli413.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli413.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli413consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 413
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-33"
+id: "cvm:resolucao:33"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "33"
 titulo: "Resolução CVM 33"
+data: "2021-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários e revoga a Instrução CVM nº 543, de 20 de dezembro de 2013."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol033.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-19"
 data_publicacao_dou: "2021-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de escrituração de valores mobiliários e de emissão de certificados de valores mobiliários e revoga a Instrução CVM nº 543, de 20 de dezembro de 2013."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol033.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol033.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 33
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-16"
+id: "cvm:instrucao:16"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "16"
 titulo: "Instrução CVM 16"
+data: "1980-11-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-11-10"
 data_publicacao_dou: "1980-11-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a sistemática de arrecadação e distribuição das anuidades pagas às Bolsas de Valores pelas empresas beneficiárias dos Fundos de Investimentos Regionais e Setoriais (FINOR, FINAM, FISET e FUNRES)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst016.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst016.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 16
 

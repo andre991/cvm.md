@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-272"
+id: "cvm:instrucao:272"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "272"
 titulo: "Instrução CVM 272"
+data: "1998-02-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o inciso III do art. 3º e revoga o art. 4º da Instrução CVM nº 174/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst272.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-02-04"
 data_publicacao_dou: "1998-02-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o inciso III do art. 3º e revoga o art. 4º da Instrução CVM nº 174/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst272.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst272.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 272
 

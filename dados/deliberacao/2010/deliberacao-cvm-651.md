@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-651"
+id: "cvm:deliberacao:651"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "651"
 titulo: "Deliberação CVM 651"
+data: "2010-12-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41. Revoga a Deliberação 610/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli651.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-16"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41. Revoga a Deliberação 610/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli651.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli651.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 651
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-857"
+id: "cvm:deliberacao:857"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "857"
 titulo: "Deliberação CVM 857"
+data: "2020-06-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 749, de 15 de janeiro de 2016. (Retificada no DOU de 03.07.2020)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli857.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-06-02"
 data_publicacao_dou: "2020-06-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 749, de 15 de janeiro de 2016. (Retificada no DOU de 03.07.2020)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli857.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli857.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 857
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-175"
+id: "cvm:instrucao:175"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "175"
 titulo: "Instrução CVM 175"
+data: "1992-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 157/91, que dispõe sobre a constituição, administração e o funcionamento de fundos mútuos de privatização integralizada, com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-06"
 data_publicacao_dou: "1992-02-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 157/91, que dispõe sobre a constituição, administração e o funcionamento de fundos mútuos de privatização integralizada, com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst175.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst175.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 175
 

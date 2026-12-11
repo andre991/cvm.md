@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-417"
+id: "cvm:deliberacao:417"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "417"
 titulo: "Deliberação CVM 417"
+data: "2001-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Glênio Melo Machado não está autorizado, por esta Autarquia, a receber ou entregar a seus clientes, por qualquer razão, numerário, títulos ou valores mobiliários, ou quaisquer outros valores, que devem ser movimentados através de instituições financeiras ou integrantes do sistema de distribuição, nem ser procurador de seus clientes para quaisquer fins ou atuar como contraparte em operações das quais participe o cliente, sem prévia autorização do mesmo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli417.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-12-04"
 data_publicacao_dou: "2002-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Glênio Melo Machado não está autorizado, por esta Autarquia, a receber ou entregar a seus clientes, por qualquer razão, numerário, títulos ou valores mobiliários, ou quaisquer outros valores, que devem ser movimentados através de instituições financeiras ou integrantes do sistema de distribuição, nem ser procurador de seus clientes para quaisquer fins ou atuar como contraparte em operações das quais participe o cliente, sem prévia autorização do mesmo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli417.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli417.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 417
 

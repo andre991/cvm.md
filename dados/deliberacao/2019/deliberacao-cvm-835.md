@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-835"
+id: "cvm:deliberacao:835"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "835"
 titulo: "Deliberação CVM 835"
+data: "2019-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 00 (R2) – Estrutura Conceitual para Relatório Financeiro emitido pelo Comitê de Pronunciamentos Contábeis - CPC. Revoga a Deliberação CVM 675/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli835.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-12-04"
 data_publicacao_dou: "2019-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 00 (R2) – Estrutura Conceitual para Relatório Financeiro emitido pelo Comitê de Pronunciamentos Contábeis - CPC. Revoga a Deliberação CVM 675/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli835.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli835.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 835
 

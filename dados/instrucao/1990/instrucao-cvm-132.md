@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-132"
+id: "cvm:instrucao:132"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "132"
 titulo: "Instrução CVM 132"
+data: "1990-09-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as normas de escrituração contábil a serem observadas na elaboração dos demonstrativos da carteira de títulos e valores mobiliários mantida no País por entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86. Aprova o Regulamento anexo de Normas de Escrituração Contábeis - COTIV. (Retificada no DOU de 28.09.90)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-09-04"
 data_publicacao_dou: "1990-09-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as normas de escrituração contábil a serem observadas na elaboração dos demonstrativos da carteira de títulos e valores mobiliários mantida no País por entidades mencionadas no art. 2º do Decreto-Lei nº 2.285/86. Aprova o Regulamento anexo de Normas de Escrituração Contábeis - COTIV. (Retificada no DOU de 28.09.90)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst132.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst132.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 132
 

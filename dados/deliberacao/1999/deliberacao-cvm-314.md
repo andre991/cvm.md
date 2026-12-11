@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-314"
+id: "cvm:deliberacao:314"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "314"
 titulo: "Deliberação CVM 314"
+data: "1999-08-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Declara competência da Procuradoria e das Subprocuradorias Jurídicas para receber citações, intimações e notificações. Revoga a Deliberação 157/93."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli314.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-08-27"
 data_publicacao_dou: "1999-09-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Declara competência da Procuradoria e das Subprocuradorias Jurídicas para receber citações, intimações e notificações. Revoga a Deliberação 157/93."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli314.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli314.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 314
 

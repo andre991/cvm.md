@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-484"
+id: "cvm:deliberacao:484"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "484"
 titulo: "Deliberação CVM 484"
-data_assinatura: "2005-06-24"
+data: "2005-06-24"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a revogação de delegações de competências e revoga as Deliberações 04/79; 35/86; 148/92 e 159/93. (Publicada no Boletim Pessoal da CVM)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2005-06-24"
 ementa: "Dispõe sobre a revogação de delegações de competências e revoga as Deliberações 04/79; 35/86; 148/92 e 159/93. (Publicada no Boletim Pessoal da CVM)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli484.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli484.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 484
 

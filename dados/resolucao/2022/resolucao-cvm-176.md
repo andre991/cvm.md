@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-176"
+id: "cvm:resolucao:176"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "176"
 titulo: "Resolução CVM 176"
+data: "2022-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 21, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol176.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-12-23"
 data_publicacao_dou: "2022-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 21, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol176.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol176.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 176
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-384"
+id: "cvm:instrucao:384"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "384"
 titulo: "Instrução CVM 384"
+data: "2003-03-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de formador de mercado para valores mobiliários em Bolsa de Valores ou Mercado de Balcão Organizado e revoga a Instrução 244/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst384.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-03-17"
 data_publicacao_dou: "2003-03-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de formador de mercado para valores mobiliários em Bolsa de Valores ou Mercado de Balcão Organizado e revoga a Instrução 244/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst384.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst384.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 384
 

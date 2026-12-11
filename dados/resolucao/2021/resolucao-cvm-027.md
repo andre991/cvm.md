@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-27"
+id: "cvm:resolucao:27"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "27"
 titulo: "Resolução CVM 27"
+data: "2021-04-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa a apresentação do boletim de subscrição em ofertas públicas de distribuição de valores mobiliários liquidadas por meio de sistema administrado por entidade administradora de mercados organizados de valores mobiliários, dispõe sobre a apresentação de documento de aceitação no âmbito de ofertas públicas e revoga a Deliberação CVM nº 860, de 22 de julho de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol027.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-04-08"
 data_publicacao_dou: "2021-04-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa a apresentação do boletim de subscrição em ofertas públicas de distribuição de valores mobiliários liquidadas por meio de sistema administrado por entidade administradora de mercados organizados de valores mobiliários, dispõe sobre a apresentação de documento de aceitação no âmbito de ofertas públicas e revoga a Deliberação CVM nº 860, de 22 de julho de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol027.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol027.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 27
 

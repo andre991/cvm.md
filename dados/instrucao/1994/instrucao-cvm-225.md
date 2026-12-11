@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-225"
+id: "cvm:instrucao:225"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "225"
 titulo: "Instrução CVM 225"
+data: "1994-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em empresas emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst225.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-12-20"
 data_publicacao_dou: "1994-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de investimento em empresas emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst225.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst225.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 225
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-252"
+id: "cvm:deliberacao:252"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "252"
 titulo: "Deliberação CVM 252"
+data: "1998-05-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Portifólio Consultoria, Comércio e Serviços Ltda. e Sérgio Coimbra Diniz não estão autorizados por esta Autarquia a prestar serviços de administração de carteiras de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli252.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-18"
 data_publicacao_dou: "1998-05-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Portifólio Consultoria, Comércio e Serviços Ltda. e Sérgio Coimbra Diniz não estão autorizados por esta Autarquia a prestar serviços de administração de carteiras de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli252.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli252.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 252
 

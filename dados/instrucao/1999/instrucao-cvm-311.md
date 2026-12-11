@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-311"
+id: "cvm:instrucao:311"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "311"
 titulo: "Instrução CVM 311"
+data: "1999-08-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 265/97 que dispõe sobre o registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst311.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-08-13"
 data_publicacao_dou: "1999-08-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 265/97 que dispõe sobre o registro de sociedades beneficiárias de recursos oriundos de incentivos fiscais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst311.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst311.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 311
 

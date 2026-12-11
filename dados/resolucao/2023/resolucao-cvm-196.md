@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-196"
+id: "cvm:resolucao:196"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "196"
 titulo: "Resolução CVM 196"
+data: "2023-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga a data de entrada em vigor das seções III e IV do Capítulo VII-A da Resolução CVM nº 35, de 26 de maio de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-12-20"
 data_publicacao_dou: "2023-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga a data de entrada em vigor das seções III e IV do Capítulo VII-A da Resolução CVM nº 35, de 26 de maio de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol196.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol196.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 196
 

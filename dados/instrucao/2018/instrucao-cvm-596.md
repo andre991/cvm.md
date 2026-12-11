@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-596"
+id: "cvm:instrucao:596"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "596"
 titulo: "Instrução CVM 596"
+data: "2018-02-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 480, de 7 de dezembro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst596.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-02-07"
 data_publicacao_dou: "2018-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 480, de 7 de dezembro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst596.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst596.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 596
 

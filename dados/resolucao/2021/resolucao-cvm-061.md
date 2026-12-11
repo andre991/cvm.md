@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-61"
+id: "cvm:resolucao:61"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "61"
 titulo: "Resolução CVM 61"
+data: "2021-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções CVM nº 400, de 29 de dezembro de 2003, nº 476, de 16 de janeiro de 2009, nº 480, de 7 de dezembro de 2009, e nº 588, de 13 de julho de 2017, e as Resoluções CVM nº 6, de 14 de setembro de 2020, nº 8, de 14 de setembro de 2020, e nº 54, de 20 de outubro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol061.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-12-27"
 data_publicacao_dou: "2021-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções CVM nº 400, de 29 de dezembro de 2003, nº 476, de 16 de janeiro de 2009, nº 480, de 7 de dezembro de 2009, e nº 588, de 13 de julho de 2017, e as Resoluções CVM nº 6, de 14 de setembro de 2020, nº 8, de 14 de setembro de 2020, e nº 54, de 20 de outubro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol061.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol061.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 61
 

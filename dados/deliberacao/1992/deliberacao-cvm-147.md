@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-147"
+id: "cvm:deliberacao:147"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "147"
 titulo: "Deliberação CVM 147"
-data_assinatura: "1992-06-25"
+data: "1992-06-25"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Transfere para a Sede em Brasília, o Departamento de Administração - DEADR que passa a denominar-se DEADB."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1992-06-25"
 ementa: "Transfere para a Sede em Brasília, o Departamento de Administração - DEADR que passa a denominar-se DEADB."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli147.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli147.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 147
 

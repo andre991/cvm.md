@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-782"
+id: "cvm:deliberacao:782"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "782"
 titulo: "Deliberação CVM 782"
+data: "1999-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para dispensar certos requisitos de Fundos de Investimento em Direitos Creditórios Não Padronizados (FIDC-NP)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli782.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-01-29"
 data_publicacao_dou: "2017-10-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para dispensar certos requisitos de Fundos de Investimento em Direitos Creditórios Não Padronizados (FIDC-NP)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli782.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli782.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 782
 

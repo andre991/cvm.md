@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-360"
+id: "cvm:instrucao:360"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "360"
 titulo: "Instrução CVM 360"
+data: "2002-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst360.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-01-29"
 data_publicacao_dou: "2002-02-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst360.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst360.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 360
 

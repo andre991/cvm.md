@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-4"
+id: "cvm:instrucao:4"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "4"
 titulo: "Instrução CVM 4"
+data: "1978-10-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as normas relativas ao registro de auditores independentes na Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1978-10-24"
 data_publicacao_dou: "1978-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as normas relativas ao registro de auditores independentes na Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst004.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst004.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 4
 

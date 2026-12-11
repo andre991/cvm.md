@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-165"
+id: "cvm:resolucao:165"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "165"
 titulo: "Resolução CVM 165"
+data: "2022-08-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Equipara os Certificados de Recebíveis a que se refere a Lei nº 14.430, de 3 de agosto de 2022, aos certificados de recebíveis imobiliários e do agronegócio para fins de aplicação da Instrução CVM nº 476, de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol165.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-08-18"
 data_publicacao_dou: "2022-08-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Equipara os Certificados de Recebíveis a que se refere a Lei nº 14.430, de 3 de agosto de 2022, aos certificados de recebíveis imobiliários e do agronegócio para fins de aplicação da Instrução CVM nº 476, de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol165.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol165.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 165
 

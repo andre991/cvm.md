@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-356"
+id: "cvm:instrucao:356"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "356"
 titulo: "Instrução CVM 356"
+data: "2001-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst356.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-12-17"
 data_publicacao_dou: "2002-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst356.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst356.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst356consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 356
 

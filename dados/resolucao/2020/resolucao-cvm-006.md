@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-6"
+id: "cvm:resolucao:6"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "6"
 titulo: "Resolução CVM 6"
+data: "2020-09-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a emissão e distribuição de Certificados de Investimento para a produção, distribuição, exibição e infraestrutura técnica de obras audiovisuais cinematográficas brasileiras, altera a Instrução CVM nº 541, de 20 de dezembro de 2013, e revoga as Instruções CVM nºs 260, de 9 de abril de 1997, e 433, de 5 de junho de 2006."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol006.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-09-14"
 data_publicacao_dou: "2020-09-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a emissão e distribuição de Certificados de Investimento para a produção, distribuição, exibição e infraestrutura técnica de obras audiovisuais cinematográficas brasileiras, altera a Instrução CVM nº 541, de 20 de dezembro de 2013, e revoga as Instruções CVM nºs 260, de 9 de abril de 1997, e 433, de 5 de junho de 2006."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol006.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol006.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol006consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 6
 

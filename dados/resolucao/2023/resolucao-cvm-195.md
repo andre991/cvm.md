@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-195"
+id: "cvm:resolucao:195"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "195"
 titulo: "Resolução CVM 195"
+data: "2023-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 141, de 15 de junho de 2022, e a Resolução CVM nº 151, de 15 de junho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol195.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-11-30"
 data_publicacao_dou: "2023-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 141, de 15 de junho de 2022, e a Resolução CVM nº 151, de 15 de junho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol195.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol195.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 195
 

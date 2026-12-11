@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-721"
+id: "cvm:deliberacao:721"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "721"
 titulo: "Deliberação CVM 721"
+data: "2014-04-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 662/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli721.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-04-25"
 data_publicacao_dou: "2014-04-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 662/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli721.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli721.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 721
 

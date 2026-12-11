@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-107"
+id: "cvm:deliberacao:107"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "107"
 titulo: "Deliberação CVM 107"
+data: "1991-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarece as companhias e os demais participantes do MVM acerca dos efeitos a serem considerados na aplicação da Lei 8.177/91, nas hipóteses a seguir indicadas - distribuição de dividendos - aumento de capital."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-03-05"
 data_publicacao_dou: "1991-03-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarece as companhias e os demais participantes do MVM acerca dos efeitos a serem considerados na aplicação da Lei 8.177/91, nas hipóteses a seguir indicadas - distribuição de dividendos - aumento de capital."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli107.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli107.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 107
 

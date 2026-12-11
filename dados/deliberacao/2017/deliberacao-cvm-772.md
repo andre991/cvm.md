@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-772"
+id: "cvm:deliberacao:772"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "772"
 titulo: "Deliberação CVM 772"
+data: "2017-06-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para apreciar pedidos de dispensa dos requisitos previstos nos incisos I e II do art. 6º da Instrução CVM nº 414/04, para colocação de CRI lastreados em créditos considerados imobiliários pela sua destinação junto a investidores não qualificados, em ofertas públicas de distribuição realizadas no âmbito da Instrução CVM nº 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli772.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-06-07"
 data_publicacao_dou: "2017-06-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para apreciar pedidos de dispensa dos requisitos previstos nos incisos I e II do art. 6º da Instrução CVM nº 414/04, para colocação de CRI lastreados em créditos considerados imobiliários pela sua destinação junto a investidores não qualificados, em ofertas públicas de distribuição realizadas no âmbito da Instrução CVM nº 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli772.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli772.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 772
 

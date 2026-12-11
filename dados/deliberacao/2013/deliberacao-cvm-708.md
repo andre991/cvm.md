@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-708"
+id: "cvm:deliberacao:708"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "708"
 titulo: "Deliberação CVM 708"
+data: "2013-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 44 do CPC, que trata de demonstrações combinadas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli708.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-03-27"
 data_publicacao_dou: "2013-05-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 44 do CPC, que trata de demonstrações combinadas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli708.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli708.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 708
 

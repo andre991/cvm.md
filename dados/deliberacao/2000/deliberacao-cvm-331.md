@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-331"
+id: "cvm:deliberacao:331"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "331"
 titulo: "Deliberação CVM 331"
+data: "2000-04-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a oferta pública voluntária de compra de ações emitidas por S.A. White Martins."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli331.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-06"
 data_publicacao_dou: "2000-04-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a oferta pública voluntária de compra de ações emitidas por S.A. White Martins."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli331.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli331.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 331
 

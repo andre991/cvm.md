@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-408"
+id: "cvm:instrucao:408"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "408"
 titulo: "Instrução CVM 408"
+data: "2004-08-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a inclusão de Entidades de Propósito Específico - EPE nas demonstrações contábeis consolidadas das companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-08-18"
 data_publicacao_dou: "2004-08-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a inclusão de Entidades de Propósito Específico - EPE nas demonstrações contábeis consolidadas das companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst408.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst408.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 408
 

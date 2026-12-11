@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-818"
+id: "cvm:deliberacao:818"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "818"
 titulo: "Deliberação CVM 818"
+data: "2019-04-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa a necessidade de aprovação prévia pela CVM de material publicitário utilizado em oferta pública de distribuição de valores mobiliários registrada."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli818.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-04-30"
 data_publicacao_dou: "2019-05-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa a necessidade de aprovação prévia pela CVM de material publicitário utilizado em oferta pública de distribuição de valores mobiliários registrada."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli818.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli818.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 818
 

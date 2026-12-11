@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-189"
+id: "cvm:resolucao:189"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "189"
 titulo: "Resolução CVM 189"
+data: "2023-10-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação Técnica OCPC 07(R1), que trata da Evidenciação na Divulgação de Relatórios Financeiros para Fins Gerais. (Retificada no DOU de 17.11.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-09"
 data_publicacao_dou: "2023-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação Técnica OCPC 07(R1), que trata da Evidenciação na Divulgação de Relatórios Financeiros para Fins Gerais. (Retificada no DOU de 17.11.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol189.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol189.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 189
 

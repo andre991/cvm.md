@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-219"
+id: "cvm:resolucao:219"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "219"
 titulo: "Resolução CVM 219"
+data: "2024-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol219.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-10-29"
 data_publicacao_dou: "2024-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol219.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol219.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 219
 

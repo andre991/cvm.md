@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-771"
+id: "cvm:deliberacao:771"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "771"
 titulo: "Deliberação CVM 771"
+data: "2008-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 558, de 12 de novembro de 2008, que dispõe sobre o procedimento de sorteio de processos e as normas atinentes ao impedimento e à suspeição dos membros do Colegiado, no âmbito da Comissão de Valores Mobiliários – CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli771.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-11-12"
 data_publicacao_dou: "2017-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 558, de 12 de novembro de 2008, que dispõe sobre o procedimento de sorteio de processos e as normas atinentes ao impedimento e à suspeição dos membros do Colegiado, no âmbito da Comissão de Valores Mobiliários – CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli771.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli771.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 771
 

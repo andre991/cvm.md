@@ -1,17 +1,21 @@
 ---
-id: "instrucao-cvm-480"
+id: "cvm:instrucao:480"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "480"
 titulo: "Instrução CVM 480"
+data: "2009-11-18"
+orgao: "Comissão de Valores Mobiliários"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst480.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-11-18"
 data_publicacao_dou: "2009-12-09"
-orgao: "Comissão de Valores Mobiliários"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst480.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst480.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst480consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 480
 

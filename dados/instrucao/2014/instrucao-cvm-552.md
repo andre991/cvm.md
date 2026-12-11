@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-552"
+id: "cvm:instrucao:552"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "552"
 titulo: "Instrução CVM 552"
+data: "2014-10-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução 480/09 e altera dispositivos das Instruções 358/02 e 481/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst552.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-10-09"
 data_publicacao_dou: "2014-10-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução 480/09 e altera dispositivos das Instruções 358/02 e 481/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst552.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst552.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst552consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 552
 

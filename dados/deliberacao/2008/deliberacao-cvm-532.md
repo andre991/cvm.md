@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-532"
+id: "cvm:deliberacao:532"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "532"
 titulo: "Deliberação CVM 532"
+data: "2008-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais para conceder autorização para transferência de ativos entre investidores não residentes, no âmbito da Resolução CMN nº 2.689/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli532.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-29"
 data_publicacao_dou: "2008-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais para conceder autorização para transferência de ativos entre investidores não residentes, no âmbito da Resolução CMN nº 2.689/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli532.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli532.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 532
 

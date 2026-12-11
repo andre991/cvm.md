@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-767"
+id: "cvm:deliberacao:767"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "767"
 titulo: "Deliberação CVM 767"
+data: "2017-04-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de oferta pública de valores mobiliários distribuída com esforços restritos em inobservância ao artigo 9º da Instrução CVM nº 476 de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli767.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-04-25"
 data_publicacao_dou: "2017-04-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de oferta pública de valores mobiliários distribuída com esforços restritos em inobservância ao artigo 9º da Instrução CVM nº 476 de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli767.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli767.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 767
 

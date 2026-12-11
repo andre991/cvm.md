@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-223"
+id: "cvm:deliberacao:223"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "223"
 titulo: "Deliberação CVM 223"
+data: "1997-09-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a Bovespa a realizar o Leilão de Arrendamento do Terminal de Containeres - Tecon do Porto de Santos."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli223.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-09-12"
 data_publicacao_dou: "1997-09-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a Bovespa a realizar o Leilão de Arrendamento do Terminal de Containeres - Tecon do Porto de Santos."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli223.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli223.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 223
 

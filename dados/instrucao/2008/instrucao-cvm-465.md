@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-465"
+id: "cvm:instrucao:465"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "465"
 titulo: "Instrução CVM 465"
+data: "2008-02-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 409/04 e 438/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst465.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-02-20"
 data_publicacao_dou: "2008-02-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 409/04 e 438/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst465.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst465.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst465consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 465
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-178"
+id: "cvm:resolucao:178"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "178"
 titulo: "Resolução CVM 178"
+data: "2023-02-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de assessor de investimento e revoga a Resolução CVM nº 16, de 9 de fevereiro de 2021. (Retificada no DOU de 04.08.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol178.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-02-14"
 data_publicacao_dou: "2023-02-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de assessor de investimento e revoga a Resolução CVM nº 16, de 9 de fevereiro de 2021. (Retificada no DOU de 04.08.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol178.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol178.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 178
 

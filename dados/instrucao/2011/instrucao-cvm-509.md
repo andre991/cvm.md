@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-509"
+id: "cvm:instrucao:509"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "509"
 titulo: "Instrução CVM 509"
+data: "2011-11-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta artigos à Instrução 308/99, e altera artigos e anexo da Instrução 480/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst509.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-11-16"
 data_publicacao_dou: "2011-11-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta artigos à Instrução 308/99, e altera artigos e anexo da Instrução 480/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst509.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst509.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 509
 

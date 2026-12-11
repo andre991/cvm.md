@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-547"
+id: "cvm:instrucao:547"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "547"
 titulo: "Instrução CVM 547"
+data: "2002-01-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos das Instruções 358/02 e 480/09 - Divulgação de ato ou fato relevante em portal de notícias."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst547.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-01-03"
 data_publicacao_dou: "2014-02-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos das Instruções 358/02 e 480/09 - Divulgação de ato ou fato relevante em portal de notícias."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst547.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst547.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 547
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-576"
+id: "cvm:instrucao:576"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "576"
 titulo: "Instrução CVM 576"
+data: "2016-06-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o Informe Mensal de FIDC, Anexo A da Instrução CVM nº 489, de 14 de janeiro de 2011."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst576.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-06-16"
 data_publicacao_dou: "2016-06-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o Informe Mensal de FIDC, Anexo A da Instrução CVM nº 489, de 14 de janeiro de 2011."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst576.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst576.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 576
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-507"
+id: "cvm:deliberacao:507"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "507"
 titulo: "Deliberação CVM 507"
+data: "2006-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o Procedimento Administrativo-Fiscal relativo à Taxa de Fiscalização do mercado de valores mobiliários instituída pela Lei nº 7.940/89. Revoga a Deliberação 181/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli507.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-07-10"
 data_publicacao_dou: "2006-07-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o Procedimento Administrativo-Fiscal relativo à Taxa de Fiscalização do mercado de valores mobiliários instituída pela Lei nº 7.940/89. Revoga a Deliberação 181/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli507.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli507.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 507
 

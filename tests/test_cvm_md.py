@@ -22,6 +22,8 @@ def test_converter_com_html_do_word():
     texto = cvm.decodificar((F / "resol250.htm").read_bytes())
     caminho, md = converter_norma("resolucao", 250, meta, texto, URL)
     assert caminho == "resolucao/2026/resolucao-cvm-250.md"
+    assert md.startswith('---\nid: "cvm:resolucao:250"\nfonte: "cvm"\ncategoria: "norma"\ntipo: "Resolução CVM"')
+    assert 'data: "2026-11-05"' in md and 'situacao: "vigente"' in md
     assert 'data_assinatura: "2026-11-05"' in md
     assert 'data_publicacao_dou: "2026-11-09"' in md
     assert "**RESOLUÇÃO CVM Nº 250, DE 5 DE NOVEMBRO DE 2026**" in md
@@ -94,3 +96,22 @@ def test_revogada_e_dou_com_ano_curto():
     assert "revogada: true" in md and "> **Situação:** revogada" in md
     meta2 = cvm.ler_pagina(html.replace("de 6.8.19", "02.05.2019").replace(" (Revogada)", ""), "u/inst610.html")
     assert meta2["data_dou"] == "2019-05-02" and meta2["revogada"] is False
+
+
+def test_normalizar_formato_antigo(tmp_path):
+    from cvm_md.__main__ import main
+    antigo = (
+        '---\nid: "deliberacao-cvm-172"\ntipo: "Deliberação CVM"\nnumero: "172"\ntitulo: "Deliberação CVM 172"\n'
+        'data_assinatura: "1994-12-07"\norgao: "Comissão de Valores Mobiliários"\nementa: "Dispõe sobre x"\n'
+        'revogada: true\nurl: "https://x"\ntexto_extraido_de: "pdf"\nfonte: "Comissão de Valores Mobiliários - Legislação"\n---\n# D\n'
+    )
+    arq = tmp_path / "deliberacao" / "1994" / "deliberacao-cvm-172.md"
+    arq.parent.mkdir(parents=True)
+    arq.write_text(antigo, encoding="utf-8")
+    assert main(["normalizar", "--saida", str(tmp_path)]) == 0
+    novo = arq.read_text(encoding="utf-8")
+    assert novo.startswith('---\nid: "cvm:deliberacao:172"\nfonte: "cvm"\ncategoria: "norma"')
+    assert 'data: "1994-12-07"' in novo and 'situacao: "revogada"' in novo and 'texto_extraido_de: "pdf"' in novo
+    assert novo.endswith("---\n# D\n")
+    main(["normalizar", "--saida", str(tmp_path)])
+    assert arq.read_text(encoding="utf-8") == novo

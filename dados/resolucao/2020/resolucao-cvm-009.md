@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-9"
+id: "cvm:resolucao:9"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "9"
 titulo: "Resolução CVM 9"
+data: "2020-10-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol009.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-10-27"
 data_publicacao_dou: "2020-10-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de classificação de risco de crédito no âmbito do mercado de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol009.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol009.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol009consolid_Atualizada251.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 9
 

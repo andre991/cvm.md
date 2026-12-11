@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-388"
+id: "cvm:deliberacao:388"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "388"
 titulo: "Deliberação CVM 388"
+data: "2001-05-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Empresas para dar divulgação às determinações de refazer e republicar as Demonstrações Financeiras e as Informações Trimestrais de Companhias Abertas."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli388.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-05-02"
 data_publicacao_dou: "2001-05-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Empresas para dar divulgação às determinações de refazer e republicar as Demonstrações Financeiras e as Informações Trimestrais de Companhias Abertas."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli388.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli388.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 388
 

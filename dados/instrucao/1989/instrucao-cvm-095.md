@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-95"
+id: "cvm:instrucao:95"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "95"
 titulo: "Instrução CVM 95"
+data: "1989-01-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece disposições sobre as sociedades de participação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst095.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-01-10"
 data_publicacao_dou: "1989-01-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece disposições sobre as sociedades de participação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst095.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst095.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 95
 

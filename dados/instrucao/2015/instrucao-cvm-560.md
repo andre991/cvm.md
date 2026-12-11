@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-560"
+id: "cvm:instrucao:560"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "560"
 titulo: "Instrução CVM 560"
+data: "2015-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País. Revoga as Instruções 325/00; 353/01 e 419/05 e as Deliberações 366/00 e 532/08. (Retificada no DOU de 02.04.15)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst560.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-03-27"
 data_publicacao_dou: "2015-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País. Revoga as Instruções 325/00; 353/01 e 419/05 e as Deliberações 366/00 e 532/08. (Retificada no DOU de 02.04.15)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst560.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst560.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst560consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 560
 

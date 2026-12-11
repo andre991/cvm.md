@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-628"
+id: "cvm:deliberacao:628"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "628"
 titulo: "Deliberação CVM 628"
+data: "2010-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 498/06."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-05-11"
 data_publicacao_dou: "2010-05-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 498/06."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli628.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli628.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 628
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-166"
+id: "cvm:resolucao:166"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "166"
 titulo: "Resolução CVM 166"
+data: "2022-09-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a forma de realização das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, por parte das companhias abertas de menor porte."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol166.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-09-01"
 data_publicacao_dou: "2022-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a forma de realização das publicações ordenadas pela Lei nº 6.404, de 15 de dezembro de 1976, por parte das companhias abertas de menor porte."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol166.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol166.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol166consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 166
 

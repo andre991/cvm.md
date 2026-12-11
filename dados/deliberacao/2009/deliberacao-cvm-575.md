@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-575"
+id: "cvm:deliberacao:575"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "575"
 titulo: "Deliberação CVM 575"
+data: "2009-06-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento CPC 16 emitido pelo Comitê de Pronunciamentos Contábeis intitulado \"Estoques\"."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli575.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-06-05"
 data_publicacao_dou: "2009-06-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento CPC 16 emitido pelo Comitê de Pronunciamentos Contábeis intitulado \"Estoques\"."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli575.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli575.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli575consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 575
 

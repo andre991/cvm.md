@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-502"
+id: "cvm:deliberacao:502"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "502"
 titulo: "Deliberação CVM 502"
+data: "2006-03-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para reprodução e utilização da sigla e do logotipo da CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli502.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-03-10"
 data_publicacao_dou: "2006-03-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para reprodução e utilização da sigla e do logotipo da CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli502.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli502.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 502
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-493"
+id: "cvm:instrucao:493"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "493"
 titulo: "Instrução CVM 493"
+data: "2011-03-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM 332/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst493.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-03-24"
 data_publicacao_dou: "2011-03-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM 332/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst493.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst493.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 493
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-836"
+id: "cvm:deliberacao:836"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "836"
 titulo: "Deliberação CVM 836"
+data: "2019-12-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 14 referente aos Pronunciamentos Técnicos CPC 03 (R2), CPC 04 (R1), CPC 06 (R2), CPC 09, CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 20 (R1), CPC 21 (R1), CPC 23 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 37 (R1), CPC 46, CPC 47, CPC 48, às Interpretações Técnicas ICPC 01 (R1), ICPC 16, ICPC 17, ICPC 18, ICPC 21 e à Orientação OCPC 05 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-12-10"
 data_publicacao_dou: "2019-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 14 referente aos Pronunciamentos Técnicos CPC 03 (R2), CPC 04 (R1), CPC 06 (R2), CPC 09, CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 20 (R1), CPC 21 (R1), CPC 23 (R1), CPC 25, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 32, CPC 37 (R1), CPC 46, CPC 47, CPC 48, às Interpretações Técnicas ICPC 01 (R1), ICPC 16, ICPC 17, ICPC 18, ICPC 21 e à Orientação OCPC 05 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli836.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli836.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 836
 

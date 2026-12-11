@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-254"
+id: "cvm:instrucao:254"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "254"
 titulo: "Instrução CVM 254"
+data: "1996-09-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a criação de fundos mútuos de investimento em ações - carteira livre destinados exclusivamente a investidores qualificados e altera dispositivos da Instrução 215/94. Altera os arts. 1º, 3º, 23, 26 e 27 da Instrução 215/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst254.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-09-19"
 data_publicacao_dou: "1996-09-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a criação de fundos mútuos de investimento em ações - carteira livre destinados exclusivamente a investidores qualificados e altera dispositivos da Instrução 215/94. Altera os arts. 1º, 3º, 23, 26 e 27 da Instrução 215/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst254.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst254.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 254
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-388"
+id: "cvm:instrucao:388"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "388"
 titulo: "Instrução CVM 388"
+data: "2003-04-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de analista de valores mobiliários e estabelece condições para seu exercício."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst388.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-04-30"
 data_publicacao_dou: "2003-05-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de analista de valores mobiliários e estabelece condições para seu exercício."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst388.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst388.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 388
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-403"
+id: "cvm:deliberacao:403"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "403"
 titulo: "Deliberação CVM 403"
+data: "2001-09-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Paulo Cezar de Santana e Benjamim Sterenkrantz não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli403.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-09-10"
 data_publicacao_dou: "2001-09-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Paulo Cezar de Santana e Benjamim Sterenkrantz não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli403.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli403.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 403
 

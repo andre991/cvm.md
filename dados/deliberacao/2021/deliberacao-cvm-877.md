@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-877"
+id: "cvm:deliberacao:877"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "877"
 titulo: "Deliberação CVM 877"
+data: "2021-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza temporariamente Start Me Up Crowdfunding Sistemas para Investimento Colaborativo Ltda. a realizar atividades reguladas pela CVM, no âmbito do Sandbox Regulatório, nos termos e condições previstos nesta Deliberação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli877.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-12-27"
 data_publicacao_dou: "2021-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza temporariamente Start Me Up Crowdfunding Sistemas para Investimento Colaborativo Ltda. a realizar atividades reguladas pela CVM, no âmbito do Sandbox Regulatório, nos termos e condições previstos nesta Deliberação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli877.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli877.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/anexos/0800/deli877consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 877
 

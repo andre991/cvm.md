@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-36"
+id: "cvm:instrucao:36"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "36"
 titulo: "Instrução CVM 36"
+data: "1984-08-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os mercados a futuro, a termo e de opções. Revoga a Instrução 27/83."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst036.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-08-08"
 data_publicacao_dou: "1984-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os mercados a futuro, a termo e de opções. Revoga a Instrução 27/83."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst036.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst036.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 36
 

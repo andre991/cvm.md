@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-568"
+id: "cvm:deliberacao:568"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "568"
 titulo: "Deliberação CVM 568"
+data: "2009-02-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 521/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli568.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-02-11"
 data_publicacao_dou: "2009-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 521/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli568.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli568.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 568
 

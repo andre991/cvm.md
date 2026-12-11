@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-240"
+id: "cvm:instrucao:240"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "240"
 titulo: "Instrução CVM 240"
+data: "1995-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera os arts. 13, 14, 22 e 23 da Instrução 208/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst240.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-11-17"
 data_publicacao_dou: "1995-11-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera os arts. 13, 14, 22 e 23 da Instrução 208/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst240.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst240.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 240
 

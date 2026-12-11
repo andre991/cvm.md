@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-69"
+id: "cvm:resolucao:69"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "69"
 titulo: "Resolução CVM 69"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Resolução CVM nº 4, de 20 de agosto de 2020 e as Deliberações CVM nº 5, de 22 de maio de 1979, nº 841, de 28 de janeiro de 2020, nº 843, de 5 de fevereiro de 2020, nº 848, de 25 de março de 2020, nº 849, de 31 de março de 2020, nº 852, de 15 de abril de 2020, nº 853, de 22 de abril de 2020, nº 862, de 23 de julho de 2020, e nº 864, de 28 de julho de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol069.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Resolução CVM nº 4, de 20 de agosto de 2020 e as Deliberações CVM nº 5, de 22 de maio de 1979, nº 841, de 28 de janeiro de 2020, nº 843, de 5 de fevereiro de 2020, nº 848, de 25 de março de 2020, nº 849, de 31 de março de 2020, nº 852, de 15 de abril de 2020, nº 853, de 22 de abril de 2020, nº 862, de 23 de julho de 2020, e nº 864, de 28 de julho de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol069.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol069.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 69
 

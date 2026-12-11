@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-570"
+id: "cvm:instrucao:570"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "570"
 titulo: "Instrução CVM 570"
+data: "2015-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 561, de 7 de abril de 2015. (Retificada no DOU de 23.11.15)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst570.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-18"
 data_publicacao_dou: "2015-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 561, de 7 de abril de 2015. (Retificada no DOU de 23.11.15)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst570.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst570.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 570
 

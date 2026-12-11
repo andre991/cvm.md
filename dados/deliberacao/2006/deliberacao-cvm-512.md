@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-512"
+id: "cvm:deliberacao:512"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "512"
 titulo: "Deliberação CVM 512"
+data: "2006-12-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a alteração da estrutura organizacional da CVM. Revoga a Deliberação 503/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli512.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-12"
 data_publicacao_dou: "2006-12-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a alteração da estrutura organizacional da CVM. Revoga a Deliberação 503/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli512.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli512.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 512
 

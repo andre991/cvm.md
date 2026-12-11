@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-297"
+id: "cvm:deliberacao:297"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "297"
 titulo: "Deliberação CVM 297"
+data: "1999-04-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Luiz Chalub Comércio Representações e Serviços Ltda., com nome fantasia de Impacto Empreendimentos, José Luiz de Paula e Salua Chalub de Paula não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli297.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-04-16"
 data_publicacao_dou: "1999-04-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Luiz Chalub Comércio Representações e Serviços Ltda., com nome fantasia de Impacto Empreendimentos, José Luiz de Paula e Salua Chalub de Paula não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli297.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli297.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 297
 

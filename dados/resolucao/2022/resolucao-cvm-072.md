@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-72"
+id: "cvm:resolucao:72"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "72"
 titulo: "Resolução CVM 72"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 25, do Comitê de Pronunciamentos Contábeis – CPC, que trata de provisões, passivos contingentes e ativos contingentes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol072.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 25, do Comitê de Pronunciamentos Contábeis – CPC, que trata de provisões, passivos contingentes e ativos contingentes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol072.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol072.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 72
 

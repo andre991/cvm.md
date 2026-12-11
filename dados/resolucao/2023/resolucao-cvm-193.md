@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-193"
+id: "cvm:resolucao:193"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "193"
 titulo: "Resolução CVM 193"
+data: "2023-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação do relatório de informações financeiras relacionadas à sustentabilidade, com base no padrão internacional emitido pelo International Sustainability Standards Board - ISSB."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol193.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-20"
 data_publicacao_dou: "2023-10-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação do relatório de informações financeiras relacionadas à sustentabilidade, com base no padrão internacional emitido pelo International Sustainability Standards Board - ISSB."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol193.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol193.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol193consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 193
 

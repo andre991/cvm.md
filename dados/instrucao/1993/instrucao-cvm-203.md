@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-203"
+id: "cvm:instrucao:203"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "203"
 titulo: "Instrução CVM 203"
+data: "1993-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre divulgação, pelas bolsas de valores, de informações referentes ao mercado de opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst203.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-12-07"
 data_publicacao_dou: "1993-12-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre divulgação, pelas bolsas de valores, de informações referentes ao mercado de opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst203.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst203.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 203
 

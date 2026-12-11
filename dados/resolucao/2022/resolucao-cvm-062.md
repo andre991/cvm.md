@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-62"
+id: "cvm:resolucao:62"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "62"
 titulo: "Resolução CVM 62"
+data: "2022-01-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Veda as práticas de criação de condições artificiais de demanda, oferta ou preço de valores mobiliários, manipulação de preço, realização de operações fraudulentas e uso de práticas não equitativas, e revoga a Instrução CVM nº 8, de 8 de outubro de 1979, e a Deliberação CVM nº 14, de 23 de dezembro de 1983."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol062.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-01-19"
 data_publicacao_dou: "2022-01-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Veda as práticas de criação de condições artificiais de demanda, oferta ou preço de valores mobiliários, manipulação de preço, realização de operações fraudulentas e uso de práticas não equitativas, e revoga a Instrução CVM nº 8, de 8 de outubro de 1979, e a Deliberação CVM nº 14, de 23 de dezembro de 1983."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol062.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol062.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 62
 

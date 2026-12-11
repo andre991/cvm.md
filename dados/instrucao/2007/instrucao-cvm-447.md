@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-447"
+id: "cvm:instrucao:447"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "447"
 titulo: "Instrução CVM 447"
+data: "2007-01-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 273/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-01-11"
 data_publicacao_dou: "2007-01-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 273/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst447.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst447.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 447
 

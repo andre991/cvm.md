@@ -20,19 +20,28 @@ Pasta [`dados/`](dados/), em `<tipo>/<ano>/<tipo>-cvm-<número>.md`, por exemplo
 
 ## Formato de cada norma
 
+O frontmatter segue o formato comum dos repositórios de documentos oficiais (`dou.md`, `bcb.md`, `cvm.md`): primeiro os campos comuns, sempre com os mesmos nomes e na mesma ordem em todas as fontes; depois os campos próprios das normas da CVM.
+
 ```markdown
 ---
-id: "resolucao-cvm-250"
+id: "cvm:resolucao:250"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "250"
 titulo: "Resolução CVM 250"
+data: "2026-11-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-11-05"
 data_publicacao_dou: "2026-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 19, de 25 de fevereiro de 2021."
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol250.html"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol250.pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
+texto_extraido_de: "html"
 ---
 # Resolução CVM 250
 
@@ -41,9 +50,20 @@ fonte: "Comissão de Valores Mobiliários - Legislação"
 Texto da norma em Markdown.
 ```
 
+| Campo comum | O que é |
+|---|---|
+| `id` | `fonte:tipo:número`, único entre todas as fontes |
+| `fonte` | código curto da fonte (`dou`, `bcb`, `cvm`...) |
+| `categoria` | `norma` aqui; outras fontes usam `ato`, `edital`, `decisao`, `proposicao` |
+| `data` | data principal do documento (aqui, a de assinatura; sem ela, a de publicação no DOU), no formato AAAA-MM-DD |
+| `resumo` | ementa ou resumo do documento |
+| `situacao` | `vigente` ou `revogada` |
+| `fonte_nome` | nome por extenso da fonte |
+
 ## Rodando localmente
 
 ```bash
 python -m cvm_md coletar --tipo resolucao --de 1 --ate 400 --saida dados
+python -m cvm_md normalizar                     # leva o frontmatter de dados/ ao formato comum
 python -m pytest -q
 ```

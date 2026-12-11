@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-698"
+id: "cvm:deliberacao:698"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "698"
 titulo: "Deliberação CVM 698"
+data: "2012-12-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações consolidadas. Revoga a Deliberação 668/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli698.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-12-19"
 data_publicacao_dou: "2012-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 36 (R3) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações consolidadas. Revoga a Deliberação 668/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli698.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli698.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 698
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-276"
+id: "cvm:deliberacao:276"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "276"
 titulo: "Deliberação CVM 276"
+data: "1998-08-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre Regulação de Fundos de Investimento Imobiliário."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli276.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-25"
 data_publicacao_dou: "1998-08-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre Regulação de Fundos de Investimento Imobiliário."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli276.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli276.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 276
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-543"
+id: "cvm:deliberacao:543"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "543"
 titulo: "Deliberação CVM 543"
+data: "2008-07-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 447/02, que dispõe sobre o parcelamento de débitos junto à Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli543.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-07-29"
 data_publicacao_dou: "2008-07-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 447/02, que dispõe sobre o parcelamento de débitos junto à Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli543.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli543.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 543
 

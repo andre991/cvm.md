@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-397"
+id: "cvm:instrucao:397"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "397"
 titulo: "Instrução CVM 397"
+data: "2003-10-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que regulamenta a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia de Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst397.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-10-16"
 data_publicacao_dou: "2003-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que regulamenta a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia de Tempo de Serviço - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst397.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst397.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 397
 

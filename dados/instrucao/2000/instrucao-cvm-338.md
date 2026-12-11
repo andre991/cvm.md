@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-338"
+id: "cvm:instrucao:338"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "338"
 titulo: "Instrução CVM 338"
+data: "2000-06-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 302/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst338.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-21"
 data_publicacao_dou: "2000-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 302/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst338.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst338.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 338
 

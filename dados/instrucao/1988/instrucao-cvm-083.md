@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-83"
+id: "cvm:instrucao:83"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "83"
 titulo: "Instrução CVM 83"
+data: "1988-09-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 81/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst083.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-09-21"
 data_publicacao_dou: "1988-09-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 81/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst083.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst083.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 83
 

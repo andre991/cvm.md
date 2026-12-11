@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-366"
+id: "cvm:deliberacao:366"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "366"
 titulo: "Deliberação CVM 366"
+data: "2000-11-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para proceder ao registro de investidores não residentes, na forma prevista na Resolução do Conselho Monetário Nacional n° 2.689/00 e na Instrução 325/00. Revoga a Deliberação 177/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli366.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-11-10"
 data_publicacao_dou: "2000-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para proceder ao registro de investidores não residentes, na forma prevista na Resolução do Conselho Monetário Nacional n° 2.689/00 e na Instrução 325/00. Revoga a Deliberação 177/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli366.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli366.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 366
 

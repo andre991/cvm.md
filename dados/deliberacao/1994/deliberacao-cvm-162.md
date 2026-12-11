@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-162"
+id: "cvm:deliberacao:162"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "162"
 titulo: "Deliberação CVM 162"
+data: "1994-01-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 87/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli162.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-01-27"
 data_publicacao_dou: "1994-02-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 87/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli162.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli162.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 162
 

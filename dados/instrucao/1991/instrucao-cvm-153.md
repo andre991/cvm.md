@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-153"
+id: "cvm:instrucao:153"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "153"
 titulo: "Instrução CVM 153"
+data: "1991-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst153.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-24"
 data_publicacao_dou: "1991-07-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst153.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst153.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst153consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 153
 

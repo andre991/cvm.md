@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-847"
+id: "cvm:deliberacao:847"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "847"
 titulo: "Deliberação CVM 847"
+data: "2020-03-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta pública de valor mobiliário sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli847.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-17"
 data_publicacao_dou: "2020-03-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta pública de valor mobiliário sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM nº 400, de 29 de dezembro de 2003 e na Instrução CVM nº 480, de 7 de dezembro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli847.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli847.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 847
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-503"
+id: "cvm:deliberacao:503"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "503"
 titulo: "Deliberação CVM 503"
+data: "2006-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a alteração da estrutura organizacional da CVM. Revoga a Deliberação 494/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli503.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-03-22"
 data_publicacao_dou: "2006-03-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a alteração da estrutura organizacional da CVM. Revoga a Deliberação 494/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli503.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli503.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 503
 

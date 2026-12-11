@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-761"
+id: "cvm:deliberacao:761"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "761"
 titulo: "Deliberação CVM 761"
+data: "2016-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 10 referente aos Pronunciamentos CPC 03 (R2) e CPC 32 emitidos pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli761.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-22"
 data_publicacao_dou: "2016-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 10 referente aos Pronunciamentos CPC 03 (R2) e CPC 32 emitidos pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli761.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli761.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 761
 

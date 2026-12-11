@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-716"
+id: "cvm:deliberacao:716"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "716"
 titulo: "Deliberação CVM 716"
+data: "2013-10-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Hétilo do Brasil Empreendimentos Ltda. ME e Sr. Marco Antônio Dias de Rezende."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli716.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-10-23"
 data_publicacao_dou: "2013-10-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Hétilo do Brasil Empreendimentos Ltda. ME e Sr. Marco Antônio Dias de Rezende."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli716.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli716.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 716
 

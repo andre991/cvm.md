@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-689"
+id: "cvm:deliberacao:689"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "689"
 titulo: "Deliberação CVM 689"
+data: "2012-10-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Futura Agente Autônomo de Investimentos S/S Ltda., Sr. Adriano Maia Moreno e Sr. Moacy Veiga de Bulhões; Futurainvest SPE 1 Ltda., Sr. Daniel de Almeida Lopes e Sr. Henrique Manoel Santos Souza."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli689.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-10-19"
 data_publicacao_dou: "2012-10-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Futura Agente Autônomo de Investimentos S/S Ltda., Sr. Adriano Maia Moreno e Sr. Moacy Veiga de Bulhões; Futurainvest SPE 1 Ltda., Sr. Daniel de Almeida Lopes e Sr. Henrique Manoel Santos Souza."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli689.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli689.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 689
 

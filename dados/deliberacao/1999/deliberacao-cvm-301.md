@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-301"
+id: "cvm:deliberacao:301"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "301"
 titulo: "Deliberação CVM 301"
+data: "1999-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Indefere o registro da distribuição secundária e da oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL e o registro de emissão de notas promissórias de DOC4 Participações S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli301.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-06-15"
 data_publicacao_dou: "1999-06-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Indefere o registro da distribuição secundária e da oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL e o registro de emissão de notas promissórias de DOC4 Participações S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli301.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli301.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 301
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-279"
+id: "cvm:deliberacao:279"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "279"
 titulo: "Deliberação CVM 279"
+data: "1998-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação 277/98 que suspendeu a venda e a distribuição dos títulos ou contratos de investimento coletivo da Embrapek - Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli279.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-09-17"
 data_publicacao_dou: "1998-09-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação 277/98 que suspendeu a venda e a distribuição dos títulos ou contratos de investimento coletivo da Embrapek - Empresa Brasileira H de Pecuária de Corte Ltda. e/ou da Embrapek Agropecuária S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli279.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli279.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 279
 

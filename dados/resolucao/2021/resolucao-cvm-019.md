@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-19"
+id: "cvm:resolucao:19"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "19"
 titulo: "Resolução CVM 19"
+data: "2021-02-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017. (Retificada no DOU de 02.03.2021 e de 01.04.2021)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-25"
 data_publicacao_dou: "2021-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de consultoria de valores mobiliários e revoga a Instrução CVM nº 592, de 17 de novembro de 2017, a Instrução CVM nº 619, de 6 de fevereiro de 2020 e a Deliberação CVM nº 783, de 17 de novembro de 2017. (Retificada no DOU de 02.03.2021 e de 01.04.2021)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol019.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol019.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol019consolid_Atualizada250.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 19
 

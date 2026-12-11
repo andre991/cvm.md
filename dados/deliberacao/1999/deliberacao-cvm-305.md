@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-305"
+id: "cvm:deliberacao:305"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "305"
 titulo: "Deliberação CVM 305"
+data: "1999-06-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que JPR Consultoria e Administração S/C Ltda. e seus sócios, João Paulo Hage Fleury da Silveira e Cassio Rodrigo Zocolotti não estão autorizados, por esta Autarquia, a prestar serviços de consultoria de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli305.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-06-24"
 data_publicacao_dou: "1999-07-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que JPR Consultoria e Administração S/C Ltda. e seus sócios, João Paulo Hage Fleury da Silveira e Cassio Rodrigo Zocolotti não estão autorizados, por esta Autarquia, a prestar serviços de consultoria de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli305.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli305.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 305
 

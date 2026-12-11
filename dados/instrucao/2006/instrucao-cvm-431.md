@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-431"
+id: "cvm:instrucao:431"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "431"
 titulo: "Instrução CVM 431"
+data: "2006-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 331/00 e 332/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-05-29"
 data_publicacao_dou: "2006-05-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 331/00 e 332/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst431.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst431.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst431consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 431
 

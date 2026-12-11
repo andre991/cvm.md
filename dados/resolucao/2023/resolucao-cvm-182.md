@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-182"
+id: "cvm:resolucao:182"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "182"
 titulo: "Resolução CVM 182"
+data: "2023-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre certificados de depósito emitidos no Brasil com lastro em ações, certificados de depósito de ações ou em valores mobiliários representativos de dívida emitidos no exterior (BDR) e revoga a Instrução CVM nº 332, de 4 de abril de 2000."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol182.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-05-11"
 data_publicacao_dou: "2023-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre certificados de depósito emitidos no Brasil com lastro em ações, certificados de depósito de ações ou em valores mobiliários representativos de dívida emitidos no exterior (BDR) e revoga a Instrução CVM nº 332, de 4 de abril de 2000."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol182.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol182.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 182
 

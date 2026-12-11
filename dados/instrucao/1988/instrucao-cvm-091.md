@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-91"
+id: "cvm:instrucao:91"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "91"
 titulo: "Instrução CVM 91"
+data: "1988-12-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece disposições sobre fundos de conversão e consolida a legislação sobre a matéria. Revoga a Instrução 78/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst091.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-12-06"
 data_publicacao_dou: "1988-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece disposições sobre fundos de conversão e consolida a legislação sobre a matéria. Revoga a Instrução 78/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst091.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst091.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst091consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 91
 

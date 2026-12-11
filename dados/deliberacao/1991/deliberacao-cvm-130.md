@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-130"
+id: "cvm:deliberacao:130"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "130"
 titulo: "Deliberação CVM 130"
-data_assinatura: "1991-08-15"
+data: "1991-08-15"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Relações com o Mercado e Intermediários com o fim de baixar Atos Declaratórios."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-08-15"
 ementa: "Delega competência ao Superintendente de Relações com o Mercado e Intermediários com o fim de baixar Atos Declaratórios."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli130.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli130.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 130
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-529"
+id: "cvm:deliberacao:529"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "529"
 titulo: "Deliberação CVM 529"
+data: "2008-01-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Mercado e Intermediários para suspender a intermediação irregular de valores mobiliários no mercado, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei n° 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a legislação aplicável."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli529.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-09"
 data_publicacao_dou: "2008-01-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Mercado e Intermediários para suspender a intermediação irregular de valores mobiliários no mercado, por parte de pessoas não integrantes do sistema de distribuição, previsto no art. 15 da Lei n° 6.385/76, e a atuação de Agente Autônomo de Investimento, em desacordo com a legislação aplicável."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli529.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli529.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 529
 

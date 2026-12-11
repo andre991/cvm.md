@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-256"
+id: "cvm:instrucao:256"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "256"
 titulo: "Instrução CVM 256"
+data: "1996-11-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera os arts. 13 e 25 da Instrução 208/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst256.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-11-08"
 data_publicacao_dou: "1996-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera os arts. 13 e 25 da Instrução 208/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst256.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst256.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 256
 

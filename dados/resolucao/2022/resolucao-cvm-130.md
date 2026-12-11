@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-130"
+id: "cvm:resolucao:130"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "130"
 titulo: "Resolução CVM 130"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação da Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis – CPC, que trata de transação em moeda estrangeira e adiantamento."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação da Interpretação Técnica ICPC 21 do Comitê de Pronunciamentos Contábeis – CPC, que trata de transação em moeda estrangeira e adiantamento."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol130.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol130.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 130
 

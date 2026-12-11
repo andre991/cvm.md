@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-754"
+id: "cvm:deliberacao:754"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "754"
 titulo: "Deliberação CVM 754"
+data: "2016-07-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli754.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-07-20"
 data_publicacao_dou: "2016-07-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli754.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli754.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 754
 

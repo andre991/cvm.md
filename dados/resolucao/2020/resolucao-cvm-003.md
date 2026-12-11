@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-3"
+id: "cvm:resolucao:3"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "3"
 titulo: "Resolução CVM 3"
+data: "2020-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 332, de 4 de abril de 2000, à Instrução CVM nº 359, de 22 de janeiro de 2002, à Instrução CVM nº 471, de 8 de agosto de 2008, à Instrução CVM nº 476, de 16 de janeiro de 2009, à Instrução CVM nº 480, de 7 de dezembro de 2009 e à Instrução CVM nº 555, de 17 de dezembro de 2014."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol003.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-08-11"
 data_publicacao_dou: "2020-08-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 332, de 4 de abril de 2000, à Instrução CVM nº 359, de 22 de janeiro de 2002, à Instrução CVM nº 471, de 8 de agosto de 2008, à Instrução CVM nº 476, de 16 de janeiro de 2009, à Instrução CVM nº 480, de 7 de dezembro de 2009 e à Instrução CVM nº 555, de 17 de dezembro de 2014."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol003.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol003.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 3
 

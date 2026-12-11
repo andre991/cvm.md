@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-368"
+id: "cvm:instrucao:368"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "368"
 titulo: "Instrução CVM 368"
+data: "2002-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Empresas Emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst368.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-29"
 data_publicacao_dou: "2002-06-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Empresas Emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst368.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst368.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 368
 

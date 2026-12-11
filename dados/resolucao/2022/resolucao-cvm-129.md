@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-129"
+id: "cvm:resolucao:129"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "129"
 titulo: "Resolução CVM 129"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação da Interpretação Técnica ICPC 18 do Comitê de Pronunciamentos Contábeis – CPC, que trata de custos de remoção de estéril ( stripping) de mina de superfície na fase de produção."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação da Interpretação Técnica ICPC 18 do Comitê de Pronunciamentos Contábeis – CPC, que trata de custos de remoção de estéril ( stripping) de mina de superfície na fase de produção."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol129.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol129.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 129
 

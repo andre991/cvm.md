@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-450"
+id: "cvm:instrucao:450"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "450"
 titulo: "Instrução CVM 450"
+data: "2007-03-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 306/99, 387/03, 391/03 e 409/04 e revoga as Instruções 316/99, 322/00, 326/00, 327/00, 329/00, 336/00, e 338/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-03-30"
 data_publicacao_dou: "2007-04-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 306/99, 387/03, 391/03 e 409/04 e revoga as Instruções 316/99, 322/00, 326/00, 327/00, 329/00, 336/00, e 338/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst450.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst450.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst450consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 450
 

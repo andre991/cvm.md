@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-467"
+id: "cvm:deliberacao:467"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "467"
 titulo: "Deliberação CVM 467"
+data: "2004-01-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 447/02, que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-01-21"
 data_publicacao_dou: "2004-01-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 447/02, que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli467.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli467.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 467
 

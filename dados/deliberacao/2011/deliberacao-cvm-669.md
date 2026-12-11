@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-669"
+id: "cvm:deliberacao:669"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "669"
 titulo: "Deliberação CVM 669"
+data: "2011-09-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o inciso I da Deliberação 549/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli669.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-21"
 data_publicacao_dou: "2011-09-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o inciso I da Deliberação 549/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli669.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli669.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 669
 

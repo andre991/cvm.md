@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-115"
+id: "cvm:instrucao:115"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "115"
 titulo: "Instrução CVM 115"
+data: "1990-04-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviço de custódia fungível de ações nominativas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst115.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-04-11"
 data_publicacao_dou: "1990-04-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviço de custódia fungível de ações nominativas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst115.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst115.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 115
 

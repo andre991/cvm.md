@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-218"
+id: "cvm:instrucao:218"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "218"
 titulo: "Instrução CVM 218"
+data: "1994-08-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre aplicação de recursos administrados pelas Bolsas de Valores e pelas Empresas de Liquidação e Custódia. Altera a Instrução 36/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst218.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-08-12"
 data_publicacao_dou: "1994-08-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre aplicação de recursos administrados pelas Bolsas de Valores e pelas Empresas de Liquidação e Custódia. Altera a Instrução 36/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst218.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst218.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 218
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-215"
+id: "cvm:resolucao:215"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "215"
 titulo: "Resolução CVM 215"
+data: "2024-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga a Resolução nº 85, de 31 de março de 2022, e as Deliberações CVM nº 751, de 28 de março de 2016, nº 756, de 4 de novembro de 2016."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol215.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-10-29"
 data_publicacao_dou: "2024-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga a Resolução nº 85, de 31 de março de 2022, e as Deliberações CVM nº 751, de 28 de março de 2016, nº 756, de 4 de novembro de 2016."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol215.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol215.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol215consolid.htm"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 215
 

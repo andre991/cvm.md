@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-106"
+id: "cvm:instrucao:106"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "106"
 titulo: "Instrução CVM 106"
+data: "1989-10-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências. - Republicado o art. 11 no DOU de 16.11.89)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst106.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-10-26"
 data_publicacao_dou: "1989-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências. - Republicado o art. 11 no DOU de 16.11.89)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst106.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst106.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 106
 

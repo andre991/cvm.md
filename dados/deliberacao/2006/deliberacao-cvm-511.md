@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-511"
+id: "cvm:deliberacao:511"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "511"
 titulo: "Deliberação CVM 511"
+data: "2006-10-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro especial de emissor e o registro para a distribuição pública das Obrigações de emissão da IFC - International Finance Corporation."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli511.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-10-24"
 data_publicacao_dou: "2006-10-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro especial de emissor e o registro para a distribuição pública das Obrigações de emissão da IFC - International Finance Corporation."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli511.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli511.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 511
 

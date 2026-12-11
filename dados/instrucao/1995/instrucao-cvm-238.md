@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-238"
+id: "cvm:instrucao:238"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "238"
 titulo: "Instrução CVM 238"
+data: "1995-10-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o art. 19 da Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst238.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-10-11"
 data_publicacao_dou: "1995-10-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o art. 19 da Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst238.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst238.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 238
 

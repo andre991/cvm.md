@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-462"
+id: "cvm:instrucao:462"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "462"
 titulo: "Instrução CVM 462"
+data: "2007-11-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst462.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-11-21"
 data_publicacao_dou: "2007-11-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o Fundo de Investimento do Fundo de Garantia do Tempo de Serviço."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst462.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst462.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst462consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 462
 

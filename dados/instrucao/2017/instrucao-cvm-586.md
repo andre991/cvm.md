@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-586"
+id: "cvm:instrucao:586"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "586"
 titulo: "Instrução CVM 586"
+data: "2017-06-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 480, de 7 de dezembro de 2009. (Retificada no DOU de 10.07.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst586.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-06-08"
 data_publicacao_dou: "2017-06-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 480, de 7 de dezembro de 2009. (Retificada no DOU de 10.07.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst586.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst586.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 586
 

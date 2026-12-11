@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-309"
+id: "cvm:deliberacao:309"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "309"
 titulo: "Deliberação CVM 309"
+data: "1999-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Multinvest Assessoria e Participação Ltda. e os seus sócios Luciano Rozzati Neto e Sandra Regina Epifanio de Oliveira, assim como Oriovaldo Leite, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli309.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-07-23"
 data_publicacao_dou: "1999-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Multinvest Assessoria e Participação Ltda. e os seus sócios Luciano Rozzati Neto e Sandra Regina Epifanio de Oliveira, assim como Oriovaldo Leite, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli309.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli309.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 309
 

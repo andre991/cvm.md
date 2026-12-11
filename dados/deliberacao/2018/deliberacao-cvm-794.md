@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-794"
+id: "cvm:deliberacao:794"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "794"
 titulo: "Deliberação CVM 794"
+data: "2018-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli794.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-07-11"
 data_publicacao_dou: "2018-07-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta pública de valor mobiliário distribuída com esforços restritos em inobservância ao artigo 10 da Instrução CVM nº 476 de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli794.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli794.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 794
 

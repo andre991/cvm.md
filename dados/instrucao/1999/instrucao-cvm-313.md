@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-313"
+id: "cvm:instrucao:313"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "313"
 titulo: "Instrução CVM 313"
+data: "1999-09-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 276/98, que dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst313.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-09-10"
 data_publicacao_dou: "1999-09-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 276/98, que dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst313.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst313.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 313
 

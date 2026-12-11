@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-282"
+id: "cvm:instrucao:282"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "282"
 titulo: "Instrução CVM 282"
+data: "1998-06-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 165/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst282.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-26"
 data_publicacao_dou: "1998-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 165/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst282.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst282.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 282
 

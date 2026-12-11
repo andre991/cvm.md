@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-647"
+id: "cvm:deliberacao:647"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "647"
 titulo: "Deliberação CVM 647"
+data: "2010-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 37(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade. Revoga a Deliberação 609/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-11-30"
 data_publicacao_dou: "2010-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 37(R1) do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade. Revoga a Deliberação 609/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli647.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli647.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 647
 

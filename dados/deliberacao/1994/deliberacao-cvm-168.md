@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-168"
+id: "cvm:deliberacao:168"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "168"
 titulo: "Deliberação CVM 168"
+data: "1994-04-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prorrogação do prazo de remessa de informação anual requerida na Instrução 204/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli168.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-04-18"
 data_publicacao_dou: "1994-04-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prorrogação do prazo de remessa de informação anual requerida na Instrução 204/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli168.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli168.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 168
 

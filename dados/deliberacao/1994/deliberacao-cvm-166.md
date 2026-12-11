@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-166"
+id: "cvm:deliberacao:166"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "166"
 titulo: "Deliberação CVM 166"
-data_assinatura: "1994-03-28"
+data: "1994-03-28"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, em parte, a Deliberação 155/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli166.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1994-03-28"
 ementa: "Altera, em parte, a Deliberação 155/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli166.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli166.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 166
 

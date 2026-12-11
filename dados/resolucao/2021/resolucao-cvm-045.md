@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-45"
+id: "cvm:resolucao:45"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "45"
 titulo: "Resolução CVM 45"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários, e revoga as Instruções CVM nº 607, de 17 de junho de 2019, nº 613, de 30 de agosto de 2019, nº 624, de 13 de maio de 2020, e as Deliberações CVM nº 501, de 3 de março de 2006, nº 855, de 30 de abril de 2020, e nº 861, de 23 de julho de 2020. (Retificada no DOU de 10.09.2021)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol045.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o rito dos procedimentos relativos à atuação sancionadora no âmbito da Comissão de Valores Mobiliários, e revoga as Instruções CVM nº 607, de 17 de junho de 2019, nº 613, de 30 de agosto de 2019, nº 624, de 13 de maio de 2020, e as Deliberações CVM nº 501, de 3 de março de 2006, nº 855, de 30 de abril de 2020, e nº 861, de 23 de julho de 2020. (Retificada no DOU de 10.09.2021)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol045.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol045.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol045consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 45
 

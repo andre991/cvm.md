@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-712"
+id: "cvm:deliberacao:712"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "712"
 titulo: "Deliberação CVM 712"
+data: "2013-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Objetiva Gestão e Vendas S/S Ltda. e Sr. João Rodrigues Gimenez."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli712.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-06-18"
 data_publicacao_dou: "2013-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Objetiva Gestão e Vendas S/S Ltda. e Sr. João Rodrigues Gimenez."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli712.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli712.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 712
 

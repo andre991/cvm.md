@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-487"
+id: "cvm:instrucao:487"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "487"
 titulo: "Instrução CVM 487"
+data: "2010-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 361/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst487.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-11-25"
 data_publicacao_dou: "2010-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 361/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst487.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst487.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 487
 

@@ -1,16 +1,20 @@
 ---
-id: "deliberacao-cvm-731"
+id: "cvm:deliberacao:731"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "731"
 titulo: "Deliberação CVM 731"
+data: "2014-11-27"
+orgao: "Comissão de Valores Mobiliários"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli731.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-11-27"
 data_publicacao_dou: "2014-11-28"
-orgao: "Comissão de Valores Mobiliários"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli731.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli731.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 731
 

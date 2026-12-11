@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-590"
+id: "cvm:instrucao:590"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "590"
 titulo: "Instrução CVM 590"
+data: "2017-09-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 358, de 3 de janeiro de 2002 e da Instrução CVM nº 461, de 23 de outubro de 2007."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst590.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-09-11"
 data_publicacao_dou: "2017-09-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 358, de 3 de janeiro de 2002 e da Instrução CVM nº 461, de 23 de outubro de 2007."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst590.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst590.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 590
 

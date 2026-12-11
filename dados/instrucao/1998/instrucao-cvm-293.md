@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-293"
+id: "cvm:instrucao:293"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "293"
 titulo: "Instrução CVM 293"
+data: "1998-10-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 276/98, que dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst293.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-10-30"
 data_publicacao_dou: "1998-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 276/98, que dispõe sobre os procedimentos a serem adotados para a adequação dos sistemas eletrônicos visando ao correto processamento das datas posteriores ao ano de 1999."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst293.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst293.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 293
 

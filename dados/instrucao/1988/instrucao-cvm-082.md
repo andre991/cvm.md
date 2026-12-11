@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-82"
+id: "cvm:instrucao:82"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "82"
 titulo: "Instrução CVM 82"
+data: "1988-09-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a administração de carteira de valores mobiliários. Revoga a Instrução 43/85 no que se reporta à administração de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst082.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-09-19"
 data_publicacao_dou: "1988-09-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a administração de carteira de valores mobiliários. Revoga a Instrução 43/85 no que se reporta à administração de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst082.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst082.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 82
 

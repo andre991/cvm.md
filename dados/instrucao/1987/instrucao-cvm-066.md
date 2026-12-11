@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-66"
+id: "cvm:instrucao:66"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "66"
 titulo: "Instrução CVM 66"
+data: "1987-06-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre aplicações de recursos de Clubes de Investimento no mercado futuro de índices de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst066.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-06-02"
 data_publicacao_dou: "1987-06-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre aplicações de recursos de Clubes de Investimento no mercado futuro de índices de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst066.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst066.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 66
 

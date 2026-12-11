@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-308"
+id: "cvm:instrucao:308"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "308"
 titulo: "Instrução CVM 308"
+data: "1999-05-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes. Revoga as Instruções 216/94; 275/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst308.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-14"
 data_publicacao_dou: "1999-05-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes. Revoga as Instruções 216/94; 275/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst308.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst308.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/instrucoes/anexos/300/Inst308Consolidada.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 308
 

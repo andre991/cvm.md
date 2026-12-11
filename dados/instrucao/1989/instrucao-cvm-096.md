@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-96"
+id: "cvm:instrucao:96"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "96"
 titulo: "Instrução CVM 96"
+data: "1989-01-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 83/88."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst096.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-01-30"
 data_publicacao_dou: "1989-02-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 83/88."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst096.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst096.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 96
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-26"
+id: "cvm:resolucao:26"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "26"
 titulo: "Resolução CVM 26"
+data: "2021-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a postergação dos prazos para entrega de determinadas informações dos fundos de investimento e do formulário de referência dos administradores de carteiras de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol026.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-03-31"
 data_publicacao_dou: "2021-04-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a postergação dos prazos para entrega de determinadas informações dos fundos de investimento e do formulário de referência dos administradores de carteiras de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol026.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol026.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 26
 

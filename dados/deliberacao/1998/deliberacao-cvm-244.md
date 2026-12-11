@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-244"
+id: "cvm:deliberacao:244"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "244"
 titulo: "Deliberação CVM 244"
+data: "1998-03-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece critérios para eximir as sociedades seguradoras e entidades abertas de previdência privada do registro de administrador de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli244.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-03"
 data_publicacao_dou: "1998-03-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece critérios para eximir as sociedades seguradoras e entidades abertas de previdência privada do registro de administrador de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli244.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli244.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 244
 

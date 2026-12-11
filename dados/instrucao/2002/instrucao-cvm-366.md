@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-366"
+id: "cvm:instrucao:366"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "366"
 titulo: "Instrução CVM 366"
+data: "2002-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 355/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst366.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-29"
 data_publicacao_dou: "2002-06-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 355/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst366.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst366.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 366
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-425"
+id: "cvm:deliberacao:425"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "425"
 titulo: "Deliberação CVM 425"
+data: "2002-03-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio Lourenço Fernandes, Cintia Rodrigues de Souza, Brascap Administração, Participação e Empreendimentos Ltda, Pedro Matias Oscar Pablo Kuhles Ebert, Noriko Komura, Maranata - Intermediação de Negócios Ltda, Denis da Silva Gomes, William da Silva Gomes, Sanna Brasil Distribuidora de Filtros Ltda - Me, Wagner Maurício da Silva e Simone Amorim Albuquerque da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli425.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-03-19"
 data_publicacao_dou: "2002-03-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Antonio Lourenço Fernandes, Cintia Rodrigues de Souza, Brascap Administração, Participação e Empreendimentos Ltda, Pedro Matias Oscar Pablo Kuhles Ebert, Noriko Komura, Maranata - Intermediação de Negócios Ltda, Denis da Silva Gomes, William da Silva Gomes, Sanna Brasil Distribuidora de Filtros Ltda - Me, Wagner Maurício da Silva e Simone Amorim Albuquerque da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli425.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli425.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 425
 

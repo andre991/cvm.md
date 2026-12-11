@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-656"
+id: "cvm:deliberacao:656"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "656"
 titulo: "Deliberação CVM 656"
+data: "2011-01-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 603/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli656.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-01-25"
 data_publicacao_dou: "2011-01-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 603/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli656.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli656.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 656
 

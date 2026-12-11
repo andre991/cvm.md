@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-326"
+id: "cvm:instrucao:326"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "326"
 titulo: "Instrução CVM 326"
+data: "2000-02-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 302/99, 303/99 e 304/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst326.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-02-11"
 data_publicacao_dou: "2000-02-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 302/99, 303/99 e 304/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst326.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst326.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 326
 

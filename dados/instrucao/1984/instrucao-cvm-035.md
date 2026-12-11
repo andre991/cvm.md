@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-35"
+id: "cvm:instrucao:35"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "35"
 titulo: "Instrução CVM 35"
+data: "1984-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações sujeitas a procedimentos especiais nas bolsas de valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst035.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-07-23"
 data_publicacao_dou: "1984-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações sujeitas a procedimentos especiais nas bolsas de valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst035.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst035.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 35
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-128"
+id: "cvm:instrucao:128"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "128"
 titulo: "Instrução CVM 128"
+data: "1990-07-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o Anexo à Instrução 110/89, que estabelece orientações para preenchimento do DARF relativo ao recolhimento da Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários, instituída pela Lei 7.940/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst128.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-07-26"
 data_publicacao_dou: "1990-08-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o Anexo à Instrução 110/89, que estabelece orientações para preenchimento do DARF relativo ao recolhimento da Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários, instituída pela Lei 7.940/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst128.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst128.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 128
 

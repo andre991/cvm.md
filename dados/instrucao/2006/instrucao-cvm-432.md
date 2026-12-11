@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-432"
+id: "cvm:instrucao:432"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "432"
 titulo: "Instrução CVM 432"
+data: "2006-06-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento dos fundos de investimento destinados à garantia de locação imobiliária e a cessão fiduciária, em garantia de locação imobiliária, de cotas de emissão de outros fundos de investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-06-01"
 data_publicacao_dou: "2006-06-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento dos fundos de investimento destinados à garantia de locação imobiliária e a cessão fiduciária, em garantia de locação imobiliária, de cotas de emissão de outros fundos de investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst432.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst432.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 432
 

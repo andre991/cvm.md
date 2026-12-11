@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-154"
+id: "cvm:resolucao:154"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "154"
 titulo: "Resolução CVM 154"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga os atos normativos que aprovaram as Revisões de Pronunciamentos Técnicos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis - CPC, como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol154.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga os atos normativos que aprovaram as Revisões de Pronunciamentos Técnicos, Interpretações e Orientações do Comitê de Pronunciamentos Contábeis - CPC, como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol154.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol154.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 154
 

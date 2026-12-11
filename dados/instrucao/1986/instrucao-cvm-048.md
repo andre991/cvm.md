@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-48"
+id: "cvm:instrucao:48"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "48"
 titulo: "Instrução CVM 48"
+data: "1986-03-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos para elaboração de Demonstrações Financeiras Extraordinárias pelas companhias abertas com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86 e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-03-20"
 data_publicacao_dou: "1986-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos para elaboração de Demonstrações Financeiras Extraordinárias pelas companhias abertas com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86 e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst048.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst048.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 48
 

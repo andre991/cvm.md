@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-348"
+id: "cvm:instrucao:348"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "348"
 titulo: "Instrução CVM 348"
+data: "2001-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre hipótese de infração grave, nos termos do disposto no art. 11, § 3°, da Lei nº 6.385/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst348.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-01-23"
 data_publicacao_dou: "2001-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre hipótese de infração grave, nos termos do disposto no art. 11, § 3°, da Lei nº 6.385/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst348.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst348.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 348
 

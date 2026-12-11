@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-373"
+id: "cvm:instrucao:373"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "373"
 titulo: "Instrução CVM 373"
+data: "2002-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dá nova redação ao art. 4° e revoga o art. 12 da Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst373.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-28"
 data_publicacao_dou: "2002-07-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dá nova redação ao art. 4° e revoga o art. 12 da Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst373.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst373.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 373
 

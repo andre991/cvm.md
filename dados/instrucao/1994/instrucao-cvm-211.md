@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-211"
+id: "cvm:instrucao:211"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "211"
 titulo: "Instrução CVM 211"
+data: "1994-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de incentivos fiscais. Revoga a Instrução 156/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst211.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-04-15"
 data_publicacao_dou: "1994-04-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a dispensa ou cancelamento de registro das sociedades beneficiárias de recursos oriundos de incentivos fiscais. Revoga a Instrução 156/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst211.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst211.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 211
 

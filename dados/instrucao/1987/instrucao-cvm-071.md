@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-71"
+id: "cvm:instrucao:71"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "71"
 titulo: "Instrução CVM 71"
+data: "1987-03-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre aplicações de recursos de Fundo Mútuo de Ações no Mercado Futuro de Índices de Ações e operações de empréstimo de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst071.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-03-20"
 data_publicacao_dou: "1987-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre aplicações de recursos de Fundo Mútuo de Ações no Mercado Futuro de Índices de Ações e operações de empréstimo de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst071.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst071.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 71
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-120"
+id: "cvm:deliberacao:120"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "120"
 titulo: "Deliberação CVM 120"
+data: "1991-06-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarece as condições estabelecidas na escritura de emissão de debêntures da Companhia de Cimento Portland Paraíso."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-06-06"
 data_publicacao_dou: "1991-06-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarece as condições estabelecidas na escritura de emissão de debêntures da Companhia de Cimento Portland Paraíso."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli120.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli120.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 120
 

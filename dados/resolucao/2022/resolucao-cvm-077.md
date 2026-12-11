@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-77"
+id: "cvm:resolucao:77"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "77"
 titulo: "Resolução CVM 77"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a negociação de ações e a aquisição de debêntures de própria emissão, e revoga as Instruções CVM nº 567, de 17 de setembro de 2015, e 620, de 17 de março de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol077.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a negociação de ações e a aquisição de debêntures de própria emissão, e revoga as Instruções CVM nº 567, de 17 de setembro de 2015, e 620, de 17 de março de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol077.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol077.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol077consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 77
 

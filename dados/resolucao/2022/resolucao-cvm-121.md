@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-121"
+id: "cvm:resolucao:121"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "121"
 titulo: "Resolução CVM 121"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 40 (R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Evidenciação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 40 (R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Evidenciação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol121.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol121.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 121
 

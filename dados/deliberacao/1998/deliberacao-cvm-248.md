@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-248"
+id: "cvm:deliberacao:248"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "248"
 titulo: "Deliberação CVM 248"
+data: "1998-03-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da Eletropaulo Metropolitana Eletricidade de São Paulo S/A e da EBE - Empresa Bandeirante de Energia S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli248.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-20"
 data_publicacao_dou: "1998-03-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da Eletropaulo Metropolitana Eletricidade de São Paulo S/A e da EBE - Empresa Bandeirante de Energia S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli248.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli248.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 248
 

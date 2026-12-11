@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-239"
+id: "cvm:resolucao:239"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "239"
 titulo: "Resolução CVM 239"
+data: "2026-01-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 24, de 5 de março de 2021, e CVM nº 53, de 15 de outubro de 2021. (Retificada no DOU de 16.01.2026)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol239.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-01-09"
 data_publicacao_dou: "2026-01-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 24, de 5 de março de 2021, e CVM nº 53, de 15 de outubro de 2021. (Retificada no DOU de 16.01.2026)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol239.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol239.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 239
 

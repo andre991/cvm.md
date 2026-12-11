@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-144"
+id: "cvm:resolucao:144"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "144"
 titulo: "Resolução CVM 144"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis – CPC, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPCs 27, 28, 37 e 43."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Interpretação Técnica ICPC 10 do Comitê de Pronunciamentos Contábeis – CPC, que trata da aplicação inicial ao ativo imobilizado e à propriedade para investimento dos Pronunciamentos Técnicos CPCs 27, 28, 37 e 43."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol144.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol144.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 144
 

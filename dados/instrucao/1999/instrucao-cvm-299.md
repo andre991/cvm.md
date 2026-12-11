@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-299"
+id: "cvm:instrucao:299"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "299"
 titulo: "Instrução CVM 299"
+data: "1999-02-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Companhia Aberta - Dispõe sobre divulgação de informações na alienação de controle acionário e no aumento de participação de acionistas controladores, administradores e membros do conselho fiscal, acresce regras relativamente à negociação de ações de própria emissão, e disciplina ofertas públicas para aquisição de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst299.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-02-09"
 data_publicacao_dou: "1999-02-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Companhia Aberta - Dispõe sobre divulgação de informações na alienação de controle acionário e no aumento de participação de acionistas controladores, administradores e membros do conselho fiscal, acresce regras relativamente à negociação de ações de própria emissão, e disciplina ofertas públicas para aquisição de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst299.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst299.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst299consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 299
 

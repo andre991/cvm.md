@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-21"
+id: "cvm:instrucao:21"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "21"
 titulo: "Instrução CVM 21"
+data: "1982-04-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre limite operacional para as operações no mercado a Futuro."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst021.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-04-21"
 data_publicacao_dou: "1982-04-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre limite operacional para as operações no mercado a Futuro."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst021.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst021.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 21
 

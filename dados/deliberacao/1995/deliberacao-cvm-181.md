@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-181"
+id: "cvm:deliberacao:181"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "181"
 titulo: "Deliberação CVM 181"
+data: "1995-03-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a competência para o julgamento em Primeira e Segunda instâncias dos processos atinentes à cobrança da Taxa de Fiscalização."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli181.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-03-14"
 data_publicacao_dou: "1995-03-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a competência para o julgamento em Primeira e Segunda instâncias dos processos atinentes à cobrança da Taxa de Fiscalização."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli181.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli181.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 181
 

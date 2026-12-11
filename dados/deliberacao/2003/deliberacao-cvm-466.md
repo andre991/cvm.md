@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-466"
+id: "cvm:deliberacao:466"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "466"
 titulo: "Deliberação CVM 466"
+data: "2003-12-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação do Exame de Qualificação Técnica para fins de registro como Auditor Independente na Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-12-26"
 data_publicacao_dou: "2003-12-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação do Exame de Qualificação Técnica para fins de registro como Auditor Independente na Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli466.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli466.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 466
 

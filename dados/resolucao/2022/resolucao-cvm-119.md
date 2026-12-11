@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-119"
+id: "cvm:resolucao:119"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "119"
 titulo: "Resolução CVM 119"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 38 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Reconhecimento e Mensuração."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 38 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Reconhecimento e Mensuração."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol119.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol119.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 119
 

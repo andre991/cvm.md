@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-26"
+id: "cvm:instrucao:26"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "26"
 titulo: "Instrução CVM 26"
+data: "1982-11-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 17/81. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst026.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-11-24"
 data_publicacao_dou: "1982-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 17/81. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst026.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst026.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 26
 

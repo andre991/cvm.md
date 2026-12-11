@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-463"
+id: "cvm:instrucao:463"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "463"
 titulo: "Instrução CVM 463"
+data: "2008-01-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 301/99 e dispõe acerca dos procedimentos a serem observados para o acompanhamento de operações realizadas por pessoas politicamente expostas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst463.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-08"
 data_publicacao_dou: "2008-01-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 301/99 e dispõe acerca dos procedimentos a serem observados para o acompanhamento de operações realizadas por pessoas politicamente expostas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst463.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst463.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 463
 

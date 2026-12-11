@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-24"
+id: "cvm:resolucao:24"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "24"
 titulo: "Resolução CVM 24"
+data: "2021-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Regimento Interno da Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol024.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-03-05"
 data_publicacao_dou: "2021-03-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Regimento Interno da Comissão de Valores Mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol024.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol024.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol024consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 24
 

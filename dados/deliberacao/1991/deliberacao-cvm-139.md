@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-139"
+id: "cvm:deliberacao:139"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "139"
 titulo: "Deliberação CVM 139"
+data: "1991-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a correção monetária das informações trimestrais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-11"
 data_publicacao_dou: "1991-12-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a correção monetária das informações trimestrais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli139.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli139.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 139
 

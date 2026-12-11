@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-435"
+id: "cvm:instrucao:435"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "435"
 titulo: "Instrução CVM 435"
+data: "2006-07-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 209/94, 356/01, 391/03, 398/03, e 399/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-07-05"
 data_publicacao_dou: "2006-07-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 209/94, 356/01, 391/03, 398/03, e 399/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst435.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst435.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 435
 

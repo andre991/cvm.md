@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-25"
+id: "cvm:resolucao:25"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "25"
 titulo: "Resolução CVM 25"
+data: "2021-03-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre regra transitória para aplicação do disposto no art. 124, § 1º, II da Lei nº 6.404, de 15 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol025.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-03-30"
 data_publicacao_dou: "2021-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre regra transitória para aplicação do disposto no art. 124, § 1º, II da Lei nº 6.404, de 15 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol025.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol025.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 25
 

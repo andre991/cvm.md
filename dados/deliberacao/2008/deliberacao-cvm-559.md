@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-559"
+id: "cvm:deliberacao:559"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "559"
 titulo: "Deliberação CVM 559"
+data: "2008-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Empresas para manifestar a opinião da CVM quanto ao reconhecimento de situações em que não se justifica a sua atuação para exigir o cumprimento de determinados requisitos no âmbito de operações de reestruturação societária, nos casos em que especifica.."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli559.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-11-18"
 data_publicacao_dou: "2008-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Empresas para manifestar a opinião da CVM quanto ao reconhecimento de situações em que não se justifica a sua atuação para exigir o cumprimento de determinados requisitos no âmbito de operações de reestruturação societária, nos casos em que especifica.."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli559.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli559.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 559
 

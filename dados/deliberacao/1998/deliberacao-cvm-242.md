@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-242"
+id: "cvm:deliberacao:242"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "242"
 titulo: "Deliberação CVM 242"
+data: "1998-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o parcelamento de débitos relativos à Taxa de Fiscalização de que trata a Lei 7.940/89, dos débitos originários de multa aplicada em Inquérito Administrativo, nos termos do inciso II do art. 11 da Lei 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. (Retificada no DOU de 14.04.98)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli242.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-01-28"
 data_publicacao_dou: "1998-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o parcelamento de débitos relativos à Taxa de Fiscalização de que trata a Lei 7.940/89, dos débitos originários de multa aplicada em Inquérito Administrativo, nos termos do inciso II do art. 11 da Lei 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. (Retificada no DOU de 14.04.98)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli242.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli242.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 242
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-476"
+id: "cvm:deliberacao:476"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "476"
 titulo: "Deliberação CVM 476"
+data: "2005-01-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensas de registro da Instrução 400/03, bem como para aprovar minutas de contratos de estabilização de preços de que trata o § 3º do art. 23 dessa mesma Instrução."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-01-25"
 data_publicacao_dou: "2005-02-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Registro de Valores Mobiliários - SRE para conceder dispensas de registro da Instrução 400/03, bem como para aprovar minutas de contratos de estabilização de preços de que trata o § 3º do art. 23 dessa mesma Instrução."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli476.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli476.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 476
 

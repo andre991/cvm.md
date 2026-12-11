@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-888"
+id: "cvm:deliberacao:888"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "888"
 titulo: "Deliberação CVM 888"
+data: "2023-08-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 877, de 27 de dezembro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli888.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-08-02"
 data_publicacao_dou: "2023-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 877, de 27 de dezembro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli888.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli888.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 888
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-129"
+id: "cvm:deliberacao:129"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "129"
 titulo: "Deliberação CVM 129"
+data: "1991-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o item II da Deliberação 96/90 - Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-07"
 data_publicacao_dou: "1991-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o item II da Deliberação 96/90 - Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli129.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli129.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 129
 
