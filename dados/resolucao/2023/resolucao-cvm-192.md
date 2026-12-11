@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-192"
+id: "cvm:resolucao:192"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "192"
 titulo: "Resolução CVM 192"
+data: "2023-10-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga atos normativos como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019. (Retificada no DOU de 06.11.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol192.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-18"
 data_publicacao_dou: "2023-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga atos normativos como parte do processo de revisão e consolidação dos atos normativos, conforme disposto no Decreto nº 10.139, de 28 de novembro de 2019. (Retificada no DOU de 06.11.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol192.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol192.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 192
 

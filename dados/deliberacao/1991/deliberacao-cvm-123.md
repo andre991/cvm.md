@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-123"
+id: "cvm:deliberacao:123"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "123"
 titulo: "Deliberação CVM 123"
+data: "1991-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM. Altera a Deliberação 96/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-06-13"
 data_publicacao_dou: "1991-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Composição da Comissão Consultiva sobre Políticas de Divulgação de Informações das companhias abertas ao MVM. Altera a Deliberação 96/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli123.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli123.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 123
 

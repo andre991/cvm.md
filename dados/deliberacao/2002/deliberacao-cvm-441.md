@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-441"
+id: "cvm:deliberacao:441"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "441"
 titulo: "Deliberação CVM 441"
+data: "2002-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera em parte a Deliberação 236/97 que dispõe sobre a Estrutura Organizacional da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli441.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-25"
 data_publicacao_dou: "2002-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera em parte a Deliberação 236/97 que dispõe sobre a Estrutura Organizacional da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli441.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli441.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 441
 

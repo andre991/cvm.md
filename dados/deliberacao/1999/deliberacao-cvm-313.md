@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-313"
+id: "cvm:deliberacao:313"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "313"
 titulo: "Deliberação CVM 313"
+data: "1999-08-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Jerson Luís de Oliveira, Carlos Alberto Hadlich, Ana Paula D'alessandro, Maria de Nazaré Cunha de Araújo, Márcia Camilo Martins Fontes, Ester Fisberg, Max Jardinovsky e a empresa Parâmetro Assessoria Empresarial Ltda., e seus representantes legais, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli313.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-08-27"
 data_publicacao_dou: "1999-09-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Jerson Luís de Oliveira, Carlos Alberto Hadlich, Ana Paula D'alessandro, Maria de Nazaré Cunha de Araújo, Márcia Camilo Martins Fontes, Ester Fisberg, Max Jardinovsky e a empresa Parâmetro Assessoria Empresarial Ltda., e seus representantes legais, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli313.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli313.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 313
 

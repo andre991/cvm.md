@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-443"
+id: "cvm:instrucao:443"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "443"
 titulo: "Instrução CVM 443"
+data: "2006-12-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 414/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-08"
 data_publicacao_dou: "2006-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 414/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst443.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst443.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 443
 

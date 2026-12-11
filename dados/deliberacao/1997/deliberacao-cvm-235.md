@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-235"
+id: "cvm:deliberacao:235"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "235"
 titulo: "Deliberação CVM 235"
+data: "1997-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a reversão da Reserva de Correção Especial - Lei 8.200/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli235.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-12-30"
 data_publicacao_dou: "1998-01-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a reversão da Reserva de Correção Especial - Lei 8.200/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli235.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli235.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 235
 

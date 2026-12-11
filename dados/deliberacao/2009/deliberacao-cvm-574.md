@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-574"
+id: "cvm:deliberacao:574"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "574"
 titulo: "Deliberação CVM 574"
+data: "2009-04-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga o prazo para apresentação, pelos auditores independentes, das informações periódicas anuais previstas na Instrução CVM nº 308, de 14 de maio de 1999."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli574.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-04-29"
 data_publicacao_dou: "2009-04-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga o prazo para apresentação, pelos auditores independentes, das informações periódicas anuais previstas na Instrução CVM nº 308, de 14 de maio de 1999."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli574.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli574.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 574
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-222"
+id: "cvm:instrucao:222"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "222"
 titulo: "Instrução CVM 222"
+data: "1994-10-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a composição da carteira dos fundos de privatização - capital estrangeiro. Altera a Instrução 157/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst222.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-10-21"
 data_publicacao_dou: "1994-10-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a composição da carteira dos fundos de privatização - capital estrangeiro. Altera a Instrução 157/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst222.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst222.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 222
 

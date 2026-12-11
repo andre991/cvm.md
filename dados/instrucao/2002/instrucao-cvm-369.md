@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-369"
+id: "cvm:instrucao:369"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "369"
 titulo: "Instrução CVM 369"
+data: "2002-06-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dá nova redação aos arts. 9º, 12 e 13 da Instrução 358/02 e prorroga os prazos previstos nos arts. 24 e 25 da mesma Instrução."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst369.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-11"
 data_publicacao_dou: "2002-06-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dá nova redação aos arts. 9º, 12 e 13 da Instrução 358/02 e prorroga os prazos previstos nos arts. 24 e 25 da mesma Instrução."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst369.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst369.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 369
 

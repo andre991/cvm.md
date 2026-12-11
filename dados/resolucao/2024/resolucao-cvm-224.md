@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-224"
+id: "cvm:resolucao:224"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "224"
 titulo: "Resolução CVM 224"
+data: "2024-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 203, de 23 de maio de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol224.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-12-17"
 data_publicacao_dou: "2024-12-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 203, de 23 de maio de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol224.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol224.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 224
 

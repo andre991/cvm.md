@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-257"
+id: "cvm:deliberacao:257"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "257"
 titulo: "Deliberação CVM 257"
+data: "1998-05-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de debêntures de emissão da INVESC permutáveis em ações ordinárias de emissão da CELESC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli257.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-21"
 data_publicacao_dou: "1998-05-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensar do registro de distribuição secundária, previsto na Instrução 88/88, a alienação de debêntures de emissão da INVESC permutáveis em ações ordinárias de emissão da CELESC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli257.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli257.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 257
 

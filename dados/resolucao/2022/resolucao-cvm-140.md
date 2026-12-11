@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-140"
+id: "cvm:resolucao:140"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "140"
 titulo: "Resolução CVM 140"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica o Pronunciamento Técnico CPC 43(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata da adoção inicial dos Pronunciamentos Técnicos CPC 15 a 41."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol140.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol140.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 140
 

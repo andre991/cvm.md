@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-442"
+id: "cvm:instrucao:442"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "442"
 titulo: "Instrução CVM 442"
+data: "2006-12-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 356/01 e 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-08"
 data_publicacao_dou: "2006-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 356/01 e 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst442.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst442.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 442
 

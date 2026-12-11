@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-364"
+id: "cvm:instrucao:364"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "364"
 titulo: "Instrução CVM 364"
+data: "2002-05-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 306/99, que dispõe sobre a administração de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-07"
 data_publicacao_dou: "2002-05-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 306/99, que dispõe sobre a administração de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst364.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst364.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 364
 

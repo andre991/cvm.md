@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-208"
+id: "cvm:deliberacao:208"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "208"
 titulo: "Deliberação CVM 208"
+data: "1996-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a redução do quorum previsto no caput do referido artigo 136 da Lei 6.404/76 para a realização da AGE da companhia aberta Alumínio S/A Extrusão e Laminação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli208.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-12-23"
 data_publicacao_dou: "1996-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a redução do quorum previsto no caput do referido artigo 136 da Lei 6.404/76 para a realização da AGE da companhia aberta Alumínio S/A Extrusão e Laminação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli208.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli208.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 208
 

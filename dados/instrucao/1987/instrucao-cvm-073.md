@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-73"
+id: "cvm:instrucao:73"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "73"
 titulo: "Instrução CVM 73"
+data: "1987-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 60/87, que dispõe sobre o Registro de Companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst073.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-12-22"
 data_publicacao_dou: "1987-12-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 60/87, que dispõe sobre o Registro de Companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst073.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst073.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 73
 

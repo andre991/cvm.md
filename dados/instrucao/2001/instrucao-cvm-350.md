@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-350"
+id: "cvm:instrucao:350"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "350"
 titulo: "Instrução CVM 350"
+data: "2001-04-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução 296/98, que dispõe sobre o registro de distribuição pública de títulos ou contratos de investimento coletivo."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst350.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-04-03"
 data_publicacao_dou: "2001-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução 296/98, que dispõe sobre o registro de distribuição pública de títulos ou contratos de investimento coletivo."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst350.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst350.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 350
 

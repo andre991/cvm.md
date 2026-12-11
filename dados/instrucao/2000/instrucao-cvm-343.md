@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-343"
+id: "cvm:instrucao:343"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "343"
 titulo: "Instrução CVM 343"
+data: "2000-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 243/96, que disciplina o mercado de balcão organizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst343.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-08-11"
 data_publicacao_dou: "2000-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 243/96, que disciplina o mercado de balcão organizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst343.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst343.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 343
 

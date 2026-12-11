@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-618"
+id: "cvm:deliberacao:618"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "618"
 titulo: "Deliberação CVM 618"
+data: "2009-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 09 do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-12-22"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 09 do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli618.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli618.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 618
 

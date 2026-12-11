@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-473"
+id: "cvm:instrucao:473"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "473"
 titulo: "Instrução CVM 473"
+data: "2008-11-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga as Instruções 85/88; 90/88; 98/89; 109/89; 147/91; 172/92; 183/92; 195/92; 226/94; 230/95; 234/95; 289/98; 357/01; 374/02; 377/02; 378/02; 394/03; 410/04 e 447/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst473.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-11-04"
 data_publicacao_dou: "2008-11-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga as Instruções 85/88; 90/88; 98/89; 109/89; 147/91; 172/92; 183/92; 195/92; 226/94; 230/95; 234/95; 289/98; 357/01; 374/02; 377/02; 378/02; 394/03; 410/04 e 447/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst473.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst473.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 473
 

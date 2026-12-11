@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-377"
+id: "cvm:instrucao:377"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "377"
 titulo: "Instrução CVM 377"
+data: "2002-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 302/99, que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários. (Retificada no DOU de 13.12.02)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst377.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-10-29"
 data_publicacao_dou: "2002-11-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 302/99, que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento em títulos e valores mobiliários. (Retificada no DOU de 13.12.02)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst377.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst377.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 377
 

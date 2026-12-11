@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-507"
+id: "cvm:instrucao:507"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "507"
 titulo: "Instrução CVM 507"
+data: "2011-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst507.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-29"
 data_publicacao_dou: "2011-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst507.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst507.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 507
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-13"
+id: "cvm:instrucao:13"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "13"
 titulo: "Instrução CVM 13"
+data: "1980-09-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre aumento de capital por subscrição de ações e registro de distribuição de ações mediante subscrição pública, de que tratam os art.s 82 e 170 da Lei nº 6404 de dezembro de 1976."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst013.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-09-30"
 data_publicacao_dou: "1980-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre aumento de capital por subscrição de ações e registro de distribuição de ações mediante subscrição pública, de que tratam os art.s 82 e 170 da Lei nº 6404 de dezembro de 1976."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst013.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst013.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst013consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 13
 

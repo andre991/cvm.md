@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-461"
+id: "cvm:deliberacao:461"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "461"
 titulo: "Deliberação CVM 461"
+data: "2003-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o novo conceito de valor mobiliário e sua aplicação aos fundos de investimento. (Retificada no DOU de 25.02.04)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-22"
 data_publicacao_dou: "2003-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o novo conceito de valor mobiliário e sua aplicação aos fundos de investimento. (Retificada no DOU de 25.02.04)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli461.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli461.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 461
 

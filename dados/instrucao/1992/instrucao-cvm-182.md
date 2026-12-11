@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-182"
+id: "cvm:instrucao:182"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "182"
 titulo: "Instrução CVM 182"
+data: "1992-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o valor nominal mínimo para emissão de debêntures com cláusula de variação cambial previsto na Resolução CMN 1.833/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-13"
 data_publicacao_dou: "1992-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o valor nominal mínimo para emissão de debêntures com cláusula de variação cambial previsto na Resolução CMN 1.833/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst182.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst182.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 182
 

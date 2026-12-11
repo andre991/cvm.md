@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-173"
+id: "cvm:resolucao:173"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "173"
 titulo: "Resolução CVM 173"
+data: "2022-11-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 80, de 29 de março de 2022, CVM nº 160, de 13 de julho de 2022, e CVM nº 161, de 13 de julho de 2022. (Retificada no DOU de 06.01.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol173.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-11-29"
 data_publicacao_dou: "2022-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 80, de 29 de março de 2022, CVM nº 160, de 13 de julho de 2022, e CVM nº 161, de 13 de julho de 2022. (Retificada no DOU de 06.01.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol173.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol173.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 173
 

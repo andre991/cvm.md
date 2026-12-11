@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-359"
+id: "cvm:instrucao:359"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "359"
 titulo: "Instrução CVM 359"
+data: "2002-01-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração e o funcionamento dos Fundos de Índice, com cotas negociáveis em bolsa de valores ou mercado de balcão organizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst359.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-01-22"
 data_publicacao_dou: "2002-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração e o funcionamento dos Fundos de Índice, com cotas negociáveis em bolsa de valores ou mercado de balcão organizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst359.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst359.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst359consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 359
 

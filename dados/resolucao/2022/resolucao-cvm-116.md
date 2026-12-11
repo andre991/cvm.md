@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-116"
+id: "cvm:resolucao:116"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "116"
 titulo: "Resolução CVM 116"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis – CPC, que trata de receita de contrato com cliente."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis – CPC, que trata de receita de contrato com cliente."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol116.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol116.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 116
 

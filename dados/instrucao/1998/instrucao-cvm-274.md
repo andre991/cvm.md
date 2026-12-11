@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-274"
+id: "cvm:instrucao:274"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "274"
 titulo: "Instrução CVM 274"
+data: "1998-03-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 202/93, a Instrução 245/96 e a Deliberação 210/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst274.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-12"
 data_publicacao_dou: "1998-03-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 202/93, a Instrução 245/96 e a Deliberação 210/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst274.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst274.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 274
 

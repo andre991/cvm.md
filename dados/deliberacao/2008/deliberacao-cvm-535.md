@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-535"
+id: "cvm:deliberacao:535"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "535"
 titulo: "Deliberação CVM 535"
+data: "2008-02-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à SRE para dispensar certos requisitos de FIDC-NP."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli535.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-02-27"
 data_publicacao_dou: "2008-02-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à SRE para dispensar certos requisitos de FIDC-NP."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli535.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli535.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 535
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-541"
+id: "cvm:instrucao:541"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "541"
 titulo: "Instrução CVM 541"
+data: "2013-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst541.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-12-04"
 data_publicacao_dou: "2013-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst541.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst541.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst541consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 541
 

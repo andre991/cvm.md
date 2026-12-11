@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-116"
+id: "cvm:instrucao:116"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "116"
 titulo: "Instrução CVM 116"
+data: "1990-05-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências. Revoga a Instrução 106/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst116.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-05-03"
 data_publicacao_dou: "1990-05-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a carteira própria de valores mobiliários das sociedades distribuidoras e dá outras providências. Revoga a Instrução 106/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst116.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst116.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst116consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 116
 

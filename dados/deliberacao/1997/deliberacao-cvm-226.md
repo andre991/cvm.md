@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-226"
+id: "cvm:deliberacao:226"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "226"
 titulo: "Deliberação CVM 226"
+data: "1997-10-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da Empresa Energética de mato Grosso do Sul S/A - ENERSUL."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli226.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-10-08"
 data_publicacao_dou: "1997-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da Empresa Energética de mato Grosso do Sul S/A - ENERSUL."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli226.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli226.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 226
 

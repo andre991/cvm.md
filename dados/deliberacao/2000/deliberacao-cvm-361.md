@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-361"
+id: "cvm:deliberacao:361"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "361"
 titulo: "Deliberação CVM 361"
+data: "2000-09-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a suspensão da oferta pública de compra das ações em circulação no mercado de emissão da Odebrecht S.A., visando ao cancelamento de registro de que trata o art. 21 da Lei no 6.385/76."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli361.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-09-18"
 data_publicacao_dou: "2000-09-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a suspensão da oferta pública de compra das ações em circulação no mercado de emissão da Odebrecht S.A., visando ao cancelamento de registro de que trata o art. 21 da Lei no 6.385/76."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli361.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli361.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 361
 

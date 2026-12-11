@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-565"
+id: "cvm:instrucao:565"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "565"
 titulo: "Instrução CVM 565"
+data: "2015-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações envolvendo emissores de valores mobiliários registrados na categoria A. Revoga os incisos I, III a VII do art. 1º, os arts. 2º a 5º, 10 a 15 e 17 da Instrução 319/99; e a Instrução 320/99. Altera a Instrução 481/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst565.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-06-15"
 data_publicacao_dou: "2015-06-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações envolvendo emissores de valores mobiliários registrados na categoria A. Revoga os incisos I, III a VII do art. 1º, os arts. 2º a 5º, 10 a 15 e 17 da Instrução 319/99; e a Instrução 320/99. Altera a Instrução 481/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst565.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst565.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 565
 

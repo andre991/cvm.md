@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-332"
+id: "cvm:instrucao:332"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "332"
 titulo: "Instrução CVM 332"
+data: "2000-04-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários - BDRs com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior e revoga a Instrução 255/96. Revoga a Instrução 321/99. (Re– texto consolidado sem marcas / Retificada no DOU de 25.04.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst332.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-04"
 data_publicacao_dou: "2000-04-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a emissão e negociação de certificados de depósito de valores mobiliários - BDRs com lastro em valores mobiliários de emissão de companhias abertas, ou assemelhadas, com sede no exterior e revoga a Instrução 255/96. Revoga a Instrução 321/99. (Re– texto consolidado sem marcas / Retificada no DOU de 25.04.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst332.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst332.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst332consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 332
 

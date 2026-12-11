@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-106"
+id: "cvm:deliberacao:106"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "106"
 titulo: "Deliberação CVM 106"
-data_assinatura: "1991-02-26"
+data: "1991-02-26"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Gerência de Acompanhamento de Empresas (GE3), na Delegacia Regional de São Paulo, a partir desta data."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-02-26"
 ementa: "Cria a Gerência de Acompanhamento de Empresas (GE3), na Delegacia Regional de São Paulo, a partir desta data."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli106.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli106.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 106
 

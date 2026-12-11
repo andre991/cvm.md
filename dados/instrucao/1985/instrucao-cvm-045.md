@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-45"
+id: "cvm:instrucao:45"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "45"
 titulo: "Instrução CVM 45"
+data: "1985-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Inclui parágrafo na Instrução CVM nº 40, de 07.11.84, que dispõe sobre a constituição e operação de Clubes de Investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1985-08-21"
 data_publicacao_dou: "1985-08-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Inclui parágrafo na Instrução CVM nº 40, de 07.11.84, que dispõe sobre a constituição e operação de Clubes de Investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst045.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst045.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 45
 

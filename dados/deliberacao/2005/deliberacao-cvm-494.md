@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-494"
+id: "cvm:deliberacao:494"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "494"
 titulo: "Deliberação CVM 494"
+data: "2005-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alteração na estrutura organizacional da CVM. Revoga a Deliberação 492/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-11-30"
 data_publicacao_dou: "2005-12-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alteração na estrutura organizacional da CVM. Revoga a Deliberação 492/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli494.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli494.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 494
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-294"
+id: "cvm:instrucao:294"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "294"
 titulo: "Instrução CVM 294"
+data: "1998-10-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 287/98, que dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst294.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-10-30"
 data_publicacao_dou: "1998-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 287/98, que dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst294.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst294.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 294
 

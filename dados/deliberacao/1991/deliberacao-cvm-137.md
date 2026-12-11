@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-137"
+id: "cvm:deliberacao:137"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "137"
 titulo: "Deliberação CVM 137"
-data_assinatura: "1991-11-28"
+data: "1991-11-28"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera os itens I, alínea \"a\", e II da Deliberação 132/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-11-28"
 ementa: "Altera os itens I, alínea \"a\", e II da Deliberação 132/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli137.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli137.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 137
 

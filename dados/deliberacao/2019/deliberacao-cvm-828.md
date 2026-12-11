@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-828"
+id: "cvm:deliberacao:828"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "828"
 titulo: "Deliberação CVM 828"
+data: "2019-09-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli828.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-09-10"
 data_publicacao_dou: "2019-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli828.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli828.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 828
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-729"
+id: "cvm:deliberacao:729"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "729"
 titulo: "Deliberação CVM 729"
+data: "2014-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 09(R2) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial. Revoga a Deliberação 687/12."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli729.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-11-25"
 data_publicacao_dou: "2014-11-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 09(R2) do Comitê de Pronunciamentos Contábeis, que trata de demonstrações contábeis individuais, demonstrações separadas, demonstrações consolidadas e aplicação do método de equivalência patrimonial. Revoga a Deliberação 687/12."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli729.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli729.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 729
 

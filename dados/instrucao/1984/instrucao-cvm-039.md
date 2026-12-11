@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-39"
+id: "cvm:instrucao:39"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "39"
 titulo: "Instrução CVM 39"
+data: "1984-11-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre o registro de companhia para negociação de seus valores em Bolsa de Valores ou no Mercado de Balcão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst039.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-11-07"
 data_publicacao_dou: "1985-01-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre o registro de companhia para negociação de seus valores em Bolsa de Valores ou no Mercado de Balcão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst039.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst039.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 39
 

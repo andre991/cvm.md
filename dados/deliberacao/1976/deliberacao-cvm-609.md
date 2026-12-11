@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-609"
+id: "cvm:deliberacao:609"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "609"
 titulo: "Deliberação CVM 609"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 37 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 37 do Comitê de Pronunciamentos Contábeis, que trata da adoção inicial das normas internacionais de contabilidade."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli609.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli609.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 609
 

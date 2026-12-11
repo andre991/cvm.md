@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-169"
+id: "cvm:resolucao:169"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "169"
 titulo: "Resolução CVM 169"
+data: "2022-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 51, de 31 de agosto de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol169.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-09-20"
 data_publicacao_dou: "2022-09-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 51, de 31 de agosto de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol169.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol169.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 169
 

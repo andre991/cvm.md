@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-245"
+id: "cvm:deliberacao:245"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "245"
 titulo: "Deliberação CVM 245"
+data: "1998-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gallus Agropecuária S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli245.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-03-05"
 data_publicacao_dou: "1998-03-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gallus Agropecuária S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli245.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli245.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 245
 

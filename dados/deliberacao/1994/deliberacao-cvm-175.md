@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-175"
+id: "cvm:deliberacao:175"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "175"
 titulo: "Deliberação CVM 175"
+data: "1994-10-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Instauração de inquérito administrativo para apurar atos ilegais e práticas não eqüitativas de administradores e acionistas de cias. abertas, dos intermediários e dos demais participantes do mercado. Revoga as Deliberações 12/81; 16/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli175.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-10-25"
 data_publicacao_dou: "1994-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Instauração de inquérito administrativo para apurar atos ilegais e práticas não eqüitativas de administradores e acionistas de cias. abertas, dos intermediários e dos demais participantes do mercado. Revoga as Deliberações 12/81; 16/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli175.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli175.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 175
 

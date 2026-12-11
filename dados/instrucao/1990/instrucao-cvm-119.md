@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-119"
+id: "cvm:instrucao:119"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "119"
 titulo: "Instrução CVM 119"
+data: "1990-05-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o § 4º do art. 6º da Instrução 116/90 (carteira própria sociedades distribuidoras) e o inciso V do art. 1º da Instrução 113, de 13.03.90 (multa cominatória). ."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst119.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-05-31"
 data_publicacao_dou: "1990-06-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o § 4º do art. 6º da Instrução 116/90 (carteira própria sociedades distribuidoras) e o inciso V do art. 1º da Instrução 113, de 13.03.90 (multa cominatória). ."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst119.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst119.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 119
 

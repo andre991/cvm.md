@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-121"
+id: "cvm:instrucao:121"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "121"
 titulo: "Instrução CVM 121"
+data: "1990-06-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações destinadas a formar mercado para ações em bolsas de valores e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst121.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-06-06"
 data_publicacao_dou: "1990-06-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações destinadas a formar mercado para ações em bolsas de valores e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst121.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst121.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 121
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-158"
+id: "cvm:instrucao:158"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "158"
 titulo: "Instrução CVM 158"
+data: "1991-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 153/91, que dispõe sobre a constituição, o funcionamento e a administração de fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst158.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-21"
 data_publicacao_dou: "1991-08-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 153/91, que dispõe sobre a constituição, o funcionamento e a administração de fundos mútuos de ações incentivadas previstos no art. 18 da Lei nº 8.167/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst158.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst158.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 158
 

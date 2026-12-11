@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-261"
+id: "cvm:deliberacao:261"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "261"
 titulo: "Deliberação CVM 261"
+data: "1998-06-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Retifica a Deliberação 252/98, que tratou da prestação irregular de serviços de administração de carteira de valores mobiliários por parte de instituição não credenciada na CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli261.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-06-04"
 data_publicacao_dou: "1998-06-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Retifica a Deliberação 252/98, que tratou da prestação irregular de serviços de administração de carteira de valores mobiliários por parte de instituição não credenciada na CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli261.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli261.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 261
 

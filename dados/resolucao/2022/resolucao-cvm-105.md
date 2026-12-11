@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-105"
+id: "cvm:resolucao:105"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "105"
 titulo: "Resolução CVM 105"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 24 do Comitê de Pronunciamentos Contábeis – CPC, que trata de evento subsequente."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 24 do Comitê de Pronunciamentos Contábeis – CPC, que trata de evento subsequente."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol105.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol105.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 105
 

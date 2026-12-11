@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-427"
+id: "cvm:deliberacao:427"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "427"
 titulo: "Deliberação CVM 427"
+data: "2002-04-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participante do mercado de valores mobiliários e o público em geral sobre o fato de que os Agentes Autônomos de Investimento Milton Robinson, Sadi Sergio Sartori e Danilo Edwino Moebus não estão autorizados por esta Autarquia a receber ou entregar a seus clientes numerário, títulos ou valores mobiliários, ou quaisquer outros valores."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli427.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-04-10"
 data_publicacao_dou: "2002-04-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participante do mercado de valores mobiliários e o público em geral sobre o fato de que os Agentes Autônomos de Investimento Milton Robinson, Sadi Sergio Sartori e Danilo Edwino Moebus não estão autorizados por esta Autarquia a receber ou entregar a seus clientes numerário, títulos ou valores mobiliários, ou quaisquer outros valores."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli427.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli427.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 427
 

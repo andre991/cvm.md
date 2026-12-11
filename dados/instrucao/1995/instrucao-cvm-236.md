@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-236"
+id: "cvm:instrucao:236"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "236"
 titulo: "Instrução CVM 236"
+data: "1995-06-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de investimento em empresas emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst236.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-06-06"
 data_publicacao_dou: "1995-06-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de investimento em empresas emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst236.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst236.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 236
 

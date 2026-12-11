@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-23"
+id: "cvm:instrucao:23"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "23"
 titulo: "Instrução CVM 23"
+data: "1982-04-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a remuneração de margens nos mercados a termo, a futuro ou de opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst023.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-04-20"
 data_publicacao_dou: "1982-04-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a remuneração de margens nos mercados a termo, a futuro ou de opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst023.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst023.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 23
 

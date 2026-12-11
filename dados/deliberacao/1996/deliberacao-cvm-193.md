@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-193"
+id: "cvm:deliberacao:193"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "193"
 titulo: "Deliberação CVM 193"
+data: "1996-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a capitalização de juros e demais encargos financeiros decorrentes do financiamento de ativos em construção ou produção."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli193.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-07-11"
 data_publicacao_dou: "1996-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a capitalização de juros e demais encargos financeiros decorrentes do financiamento de ativos em construção ou produção."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli193.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli193.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 193
 

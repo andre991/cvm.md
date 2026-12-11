@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-52"
+id: "cvm:resolucao:52"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "52"
 titulo: "Resolução CVM 52"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Institui o Sistema de Governança e Gestão da Comissão de Valores Mobiliários - CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol052.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Institui o Sistema de Governança e Gestão da Comissão de Valores Mobiliários - CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol052.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol052.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 52
 

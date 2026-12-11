@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-758"
+id: "cvm:deliberacao:758"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "758"
 titulo: "Deliberação CVM 758"
+data: "2016-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli758.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-07"
 data_publicacao_dou: "2016-12-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli758.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli758.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 758
 

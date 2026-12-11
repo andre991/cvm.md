@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-209"
+id: "cvm:instrucao:209"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "209"
 titulo: "Instrução CVM 209"
+data: "1994-03-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de Investimento em Empresas Emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst209.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-03-25"
 data_publicacao_dou: "1994-03-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de Investimento em Empresas Emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst209.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst209.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst209consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 209
 

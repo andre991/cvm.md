@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-107"
+id: "cvm:instrucao:107"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "107"
 titulo: "Instrução CVM 107"
+data: "1989-10-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre informações a serem fornecidas pelos bancos múltiplos, bancos de investimento e sociedades distribuidoras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst107.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-10-26"
 data_publicacao_dou: "1989-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre informações a serem fornecidas pelos bancos múltiplos, bancos de investimento e sociedades distribuidoras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst107.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst107.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 107
 

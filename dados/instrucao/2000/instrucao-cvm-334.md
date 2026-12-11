@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-334"
+id: "cvm:instrucao:334"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "334"
 titulo: "Instrução CVM 334"
+data: "2000-04-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 317/99, que dispõe sobre o registro na CVM de Programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst334.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-06"
 data_publicacao_dou: "2000-04-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 317/99, que dispõe sobre o registro na CVM de Programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst334.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst334.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 334
 

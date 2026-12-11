@@ -1,15 +1,19 @@
 ---
-id: "deliberacao-cvm-738"
+id: "cvm:deliberacao:738"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "738"
 titulo: "Deliberação CVM 738"
-data_assinatura: "2015-07-01"
+data: "2015-07-01"
 orgao: "Comissão de Valores Mobiliários"
-revogada: false
+situacao: "vigente"
 url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli738.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2015-07-01"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli738.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 738
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-529"
+id: "cvm:instrucao:529"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "529"
 titulo: "Instrução CVM 529"
+data: "2012-11-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a instituição da Ouvidoria no âmbito do mercado de valores mobiliários. Altera a Instrução 510/11. (Retificada no DOU de 14.11.12)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst529.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-11-01"
 data_publicacao_dou: "2012-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a instituição da Ouvidoria no âmbito do mercado de valores mobiliários. Altera a Instrução 510/11. (Retificada no DOU de 14.11.12)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst529.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst529.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 529
 

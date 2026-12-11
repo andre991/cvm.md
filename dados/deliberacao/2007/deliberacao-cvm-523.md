@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-523"
+id: "cvm:deliberacao:523"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "523"
 titulo: "Deliberação CVM 523"
+data: "2007-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 457/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli523.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-07-13"
 data_publicacao_dou: "2007-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 457/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli523.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli523.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 523
 

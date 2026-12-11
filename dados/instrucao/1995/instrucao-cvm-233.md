@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-233"
+id: "cvm:instrucao:233"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "233"
 titulo: "Instrução CVM 233"
+data: "1995-02-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 215/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Ações, Fundos de Investimento em Ações Carteira Livre e Fundos de Investimento em Quotas de Fundo Mútuo de Investimento em Ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst233.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-24"
 data_publicacao_dou: "1995-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 215/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Ações, Fundos de Investimento em Ações Carteira Livre e Fundos de Investimento em Quotas de Fundo Mútuo de Investimento em Ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst233.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst233.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 233
 

@@ -1,16 +1,20 @@
 ---
-id: "instrucao-cvm-358"
+id: "cvm:instrucao:358"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "358"
 titulo: "Instrução CVM 358"
-data_assinatura: "2002-01-03"
+data: "2002-01-03"
 orgao: "Comissão de Valores Mobiliários"
-revogada: true
+situacao: "revogada"
 url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst358.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2002-01-03"
+revogada: true
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst358.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst358consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 358
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-146"
+id: "cvm:deliberacao:146"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "146"
 titulo: "Deliberação CVM 146"
+data: "1992-06-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza TELEBRÁS para aquisição de ações de sua própria emissão para manutenção em tesouraria."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-06-10"
 data_publicacao_dou: "1992-06-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza TELEBRÁS para aquisição de ações de sua própria emissão para manutenção em tesouraria."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli146.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli146.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 146
 

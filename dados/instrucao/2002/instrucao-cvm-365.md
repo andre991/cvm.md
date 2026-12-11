@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-365"
+id: "cvm:instrucao:365"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "365"
 titulo: "Instrução CVM 365"
+data: "2002-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst365.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-29"
 data_publicacao_dou: "2002-05-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários e de instrumentos financeiros derivativos pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst365.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst365.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 365
 

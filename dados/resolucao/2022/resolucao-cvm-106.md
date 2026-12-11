@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-106"
+id: "cvm:resolucao:106"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "106"
 titulo: "Resolução CVM 106"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata da Apresentação das Demonstrações Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 26(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata da Apresentação das Demonstrações Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol106.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol106.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 106
 

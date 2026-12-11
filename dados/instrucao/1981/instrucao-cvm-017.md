@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-17"
+id: "cvm:instrucao:17"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "17"
 titulo: "Instrução CVM 17"
+data: "1981-05-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 11/80."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst017.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1981-05-26"
 data_publicacao_dou: "1981-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 11/80."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst017.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst017.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 17
 

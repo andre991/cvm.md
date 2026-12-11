@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-445"
+id: "cvm:instrucao:445"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "445"
 titulo: "Instrução CVM 445"
+data: "2006-12-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Plano Contábil dos Fundos de Investimentos Regionais - COFIR (FINAM, FINOR e FUNRES). (Republicados capítulos 1 e 2 do anexo no DOU de 09.01.07)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-14"
 data_publicacao_dou: "2006-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Plano Contábil dos Fundos de Investimentos Regionais - COFIR (FINAM, FINOR e FUNRES). (Republicados capítulos 1 e 2 do anexo no DOU de 09.01.07)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst445.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst445.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 445
 

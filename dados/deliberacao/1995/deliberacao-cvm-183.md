@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-183"
+id: "cvm:deliberacao:183"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "183"
 titulo: "Deliberação CVM 183"
+data: "1995-06-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova Pronunciamento do IBRACON sobre Reavaliação de Ativos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli183.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-06-19"
 data_publicacao_dou: "1995-06-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova Pronunciamento do IBRACON sobre Reavaliação de Ativos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli183.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli183.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 183
 

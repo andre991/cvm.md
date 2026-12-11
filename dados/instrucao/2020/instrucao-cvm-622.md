@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-622"
+id: "cvm:instrucao:622"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "622"
 titulo: "Instrução CVM 622"
+data: "2020-04-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, acrescenta e revoga dispositivos da Instrução CVM nº 481, de 17 de dezembro de 2009. (Retificada no DOU de 22.04.2020)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst622.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-17"
 data_publicacao_dou: "2020-04-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera, acrescenta e revoga dispositivos da Instrução CVM nº 481, de 17 de dezembro de 2009. (Retificada no DOU de 22.04.2020)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst622.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst622.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 622
 

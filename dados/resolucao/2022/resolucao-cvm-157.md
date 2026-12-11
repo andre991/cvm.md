@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-157"
+id: "cvm:resolucao:157"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "157"
 titulo: "Resolução CVM 157"
+data: "2022-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos a serem observados para a elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, quando elaboradas pelas companhias abertas, para o atendimento das características qualitativas fundamentais da relevância e da representação fidedigna de informações financeiras úteis, conforme disposto na Estrutura Conceitual para Relatório Financeiro."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol157.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-23"
 data_publicacao_dou: "2022-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos a serem observados para a elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, quando elaboradas pelas companhias abertas, para o atendimento das características qualitativas fundamentais da relevância e da representação fidedigna de informações financeiras úteis, conforme disposto na Estrutura Conceitual para Relatório Financeiro."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol157.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol157.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 157
 

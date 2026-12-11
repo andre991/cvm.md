@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-619"
+id: "cvm:instrucao:619"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "619"
 titulo: "Instrução CVM 619"
+data: "2020-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e revoga dispositivos da Instrução CVM nº 592, de 17 de novembro de 2017."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-02-06"
 data_publicacao_dou: "2020-02-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e revoga dispositivos da Instrução CVM nº 592, de 17 de novembro de 2017."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst619.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst619.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 619
 

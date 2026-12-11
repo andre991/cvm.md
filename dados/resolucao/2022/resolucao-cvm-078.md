@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-78"
+id: "cvm:resolucao:78"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "78"
 titulo: "Resolução CVM 78"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações, e revoga as Instruções CVM nº 319, de 3 de dezembro de 1999, nº 349, de 6 de março de 2001, e nº 565, de 15 de junho de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol078.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre operações de fusão, cisão, incorporação e incorporação de ações, e revoga as Instruções CVM nº 319, de 3 de dezembro de 1999, nº 349, de 6 de março de 2001, e nº 565, de 15 de junho de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol078.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol078.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 78
 

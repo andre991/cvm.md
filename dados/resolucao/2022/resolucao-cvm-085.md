@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-85"
+id: "cvm:resolucao:85"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "85"
 titulo: "Resolução CVM 85"
+data: "2022-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga as Instruções CVM nº 361, de 5 de março de 2002, nº 436, de 5 de julho de 2006, nº 487, de 25 de novembro de 2010, nº 492, de 23 de fevereiro de 2011, e nº 616, de 3 de dezembro de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol085.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-31"
 data_publicacao_dou: "2022-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as ofertas públicas de aquisição de ações de companhia aberta e revoga as Instruções CVM nº 361, de 5 de março de 2002, nº 436, de 5 de julho de 2006, nº 487, de 25 de novembro de 2010, nº 492, de 23 de fevereiro de 2011, e nº 616, de 3 de dezembro de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol085.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol085.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 85
 

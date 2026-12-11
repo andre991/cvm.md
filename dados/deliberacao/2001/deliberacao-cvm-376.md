@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-376"
+id: "cvm:deliberacao:376"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "376"
 titulo: "Deliberação CVM 376"
+data: "2001-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Colocação irregular de Contratos de Investimento Coletivo - CIC, de emissão das Fazendas Reunidas Boi Gordo S/A, no mercado de valores mobiliários, sem o competente registro previsto na Lei 10.198/01 e na Instrução 296/98."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli376.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-03-27"
 data_publicacao_dou: "2001-03-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Colocação irregular de Contratos de Investimento Coletivo - CIC, de emissão das Fazendas Reunidas Boi Gordo S/A, no mercado de valores mobiliários, sem o competente registro previsto na Lei 10.198/01 e na Instrução 296/98."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli376.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli376.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 376
 

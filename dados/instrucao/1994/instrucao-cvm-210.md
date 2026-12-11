@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-210"
+id: "cvm:instrucao:210"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "210"
 titulo: "Instrução CVM 210"
+data: "1994-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o código operacional para investidores institucionais estrangeiros registrados na Comissão de Valores Mobiliários, na forma da Instrução 169/92, e dá outras providências. Altera a Instrução 169/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst210.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-04-15"
 data_publicacao_dou: "1994-04-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o código operacional para investidores institucionais estrangeiros registrados na Comissão de Valores Mobiliários, na forma da Instrução 169/92, e dá outras providências. Altera a Instrução 169/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst210.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst210.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 210
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-37"
+id: "cvm:resolucao:37"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "37"
 titulo: "Resolução CVM 37"
+data: "2021-05-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações e revoga a Instrução CVM nº 454, de 30 de abril de 2007"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol037.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-26"
 data_publicacao_dou: "2021-05-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de captação de ordens pulverizadas de venda de ações e revoga a Instrução CVM nº 454, de 30 de abril de 2007"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol037.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol037.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 37
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-272"
+id: "cvm:deliberacao:272"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "272"
 titulo: "Deliberação CVM 272"
+data: "1998-08-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cancela a autorização de realização de leilão de venda de ações ordinárias da Companhia Catarinense de Águas e Saneamento - CASAN."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli272.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-19"
 data_publicacao_dou: "1998-08-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cancela a autorização de realização de leilão de venda de ações ordinárias da Companhia Catarinense de Águas e Saneamento - CASAN."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli272.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli272.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 272
 

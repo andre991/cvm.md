@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-245"
+id: "cvm:resolucao:245"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "245"
 titulo: "Resolução CVM 245"
+data: "2026-07-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 50, de 31 de agosto de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol245.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-07-01"
 data_publicacao_dou: "2026-07-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 50, de 31 de agosto de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol245.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol245.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 245
 

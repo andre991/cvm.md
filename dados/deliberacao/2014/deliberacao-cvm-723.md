@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-723"
+id: "cvm:deliberacao:723"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "723"
 titulo: "Deliberação CVM 723"
+data: "2014-08-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 04 referente aos pronunciamentos emitidos pelo Comitê de Pronunciamentos Contábeis (CPC): CPC 03 (R2), CPC 05 (R1), CPC 15 (R1), CPC 21 (R1), CPC 31, CPC 32, CPC 35 (R2), CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39, CPC 40 (R1) e CPC 45. (Retificada no DOU de 18.08.14)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli723.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-08-12"
 data_publicacao_dou: "2014-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 04 referente aos pronunciamentos emitidos pelo Comitê de Pronunciamentos Contábeis (CPC): CPC 03 (R2), CPC 05 (R1), CPC 15 (R1), CPC 21 (R1), CPC 31, CPC 32, CPC 35 (R2), CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39, CPC 40 (R1) e CPC 45. (Retificada no DOU de 18.08.14)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli723.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli723.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 723
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-41"
+id: "cvm:instrucao:41"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "41"
 titulo: "Instrução CVM 41"
+data: "1985-01-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1985-01-03"
 data_publicacao_dou: "1985-01-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 32, de 16 de março de 1984, que dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsa de Valores ou no Mercado de Balcão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst041.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst041.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 41
 

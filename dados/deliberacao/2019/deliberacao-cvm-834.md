@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-834"
+id: "cvm:deliberacao:834"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "834"
 titulo: "Deliberação CVM 834"
+data: "2019-12-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-12-03"
 data_publicacao_dou: "2019-12-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli834.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli834.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 834
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-511"
+id: "cvm:instrucao:511"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "511"
 titulo: "Instrução CVM 511"
+data: "2011-12-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 480/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst511.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-05"
 data_publicacao_dou: "2011-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 480/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst511.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst511.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 511
 

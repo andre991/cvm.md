@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-209"
+id: "cvm:resolucao:209"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "209"
 titulo: "Resolução CVM 209"
+data: "2024-08-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 21, de 25 de fevereiro de 2021, CVM nº 31, de 19 de maio de 2021, CVM nº 32, de 19 de maio de 2021, CVM nº 35, de 26 de maio de 2021, CVM nº 45, de 31 de agosto de 2021, e CVM nº 175, de 23 de dezembro de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol209.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-08-26"
 data_publicacao_dou: "2024-08-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 21, de 25 de fevereiro de 2021, CVM nº 31, de 19 de maio de 2021, CVM nº 32, de 19 de maio de 2021, CVM nº 35, de 26 de maio de 2021, CVM nº 45, de 31 de agosto de 2021, e CVM nº 175, de 23 de dezembro de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol209.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol209.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol209consolid.htm"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 209
 

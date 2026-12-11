@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-365"
+id: "cvm:deliberacao:365"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "365"
 titulo: "Deliberação CVM 365"
+data: "2000-10-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece a obrigatoriedade de auditoria de sistemas nas corretoras de valores mobiliários que utilizam o sistema de negociação via Internet mantido pela Bolsa de Valores de São Paulo."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli365.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-10-25"
 data_publicacao_dou: "2000-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece a obrigatoriedade de auditoria de sistemas nas corretoras de valores mobiliários que utilizam o sistema de negociação via Internet mantido pela Bolsa de Valores de São Paulo."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli365.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli365.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 365
 

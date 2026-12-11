@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-87"
+id: "cvm:resolucao:87"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "87"
 titulo: "Resolução CVM 87"
+data: "2022-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e determina a republicação da Resolução CVM nº 59, de 22 de dezembro de 2021. (Retificada no DOU de 18.04.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-31"
 data_publicacao_dou: "2022-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e determina a republicação da Resolução CVM nº 59, de 22 de dezembro de 2021. (Retificada no DOU de 18.04.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol087.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol087.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 87
 

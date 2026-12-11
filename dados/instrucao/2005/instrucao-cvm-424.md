@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-424"
+id: "cvm:instrucao:424"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "424"
 titulo: "Instrução CVM 424"
+data: "2005-10-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastramento de bancos comerciais, bancos múltiplos sem carteira de investimentos na CVM, da Caixa Econômica Federal e das cooperativas de crédito, como condição para exercício das atividades que menciona. Revoga a Instrução 417/05."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-10-04"
 data_publicacao_dou: "2005-10-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastramento de bancos comerciais, bancos múltiplos sem carteira de investimentos na CVM, da Caixa Econômica Federal e das cooperativas de crédito, como condição para exercício das atividades que menciona. Revoga a Instrução 417/05."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst424.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst424.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst424consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 424
 

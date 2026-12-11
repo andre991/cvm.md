@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-34"
+id: "cvm:instrucao:34"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "34"
 titulo: "Instrução CVM 34"
+data: "1984-05-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 26/82."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst034.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-05-31"
 data_publicacao_dou: "1984-06-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 26/82."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst034.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst034.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 34
 

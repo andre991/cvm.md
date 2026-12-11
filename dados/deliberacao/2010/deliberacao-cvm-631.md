@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-631"
+id: "cvm:deliberacao:631"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "631"
 titulo: "Deliberação CVM 631"
+data: "2010-06-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a entrega anual do formulário de referência dos emissores de valores mobiliários para o ano 2010."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-06-16"
 data_publicacao_dou: "2010-06-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a entrega anual do formulário de referência dos emissores de valores mobiliários para o ano 2010."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli631.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli631.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 631
 

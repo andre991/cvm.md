@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-858"
+id: "cvm:deliberacao:858"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "858"
 titulo: "Deliberação CVM 858"
+data: "2020-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Situação anormal de mercado em infração ao artigo 8°, caput, combinado com o inciso II do artigo 2°, ambos da Instrução CVM nº 588, de 13 de julho de 2017 e ao inciso III do artigo 4º da Deliberação CVM nº 749, de 15 de janeiro de 2016."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli858.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-06-18"
 data_publicacao_dou: "2020-06-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Situação anormal de mercado em infração ao artigo 8°, caput, combinado com o inciso II do artigo 2°, ambos da Instrução CVM nº 588, de 13 de julho de 2017 e ao inciso III do artigo 4º da Deliberação CVM nº 749, de 15 de janeiro de 2016."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli858.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli858.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 858
 

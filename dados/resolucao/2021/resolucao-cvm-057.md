@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-57"
+id: "cvm:resolucao:57"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "57"
 titulo: "Resolução CVM 57"
+data: "2021-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prova de quitação de débitos perante a Comissão de Valores Mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol057.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-10-20"
 data_publicacao_dou: "2021-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prova de quitação de débitos perante a Comissão de Valores Mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol057.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol057.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 57
 

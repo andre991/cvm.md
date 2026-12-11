@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-349"
+id: "cvm:deliberacao:349"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "349"
 titulo: "Deliberação CVM 349"
+data: "2000-07-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem observados na tramitação de inquéritos administrativos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli349.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-07-20"
 data_publicacao_dou: "2000-07-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem observados na tramitação de inquéritos administrativos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli349.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli349.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 349
 

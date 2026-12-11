@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-190"
+id: "cvm:resolucao:190"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "190"
 titulo: "Resolução CVM 190"
+data: "2023-10-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 12 (R1) – Ajuste a Valor Presente. (Retificada no DOU de 17.11.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-09"
 data_publicacao_dou: "2023-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 12 (R1) – Ajuste a Valor Presente. (Retificada no DOU de 17.11.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol190.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol190.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 190
 

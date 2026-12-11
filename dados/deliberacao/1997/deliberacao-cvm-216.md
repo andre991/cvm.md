@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-216"
+id: "cvm:deliberacao:216"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "216"
 titulo: "Deliberação CVM 216"
+data: "1997-06-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da COELBA - Cia. de Eletricidade do Estado da Bahia."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli216.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-06-05"
 data_publicacao_dou: "1997-06-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da COELBA - Cia. de Eletricidade do Estado da Bahia."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli216.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli216.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 216
 

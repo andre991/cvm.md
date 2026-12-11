@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-202"
+id: "cvm:instrucao:202"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "202"
 titulo: "Instrução CVM 202"
+data: "1993-12-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de companhia para negociações de seus valores mobiliários em bolsa de valores ou no mercado de balcão, consolidando e revogando as Instruções 60/87, 73/87, 118/90 e 127/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst202.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-12-06"
 data_publicacao_dou: "1993-12-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de companhia para negociações de seus valores mobiliários em bolsa de valores ou no mercado de balcão, consolidando e revogando as Instruções 60/87, 73/87, 118/90 e 127/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst202.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst202.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst202consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 202
 

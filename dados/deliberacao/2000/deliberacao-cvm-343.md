@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-343"
+id: "cvm:deliberacao:343"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "343"
 titulo: "Deliberação CVM 343"
+data: "2000-06-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece as condições para a cobrança de taxa de resgate antecipado nos Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli343.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-21"
 data_publicacao_dou: "2000-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece as condições para a cobrança de taxa de resgate antecipado nos Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS constituídos com o objetivo de participar da distribuição de ações da Petróleo Brasileiro S.A. - Petrobras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli343.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli343.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 343
 

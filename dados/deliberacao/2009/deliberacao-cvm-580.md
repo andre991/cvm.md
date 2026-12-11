@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-580"
+id: "cvm:deliberacao:580"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "580"
 titulo: "Deliberação CVM 580"
+data: "2009-07-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 15 do Comitê de Pronunciamentos Contábeis que trata de combinação de negócios."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli580.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-07-15"
 data_publicacao_dou: "2009-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 15 do Comitê de Pronunciamentos Contábeis que trata de combinação de negócios."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli580.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli580.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 580
 

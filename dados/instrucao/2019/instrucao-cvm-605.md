@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-605"
+id: "cvm:instrucao:605"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "605"
 titulo: "Instrução CVM 605"
+data: "2019-01-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos às Instruções CVM nº 476, de 16 de janeiro de 2009, nº 521, de 25 de abril de 2012, e nº 555, de 17 de dezembro de 2014."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst605.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-01-25"
 data_publicacao_dou: "2019-01-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos às Instruções CVM nº 476, de 16 de janeiro de 2009, nº 521, de 25 de abril de 2012, e nº 555, de 17 de dezembro de 2014."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst605.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst605.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 605
 

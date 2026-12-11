@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-220"
+id: "cvm:resolucao:220"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "220"
 titulo: "Resolução CVM 220"
+data: "2024-11-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 24, de 5 de março de 2021, CVM nº 31, de 19 de maio de 2021 e CVM nº 135, de 10 de junho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol220.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-11-11"
 data_publicacao_dou: "2024-11-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 24, de 5 de março de 2021, CVM nº 31, de 19 de maio de 2021 e CVM nº 135, de 10 de junho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol220.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol220.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 220
 

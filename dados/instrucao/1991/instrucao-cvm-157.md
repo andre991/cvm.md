@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-157"
+id: "cvm:instrucao:157"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "157"
 titulo: "Instrução CVM 157"
+data: "1991-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, administração e o funcionamento dos fundos mútuos de privatização integralizados com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização (PND). Revoga a Instrução 142/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst157.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-21"
 data_publicacao_dou: "1991-08-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, administração e o funcionamento dos fundos mútuos de privatização integralizados com créditos e títulos representativos da dívida externa brasileira, admitidos no âmbito do programa nacional de desestatização (PND). Revoga a Instrução 142/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst157.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst157.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 157
 

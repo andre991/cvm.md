@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-627"
+id: "cvm:instrucao:627"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "627"
 titulo: "Instrução CVM 627"
+data: "2020-06-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Fixa escala reduzindo, em função do capital social, as porcentagens mínimas de participação acionária necessárias ao exercício dos direitos previstos no art. 105, na alínea “c” do parágrafo único do art. 123, no § 1º do art. 157, no § 4º do art. 159, no § 6º do art. 163 e na alínea “a” do § 1º do art. 246, todos da Lei nº 6.404, de 1976."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst627.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-06-22"
 data_publicacao_dou: "2020-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Fixa escala reduzindo, em função do capital social, as porcentagens mínimas de participação acionária necessárias ao exercício dos direitos previstos no art. 105, na alínea “c” do parágrafo único do art. 123, no § 1º do art. 157, no § 4º do art. 159, no § 6º do art. 163 e na alínea “a” do § 1º do art. 246, todos da Lei nº 6.404, de 1976."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst627.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst627.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 627
 

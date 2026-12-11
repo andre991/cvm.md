@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-497"
+id: "cvm:instrucao:497"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "497"
 titulo: "Instrução CVM 497"
+data: "2011-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de agente autônomo de investimento. Revoga a Instrução 434/06 e a Deliberação 524/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst497.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-06-03"
 data_publicacao_dou: "2011-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de agente autônomo de investimento. Revoga a Instrução 434/06 e a Deliberação 524/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst497.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst497.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst497consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 497
 

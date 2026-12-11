@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-616"
+id: "cvm:instrucao:616"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "616"
 titulo: "Instrução CVM 616"
+data: "2019-12-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 361, de 5 de março de 2002."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-12-03"
 data_publicacao_dou: "2019-12-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 361, de 5 de março de 2002."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst616.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst616.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 616
 

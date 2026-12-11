@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-123"
+id: "cvm:instrucao:123"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "123"
 titulo: "Instrução CVM 123"
+data: "1990-06-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o inciso II do art. 7º da Instrução 28/83 (Agente Fiduciário)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst123.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-06-12"
 data_publicacao_dou: "1990-06-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o inciso II do art. 7º da Instrução 28/83 (Agente Fiduciário)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst123.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst123.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 123
 

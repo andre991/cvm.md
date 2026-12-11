@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-558"
+id: "cvm:instrucao:558"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "558"
 titulo: "Instrução CVM 558"
-data_assinatura: "2015-03-26"
+data: "2015-03-26"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários. Revoga a Deliberação 142/92, o Anexo II da Instrução 356/01 e as Instruções 306/99, 364/02, 448/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst558.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2015-03-26"
 ementa: "Dispõe sobre o exercício profissional de administração de carteiras de valores mobiliários. Revoga a Deliberação 142/92, o Anexo II da Instrução 356/01 e as Instruções 306/99, 364/02, 448/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst558.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst558.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst558consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 558
 

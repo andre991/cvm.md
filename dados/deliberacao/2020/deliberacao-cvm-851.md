@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-851"
+id: "cvm:deliberacao:851"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "851"
 titulo: "Deliberação CVM 851"
+data: "2020-04-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli851.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-14"
 data_publicacao_dou: "2020-04-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli851.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli851.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 851
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-221"
+id: "cvm:deliberacao:221"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "221"
 titulo: "Deliberação CVM 221"
+data: "1997-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a composição da Comissão Consultiva sobre Regulação de Instrumentos de Investimento Coletivo. Altera a Deliberação 205/96."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli221.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-08-14"
 data_publicacao_dou: "1997-08-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a composição da Comissão Consultiva sobre Regulação de Instrumentos de Investimento Coletivo. Altera a Deliberação 205/96."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli221.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli221.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 221
 

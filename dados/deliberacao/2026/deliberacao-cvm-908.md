@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-908"
+id: "cvm:deliberacao:908"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "908"
 titulo: "Deliberação CVM 908"
+data: "2026-10-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006. (Retificada no DOU de 06.11.2026)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-10-27"
 data_publicacao_dou: "2026-11-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006. (Retificada no DOU de 06.11.2026)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli908.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli908.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 908
 

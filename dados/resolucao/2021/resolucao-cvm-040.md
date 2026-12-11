@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-40"
+id: "cvm:resolucao:40"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "40"
 titulo: "Resolução CVM 40"
+data: "2021-07-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-07-21"
 data_publicacao_dou: "2021-07-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol040.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol040.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 40
 

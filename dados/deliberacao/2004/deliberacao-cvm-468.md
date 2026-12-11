@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-468"
+id: "cvm:deliberacao:468"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "468"
 titulo: "Deliberação CVM 468"
+data: "2004-07-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece os procedimentos a serem observados nas hipóteses de substituição dos membros do Colegiado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-07-07"
 data_publicacao_dou: "2004-07-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece os procedimentos a serem observados nas hipóteses de substituição dos membros do Colegiado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli468.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli468.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 468
 

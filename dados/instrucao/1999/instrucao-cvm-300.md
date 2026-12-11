@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-300"
+id: "cvm:instrucao:300"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "300"
 titulo: "Instrução CVM 300"
+data: "1999-02-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a realização de operações de empréstimos de ações por Clubes de Investimento na hipótese que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst300.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-02-23"
 data_publicacao_dou: "1999-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a realização de operações de empréstimos de ações por Clubes de Investimento na hipótese que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst300.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst300.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 300
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-70"
+id: "cvm:instrucao:70"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "70"
 titulo: "Instrução CVM 70"
+data: "1984-05-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 65/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst070.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-05-15"
 data_publicacao_dou: "1987-10-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 65/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst070.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst070.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 70
 

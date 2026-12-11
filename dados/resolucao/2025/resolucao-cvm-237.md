@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-237"
+id: "cvm:resolucao:237"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "237"
 titulo: "Resolução CVM 237"
+data: "2025-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamentos Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol237.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-12-23"
 data_publicacao_dou: "2025-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamentos Técnico CPC 51 – Apresentação e Divulgação nas Demonstrações Contábeis, emitido pelo Comitê de Pronunciamentos Contábeis – CPC."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol237.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol237.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 237
 

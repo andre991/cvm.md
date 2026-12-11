@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-402"
+id: "cvm:deliberacao:402"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "402"
 titulo: "Deliberação CVM 402"
+data: "2001-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilberto Rodrigues Monteiro não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli402.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-08-14"
 data_publicacao_dou: "2001-08-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Gilberto Rodrigues Monteiro não está autorizado, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli402.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli402.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 402
 

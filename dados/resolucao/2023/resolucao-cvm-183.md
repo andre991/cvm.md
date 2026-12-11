@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-183"
+id: "cvm:resolucao:183"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "183"
 titulo: "Resolução CVM 183"
+data: "2023-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 80, de 29 de março de 2022 e a Resolução CVM nº 160, de 13 de julho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol183.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-05-11"
 data_publicacao_dou: "2023-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 80, de 29 de março de 2022 e a Resolução CVM nº 160, de 13 de julho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol183.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol183.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 183
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-118"
+id: "cvm:instrucao:118"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "118"
 titulo: "Instrução CVM 118"
+data: "1990-05-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos para elaboração das informações trimestrais ITRS das companhias abertas, a partir dos períodos encerrados que incluíram o mês de março de 1990 e dá providência com vistas à evidenciação dos efeitos produzidos pelas Leis nºs 8.024 e 8.033/90. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst118.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-05-07"
 data_publicacao_dou: "1990-05-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos para elaboração das informações trimestrais ITRS das companhias abertas, a partir dos períodos encerrados que incluíram o mês de março de 1990 e dá providência com vistas à evidenciação dos efeitos produzidos pelas Leis nºs 8.024 e 8.033/90. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst118.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst118.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 118
 

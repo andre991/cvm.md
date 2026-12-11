@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-38"
+id: "cvm:resolucao:38"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "38"
 titulo: "Resolução CVM 38"
+data: "2021-06-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Redefine, de forma temporária e em caráter experimental, o prazo e as competências para a decisão da CVM quanto a recursos de decisão proferida em relação ao mecanismo de ressarcimento de prejuízos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol038.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-06-29"
 data_publicacao_dou: "2021-06-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Redefine, de forma temporária e em caráter experimental, o prazo e as competências para a decisão da CVM quanto a recursos de decisão proferida em relação ao mecanismo de ressarcimento de prejuízos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol038.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol038.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 38
 

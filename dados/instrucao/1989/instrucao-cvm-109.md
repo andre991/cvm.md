@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-109"
+id: "cvm:instrucao:109"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "109"
 titulo: "Instrução CVM 109"
+data: "1989-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o prazo de enquadramento da carteira própria das sociedades corretoras e distribuidoras de que tratam as Instruções 105/89 e 106/89. Altera as Instruções 105/89; 106/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst109.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-12-15"
 data_publicacao_dou: "1989-12-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o prazo de enquadramento da carteira própria das sociedades corretoras e distribuidoras de que tratam as Instruções 105/89 e 106/89. Altera as Instruções 105/89; 106/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst109.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst109.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 109
 

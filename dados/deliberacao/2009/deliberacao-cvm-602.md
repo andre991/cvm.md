@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-602"
+id: "cvm:deliberacao:602"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "602"
 titulo: "Deliberação CVM 602"
+data: "2009-10-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga as Deliberações 49/87; 73/89; 136/91; 140/91; 182/95; e 459/03."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-10-14"
 data_publicacao_dou: "2009-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga as Deliberações 49/87; 73/89; 136/91; 140/91; 182/95; e 459/03."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli602.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli602.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 602
 

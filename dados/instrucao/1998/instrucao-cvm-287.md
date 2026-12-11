@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-287"
+id: "cvm:instrucao:287"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "287"
 titulo: "Instrução CVM 287"
+data: "1998-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta. Revoga a Instrução 29/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst287.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-08-07"
 data_publicacao_dou: "1998-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a suspensão e o cancelamento de ofício do registro de companhia aberta. Revoga a Instrução 29/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst287.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst287.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst287consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 287
 

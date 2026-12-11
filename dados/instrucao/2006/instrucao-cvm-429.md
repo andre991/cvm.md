@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-429"
+id: "cvm:instrucao:429"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "429"
 titulo: "Instrução CVM 429"
+data: "2006-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Institui o registro automático de ofertas públicas de distribuição de valores mobiliários nas hipóteses que especifica, e altera as Instruções 155/91 e 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-03-22"
 data_publicacao_dou: "2006-03-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Institui o registro automático de ofertas públicas de distribuição de valores mobiliários nas hipóteses que especifica, e altera as Instruções 155/91 e 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst429.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst429.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 429
 

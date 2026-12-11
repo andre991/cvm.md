@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-174"
+id: "cvm:resolucao:174"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "174"
 titulo: "Resolução CVM 174"
+data: "2022-12-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 31, de 19 de maio de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol174.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-12-05"
 data_publicacao_dou: "2022-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 31, de 19 de maio de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol174.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol174.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 174
 

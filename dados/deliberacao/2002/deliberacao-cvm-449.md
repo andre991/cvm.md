@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-449"
+id: "cvm:deliberacao:449"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "449"
 titulo: "Deliberação CVM 449"
+data: "2002-09-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delibera exclusão da Deliberação 346/00 de Vicente João Gomes, Sérgio Augusto Gomes Coelho e Valdir Luís Berticelli."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli449.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-09-25"
 data_publicacao_dou: "2002-09-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delibera exclusão da Deliberação 346/00 de Vicente João Gomes, Sérgio Augusto Gomes Coelho e Valdir Luís Berticelli."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli449.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli449.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 449
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-432"
+id: "cvm:deliberacao:432"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "432"
 titulo: "Deliberação CVM 432"
+data: "2002-04-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 236/97 que dispõe sobre a Estrutura da CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli432.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-04-30"
 data_publicacao_dou: "2002-05-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 236/97 que dispõe sobre a Estrutura da CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli432.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli432.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 432
 

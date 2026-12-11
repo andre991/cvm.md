@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-402"
+id: "cvm:instrucao:402"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "402"
 titulo: "Instrução CVM 402"
+data: "2004-01-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-01-27"
 data_publicacao_dou: "2004-01-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas e procedimentos para a organização e o funcionamento das corretoras de mercadorias."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst402.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst402.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 402
 

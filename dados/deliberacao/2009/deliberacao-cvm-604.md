@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-604"
+id: "cvm:deliberacao:604"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "604"
 titulo: "Deliberação CVM 604"
+data: "2009-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova os Pronunciamentos Técnicos CPC 38, 39 e 40, do Comitê de Pronunciamentos Contábeis, que tratam do reconhecimento e mensuração, da apresentação e da evidenciação de instrumentos financeiros. Revoga a Deliberação 566/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-11-17"
 data_publicacao_dou: "2009-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova os Pronunciamentos Técnicos CPC 38, 39 e 40, do Comitê de Pronunciamentos Contábeis, que tratam do reconhecimento e mensuração, da apresentação e da evidenciação de instrumentos financeiros. Revoga a Deliberação 566/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli604.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli604.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 604
 

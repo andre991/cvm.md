@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-571"
+id: "cvm:instrucao:571"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "571"
 titulo: "Instrução CVM 571"
+data: "2015-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 472, de 31 de outubro de 2008, e da Instrução CVM nº 400, de 29 de dezembro de 2003. (Retificada no DOU de 01.12.15)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst571.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-25"
 data_publicacao_dou: "2015-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 472, de 31 de outubro de 2008, e da Instrução CVM nº 400, de 29 de dezembro de 2003. (Retificada no DOU de 01.12.15)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst571.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst571.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 571
 

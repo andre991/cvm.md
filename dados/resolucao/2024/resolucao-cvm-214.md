@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-214"
+id: "cvm:resolucao:214"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "214"
 titulo: "Resolução CVM 214"
+data: "2024-09-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta à Resolução CVM nº 175, de 23 de dezembro de 2022, o Anexo Normativo VI e os Suplementos O, P e Q, contendo regras específicas dos fundos de investimento das cadeias produtivas do agronegócio – FIAGRO. (Retificada no DOU de 14.02.2025)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol214.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-09-30"
 data_publicacao_dou: "2024-10-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta à Resolução CVM nº 175, de 23 de dezembro de 2022, o Anexo Normativo VI e os Suplementos O, P e Q, contendo regras específicas dos fundos de investimento das cadeias produtivas do agronegócio – FIAGRO. (Retificada no DOU de 14.02.2025)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol214.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol214.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 214
 

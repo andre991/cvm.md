@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-310"
+id: "cvm:instrucao:310"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "310"
 titulo: "Instrução CVM 310"
+data: "1999-07-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as obrigações do custodiante e subcustodiante de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst310.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-07-09"
 data_publicacao_dou: "1999-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as obrigações do custodiante e subcustodiante de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst310.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst310.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst310consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 310
 

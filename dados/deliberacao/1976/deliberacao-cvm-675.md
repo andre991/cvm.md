@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-675"
+id: "cvm:deliberacao:675"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "675"
 titulo: "Deliberação CVM 675"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Conceitual Básico do Comitê de Pronunciamentos Contábeis que dispõe sobre a Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro. Revoga a Deliberação 539/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli675.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2011-12-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Conceitual Básico do Comitê de Pronunciamentos Contábeis que dispõe sobre a Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro. Revoga a Deliberação 539/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli675.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli675.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 675
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-751"
+id: "cvm:deliberacao:751"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "751"
 titulo: "Deliberação CVM 751"
+data: "2016-03-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para conceder dispensas à observância dos limites de que trata o artigo 15 da Instrução CVM nº 361, de 5 de março de 2002, nas ofertas públicas de aquisição de ações para saída dos segmentos especiais de negociação de valores mobiliários da BM&FBovespa. (Retificada no DOU de 31.03.16)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli751.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-03-28"
 data_publicacao_dou: "2016-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para conceder dispensas à observância dos limites de que trata o artigo 15 da Instrução CVM nº 361, de 5 de março de 2002, nas ofertas públicas de aquisição de ações para saída dos segmentos especiais de negociação de valores mobiliários da BM&FBovespa. (Retificada no DOU de 31.03.16)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli751.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli751.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 751
 

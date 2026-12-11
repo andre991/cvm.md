@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-216"
+id: "cvm:instrucao:216"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "216"
 titulo: "Instrução CVM 216"
+data: "1994-06-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários e revoga a Instrução 204/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst216.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-06-29"
 data_publicacao_dou: "1994-07-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários e revoga a Instrução 204/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst216.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst216.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst216consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 216
 

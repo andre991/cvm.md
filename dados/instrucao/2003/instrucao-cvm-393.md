@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-393"
+id: "cvm:instrucao:393"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "393"
 titulo: "Instrução CVM 393"
+data: "2003-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 356/01, que regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios. (Retificada no DOU de 01.08.03)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst393.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-22"
 data_publicacao_dou: "2003-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 356/01, que regulamenta a constituição e o funcionamento de fundos de investimento em direitos creditórios e de fundos de investimento em cotas de fundos de investimento em direitos creditórios. (Retificada no DOU de 01.08.03)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst393.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst393.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 393
 

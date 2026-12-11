@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-285"
+id: "cvm:instrucao:285"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "285"
 titulo: "Instrução CVM 285"
+data: "1998-07-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 247/96, que dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst285.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-31"
 data_publicacao_dou: "1998-08-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 247/96, que dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst285.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst285.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 285
 

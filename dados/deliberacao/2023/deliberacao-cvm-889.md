@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-889"
+id: "cvm:deliberacao:889"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "889"
 titulo: "Deliberação CVM 889"
+data: "2023-12-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 877, de 27 de dezembro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli889.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-12-06"
 data_publicacao_dou: "2023-12-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 877, de 27 de dezembro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli889.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli889.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 889
 

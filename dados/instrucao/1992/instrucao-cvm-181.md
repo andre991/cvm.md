@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-181"
+id: "cvm:instrucao:181"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "181"
 titulo: "Instrução CVM 181"
+data: "1992-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 161/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-13"
 data_publicacao_dou: "1992-02-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 161/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst181.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst181.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 181
 

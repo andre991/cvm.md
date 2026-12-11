@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-146"
+id: "cvm:resolucao:146"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "146"
 titulo: "Resolução CVM 146"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis – CPC, que trata de tributos."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol146.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol146.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 146
 

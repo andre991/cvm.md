@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-111"
+id: "cvm:resolucao:111"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "111"
 titulo: "Resolução CVM 111"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 35 (R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações separadas."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 35 (R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de demonstrações separadas."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol111.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol111.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 111
 

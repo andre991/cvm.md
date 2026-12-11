@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-186"
+id: "cvm:deliberacao:186"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "186"
 titulo: "Deliberação CVM 186"
+data: "1995-12-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva de Assuntos Internacionais. Revoga as Deliberações 167/94; 169/94."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli186.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-12-08"
 data_publicacao_dou: "1995-12-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva de Assuntos Internacionais. Revoga as Deliberações 167/94; 169/94."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli186.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli186.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 186
 

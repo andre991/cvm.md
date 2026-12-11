@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-504"
+id: "cvm:deliberacao:504"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "504"
 titulo: "Deliberação CVM 504"
+data: "2006-05-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Deliberação 457/02. (Retificada no DOU de 18.05.06)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli504.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-05-12"
 data_publicacao_dou: "2006-05-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Deliberação 457/02. (Retificada no DOU de 18.05.06)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli504.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli504.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 504
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-513"
+id: "cvm:deliberacao:513"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "513"
 titulo: "Deliberação CVM 513"
+data: "2006-12-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Reds Real Estate Development Services Ltda., e seus sócios Marcus Vinicius Parpinelli e Mirtes Cavalcanti Parpinelli."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli513.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-18"
 data_publicacao_dou: "2006-12-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a colocação irregular de Contratos de Investimento Coletivo - CIC no mercado de valores mobiliários - Reds Real Estate Development Services Ltda., e seus sócios Marcus Vinicius Parpinelli e Mirtes Cavalcanti Parpinelli."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli513.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli513.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 513
 

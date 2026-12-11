@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-401"
+id: "cvm:deliberacao:401"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "401"
 titulo: "Deliberação CVM 401"
+data: "2001-08-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera em parte a Deliberação 236/97, que modifica a estrutura organizacional da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli401.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-08-08"
 data_publicacao_dou: "2001-08-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera em parte a Deliberação 236/97, que modifica a estrutura organizacional da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli401.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli401.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 401
 

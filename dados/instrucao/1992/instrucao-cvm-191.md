@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-191"
+id: "cvm:instrucao:191"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "191"
 titulo: "Instrução CVM 191"
+data: "1992-07-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e consolida as Instruções CVM 64/87, 138/91 e 146/91, institui a unidade monetária contábil, dispõe sobre os procedimentos para elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst191.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-15"
 data_publicacao_dou: "1992-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e consolida as Instruções CVM 64/87, 138/91 e 146/91, institui a unidade monetária contábil, dispõe sobre os procedimentos para elaboração e divulgação das demonstrações contábeis em moeda de capacidade aquisitiva constante, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst191.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst191.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 191
 

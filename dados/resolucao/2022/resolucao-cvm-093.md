@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-93"
+id: "cvm:resolucao:93"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "93"
 titulo: "Resolução CVM 93"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de ativo intangível."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol093.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 04(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de ativo intangível."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol093.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol093.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 93
 

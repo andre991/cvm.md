@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-433"
+id: "cvm:instrucao:433"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "433"
 titulo: "Instrução CVM 433"
+data: "2006-06-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 260/97. (Retificação no DOU de 12.06.06)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-06-05"
 data_publicacao_dou: "2006-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 260/97. (Retificação no DOU de 12.06.06)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst433.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst433.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 433
 

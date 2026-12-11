@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-850"
+id: "cvm:deliberacao:850"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "850"
 titulo: "Deliberação CVM 850"
+data: "2020-04-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Registro de Valores Mobiliários - SRE para apreciar pedidos de dispensa de registro e de requisitos de oferta pública de distribuição de cotas de emissão de FIDC aberto, exigível nos termos dos §§ 1º e 2º do art. 21 da Instrução CVM nº 356/01, a ser realizada com observância integral aos requisitos previstos pela Instrução CVM nº 476/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli850.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-07"
 data_publicacao_dou: "2020-04-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Registro de Valores Mobiliários - SRE para apreciar pedidos de dispensa de registro e de requisitos de oferta pública de distribuição de cotas de emissão de FIDC aberto, exigível nos termos dos §§ 1º e 2º do art. 21 da Instrução CVM nº 356/01, a ser realizada com observância integral aos requisitos previstos pela Instrução CVM nº 476/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli850.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli850.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 850
 

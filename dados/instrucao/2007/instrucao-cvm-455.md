@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-455"
+id: "cvm:instrucao:455"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "455"
 titulo: "Instrução CVM 455"
+data: "2007-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Inclui as companhias hipotecárias entre as entidades autorizadas a administrar fundos de investimento imobiliário e altera a Instrução 205/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst455.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-06-13"
 data_publicacao_dou: "2007-06-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Inclui as companhias hipotecárias entre as entidades autorizadas a administrar fundos de investimento imobiliário e altera a Instrução 205/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst455.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst455.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 455
 

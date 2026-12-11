@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-756"
+id: "cvm:deliberacao:756"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "756"
 titulo: "Deliberação CVM 756"
+data: "2016-11-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para apreciar pedidos de dispensa ou aprovação de procedimento e formalidades próprios a serem seguidos em ofertas públicas de aquisição de ações de que tratam o caput do art. 34 da Instrução CVM nº 361, de 5 de março de 2002, bem como para autorizar a formulação de uma única oferta pública de aquisição de ações, visando a mais de uma das finalidades previstas na mesma Instrução."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli756.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-11-04"
 data_publicacao_dou: "2016-11-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Registro de Valores Mobiliários – SRE para apreciar pedidos de dispensa ou aprovação de procedimento e formalidades próprios a serem seguidos em ofertas públicas de aquisição de ações de que tratam o caput do art. 34 da Instrução CVM nº 361, de 5 de março de 2002, bem como para autorizar a formulação de uma única oferta pública de aquisição de ações, visando a mais de uma das finalidades previstas na mesma Instrução."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli756.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli756.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 756
 

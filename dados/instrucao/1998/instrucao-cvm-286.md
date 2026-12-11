@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-286"
+id: "cvm:instrucao:286"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "286"
 titulo: "Instrução CVM 286"
+data: "1998-07-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76. Revoga as Deliberações 66/88; 144/92; 217/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst286.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-31"
 data_publicacao_dou: "1998-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre alienação de ações de propriedade de pessoas jurídicas de direito público e de entidades controladas direta ou indiretamente pelo Poder Público e dispensa os registros de que tratam os arts. 19 e 21 da Lei nº 6.385/76. Revoga as Deliberações 66/88; 144/92; 217/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst286.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst286.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst286consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 286
 

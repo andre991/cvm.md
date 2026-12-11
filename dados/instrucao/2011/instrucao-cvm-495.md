@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-495"
+id: "cvm:instrucao:495"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "495"
 titulo: "Instrução CVM 495"
+data: "2011-04-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Clubes de Investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst495.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-04-20"
 data_publicacao_dou: "2011-04-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Clubes de Investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst495.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst495.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 495
 

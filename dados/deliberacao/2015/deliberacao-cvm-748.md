@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-748"
+id: "cvm:deliberacao:748"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "748"
 titulo: "Deliberação CVM 748"
+data: "2015-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação CVM 721/14"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli748.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-12-23"
 data_publicacao_dou: "2015-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação CVM 721/14"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli748.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli748.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 748
 

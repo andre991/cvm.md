@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-118"
+id: "cvm:resolucao:118"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "118"
 titulo: "Resolução CVM 118"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 18(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de investimento em coligada, em controlada e em empreendimento controlado em conjunto."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 18(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de investimento em coligada, em controlada e em empreendimento controlado em conjunto."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol118.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol118.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 118
 

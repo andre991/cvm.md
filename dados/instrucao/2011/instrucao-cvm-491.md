@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-491"
+id: "cvm:instrucao:491"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "491"
 titulo: "Instrução CVM 491"
+data: "2011-02-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre hipóteses de infração grave, nos termos do § 3º do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976. Revoga as Instruções 06/79; 18/81; 131/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-02-22"
 data_publicacao_dou: "2011-02-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre hipóteses de infração grave, nos termos do § 3º do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976. Revoga as Instruções 06/79; 18/81; 131/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst491.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst491.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 491
 

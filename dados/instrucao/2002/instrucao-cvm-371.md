@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-371"
+id: "cvm:instrucao:371"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "371"
 titulo: "Instrução CVM 371"
+data: "2002-06-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro contábil do ativo fiscal diferido decorrente de diferenças temporárias e de prejuízos fiscais e base negativa de contribuição social."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst371.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-27"
 data_publicacao_dou: "2002-07-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro contábil do ativo fiscal diferido decorrente de diferenças temporárias e de prejuízos fiscais e base negativa de contribuição social."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst371.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst371.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 371
 

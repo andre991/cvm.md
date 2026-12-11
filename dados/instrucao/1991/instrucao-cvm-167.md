@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-167"
+id: "cvm:instrucao:167"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "167"
 titulo: "Instrução CVM 167"
+data: "1991-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e Decreto 332/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst167.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-12-17"
 data_publicacao_dou: "1991-12-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e Decreto 332/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst167.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst167.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 167
 

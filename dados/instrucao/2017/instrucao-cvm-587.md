@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-587"
+id: "cvm:instrucao:587"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "587"
 titulo: "Instrução CVM 587"
+data: "2017-06-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 459, de 17 de setembro de 2007 e da Instrução CVM nº 555, de 17 de dezembro de 2014. (Retificada no DOU de 04.07.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst587.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-06-29"
 data_publicacao_dou: "2017-06-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 459, de 17 de setembro de 2007 e da Instrução CVM nº 555, de 17 de dezembro de 2014. (Retificada no DOU de 04.07.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst587.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst587.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 587
 

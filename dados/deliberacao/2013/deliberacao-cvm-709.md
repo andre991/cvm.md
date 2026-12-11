@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-709"
+id: "cvm:deliberacao:709"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "709"
 titulo: "Deliberação CVM 709"
+data: "2013-05-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação Técnica OCPC 06 do CPC, que trata da apresentação de informações financeiras pro forma. (Retificada no DOU de 14.05.13)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli709.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-05-02"
 data_publicacao_dou: "2013-05-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação Técnica OCPC 06 do CPC, que trata da apresentação de informações financeiras pro forma. (Retificada no DOU de 14.05.13)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli709.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli709.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 709
 

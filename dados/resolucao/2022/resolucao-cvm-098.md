@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-98"
+id: "cvm:resolucao:98"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "98"
 titulo: "Resolução CVM 98"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 11 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre contratos de seguro."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol098.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 11 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre contratos de seguro."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol098.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol098.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 98
 

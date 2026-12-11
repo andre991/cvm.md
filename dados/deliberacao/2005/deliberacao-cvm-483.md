@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-483"
+id: "cvm:deliberacao:483"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "483"
 titulo: "Deliberação CVM 483"
+data: "2005-06-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 447/02, que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-06-24"
 data_publicacao_dou: "2005-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 447/02, que dispõe sobre parcelamento de débitos junto à Comissão de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli483.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli483.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 483
 

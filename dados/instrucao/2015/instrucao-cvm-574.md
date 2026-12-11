@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-574"
+id: "cvm:instrucao:574"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "574"
 titulo: "Instrução CVM 574"
+data: "2015-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 560, de 27 de março de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst574.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-03-27"
 data_publicacao_dou: "2015-12-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 560, de 27 de março de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst574.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst574.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 574
 

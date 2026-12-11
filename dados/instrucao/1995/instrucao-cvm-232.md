@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-232"
+id: "cvm:instrucao:232"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "232"
 titulo: "Instrução CVM 232"
+data: "1995-02-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76. Altera a Instrução 207/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst232.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-10"
 data_publicacao_dou: "1995-02-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre publicações adicionais às ordenadas pela Lei 6.404/76. Altera a Instrução 207/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst232.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst232.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 232
 

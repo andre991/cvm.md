@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-498"
+id: "cvm:deliberacao:498"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "498"
 titulo: "Deliberação CVM 498"
+data: "2006-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria o Comitê Consultivo de Educação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-01-24"
 data_publicacao_dou: "2006-01-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria o Comitê Consultivo de Educação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli498.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli498.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli498consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 498
 

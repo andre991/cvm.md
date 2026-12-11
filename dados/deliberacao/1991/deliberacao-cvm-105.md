@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-105"
+id: "cvm:deliberacao:105"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "105"
 titulo: "Deliberação CVM 105"
+data: "1991-01-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas para a constituição de Sociedades Corretoras e Distribuidoras de Valores Mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-01-22"
 data_publicacao_dou: "1991-01-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas para a constituição de Sociedades Corretoras e Distribuidoras de Valores Mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli105.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli105.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 105
 

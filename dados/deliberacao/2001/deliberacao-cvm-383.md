@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-383"
+id: "cvm:deliberacao:383"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "383"
 titulo: "Deliberação CVM 383"
+data: "2001-04-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Aleixo Buzzi, Antonio José Pimentel, Auristela Brito Sales, Carlos Eduardo de Araújo Gomes, Dorgival Jacinto de Oliveira Jr., Élcio Antonio Bardeli, Fabricia Brites Leite, Fernando Silvano, Florêncio Ribeiro de Carvalho, Francisco Ferreira da Fonseca, Gilmar Rodrigues Monteiro, Joaquim Alberto da Silva, José Claudio Santos Dias, José Guilherme França Mendes de Carvalho, Lenine Rodrigues de Rezende, Lourival Poffo, Lucio Lima de Paula, Marcelo Gentil de Araújo, Marcelo Maidantchik, Marcos Juliano Lucas de Carvalho, Maria de Fátima Casimiro, Martha Lemes da Silva, Milton de Andrade Rodrigues, Regina Célia Bevanda, Robson Bernardo Calixto, Ronaldo Cesar de Andrade, Selma Maria Ferreira de Carvalho, Shirley Gaino Aidar, Valdemir José Tochetto, e a empresa EB Participações Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli383.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-04-17"
 data_publicacao_dou: "2001-04-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Aleixo Buzzi, Antonio José Pimentel, Auristela Brito Sales, Carlos Eduardo de Araújo Gomes, Dorgival Jacinto de Oliveira Jr., Élcio Antonio Bardeli, Fabricia Brites Leite, Fernando Silvano, Florêncio Ribeiro de Carvalho, Francisco Ferreira da Fonseca, Gilmar Rodrigues Monteiro, Joaquim Alberto da Silva, José Claudio Santos Dias, José Guilherme França Mendes de Carvalho, Lenine Rodrigues de Rezende, Lourival Poffo, Lucio Lima de Paula, Marcelo Gentil de Araújo, Marcelo Maidantchik, Marcos Juliano Lucas de Carvalho, Maria de Fátima Casimiro, Martha Lemes da Silva, Milton de Andrade Rodrigues, Regina Célia Bevanda, Robson Bernardo Calixto, Ronaldo Cesar de Andrade, Selma Maria Ferreira de Carvalho, Shirley Gaino Aidar, Valdemir José Tochetto, e a empresa EB Participações Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli383.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli383.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 383
 

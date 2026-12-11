@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-521"
+id: "cvm:deliberacao:521"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "521"
 titulo: "Deliberação CVM 521"
+data: "2007-06-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina, no âmbito da Comissão de Valores Mobiliários, o Sistema de Supervisão Baseada em Risco do mercado de valores mobiliários - SBR."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli521.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-06-27"
 data_publicacao_dou: "2007-06-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina, no âmbito da Comissão de Valores Mobiliários, o Sistema de Supervisão Baseada em Risco do mercado de valores mobiliários - SBR."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli521.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli521.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli521consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 521
 

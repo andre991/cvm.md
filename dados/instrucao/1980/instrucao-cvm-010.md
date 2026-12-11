@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-10"
+id: "cvm:instrucao:10"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "10"
 titulo: "Instrução CVM 10"
+data: "1980-02-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aquisição por companhias abertas de ações de sua própria emissão, para cancelamento ou permanência em tesouraria e respectiva alienação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst010.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-02-14"
 data_publicacao_dou: "1980-02-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aquisição por companhias abertas de ações de sua própria emissão, para cancelamento ou permanência em tesouraria e respectiva alienação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst010.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst010.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst010consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 10
 

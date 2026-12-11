@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-406"
+id: "cvm:instrucao:406"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "406"
 titulo: "Instrução CVM 406"
+data: "2004-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações que obtenham apoio financeiro de organismos de fomento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-04-27"
 data_publicacao_dou: "2004-04-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações que obtenham apoio financeiro de organismos de fomento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst406.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst406.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst406consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 406
 

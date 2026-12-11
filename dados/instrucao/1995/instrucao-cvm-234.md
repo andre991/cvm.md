@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-234"
+id: "cvm:instrucao:234"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "234"
 titulo: "Instrução CVM 234"
+data: "1995-03-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst234.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-03-14"
 data_publicacao_dou: "1995-03-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst234.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst234.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 234
 

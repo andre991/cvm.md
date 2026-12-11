@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-18"
+id: "cvm:instrucao:18"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "18"
 titulo: "Instrução CVM 18"
+data: "1981-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1981-11-17"
 data_publicacao_dou: "1981-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do art. 11 da Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst018.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst018.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 18
 

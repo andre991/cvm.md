@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-164"
+id: "cvm:instrucao:164"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "164"
 titulo: "Instrução CVM 164"
+data: "1991-11-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao requerimento do processo de voto múltiplo para a eleição dos membros do conselho de administração de companhia aberta. (Retificação da introdução no DOU de 12.11.91)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst164.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-11-05"
 data_publicacao_dou: "1991-11-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Fixa escala reduzindo, em função do capital social, o percentual mínimo de participação acionária necessário ao requerimento do processo de voto múltiplo para a eleição dos membros do conselho de administração de companhia aberta. (Retificação da introdução no DOU de 12.11.91)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst164.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst164.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 164
 

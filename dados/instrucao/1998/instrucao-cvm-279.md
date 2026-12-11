@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-279"
+id: "cvm:instrucao:279"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "279"
 titulo: "Instrução CVM 279"
+data: "1998-05-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia de Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst279.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-14"
 data_publicacao_dou: "1998-05-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia de Tempo de Serviço - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst279.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst279.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst279consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 279
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-150"
+id: "cvm:instrucao:150"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "150"
 titulo: "Instrução CVM 150"
+data: "1991-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre documentos a serem fornecidos pelos integrantes do sistema de distribuição de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst150.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-10"
 data_publicacao_dou: "1991-07-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre documentos a serem fornecidos pelos integrantes do sistema de distribuição de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst150.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst150.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 150
 

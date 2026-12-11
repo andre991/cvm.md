@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-110"
+id: "cvm:instrucao:110"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "110"
 titulo: "Instrução CVM 110"
+data: "1989-12-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários instituída pela Lei 7.940/89, de 20 de dezembro de 1989."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst110.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-12-28"
 data_publicacao_dou: "1989-01-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o recolhimento da taxa de fiscalização dos mercados de títulos e valores mobiliários instituída pela Lei 7.940/89, de 20 de dezembro de 1989."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst110.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst110.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst110consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 110
 

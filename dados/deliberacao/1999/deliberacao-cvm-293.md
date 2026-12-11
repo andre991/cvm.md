@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-293"
+id: "cvm:deliberacao:293"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "293"
 titulo: "Deliberação CVM 293"
+data: "1999-02-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o parcelamento de débitos relativos à taxa de fiscalização de que trata a Lei n° 7.940/89, dos débitos originários de multa aplicada em inquérito administrativo, nos termos do inciso II do art. 11 da Lei n° 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. Revoga a Deliberação 242/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli293.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-02-02"
 data_publicacao_dou: "1999-02-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o parcelamento de débitos relativos à taxa de fiscalização de que trata a Lei n° 7.940/89, dos débitos originários de multa aplicada em inquérito administrativo, nos termos do inciso II do art. 11 da Lei n° 6.385/76, e da aplicação da multa cominatória prevista no § 11 do citado artigo. Revoga a Deliberação 242/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli293.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli293.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 293
 

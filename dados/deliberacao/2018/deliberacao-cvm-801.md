@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-801"
+id: "cvm:deliberacao:801"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "801"
 titulo: "Deliberação CVM 801"
+data: "2018-09-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revogação da suspensão de negociação de cotas de fundo de investimento imobiliário de que trata a Deliberação CVM nº 795, de 18 de julho de 2018."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli801.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-09-26"
 data_publicacao_dou: "2018-09-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revogação da suspensão de negociação de cotas de fundo de investimento imobiliário de que trata a Deliberação CVM nº 795, de 18 de julho de 2018."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli801.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli801.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 801
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-764"
+id: "cvm:deliberacao:764"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "764"
 titulo: "Deliberação CVM 764"
+data: "2017-04-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece critérios para dispensar as sociedades seguradoras, resseguradores, entidades abertas de previdência privada, entidades fechadas de previdência complementar e instituições financeiras do registro de administrador de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli764.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-04-04"
 data_publicacao_dou: "2017-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece critérios para dispensar as sociedades seguradoras, resseguradores, entidades abertas de previdência privada, entidades fechadas de previdência complementar e instituições financeiras do registro de administrador de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli764.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli764.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 764
 

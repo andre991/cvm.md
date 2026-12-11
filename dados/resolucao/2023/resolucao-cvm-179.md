@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-179"
+id: "cvm:resolucao:179"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "179"
 titulo: "Resolução CVM 179"
+data: "2023-02-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 35, de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-02-14"
 data_publicacao_dou: "2023-02-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 35, de 26 de maio de 2021 e atualiza a denominação dos assessores de investimento em diversas resoluções."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol179.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol179.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol179consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 179
 

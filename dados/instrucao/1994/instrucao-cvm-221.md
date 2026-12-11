@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-221"
+id: "cvm:instrucao:221"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "221"
 titulo: "Instrução CVM 221"
+data: "1994-09-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a liquidação física e financeira das operações realizadas em Bolsa de Valores. Revoga a Instrução 159/91. Altera a Instrução 120/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst221.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-09-22"
 data_publicacao_dou: "1994-09-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a liquidação física e financeira das operações realizadas em Bolsa de Valores. Revoga a Instrução 159/91. Altera a Instrução 120/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst221.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst221.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 221
 

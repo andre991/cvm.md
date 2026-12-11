@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-239"
+id: "cvm:instrucao:239"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "239"
 titulo: "Instrução CVM 239"
+data: "1995-10-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de informação das posições detidas pelos fundos de investimento que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst239.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-10-11"
 data_publicacao_dou: "1995-10-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de informação das posições detidas pelos fundos de investimento que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst239.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst239.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 239
 

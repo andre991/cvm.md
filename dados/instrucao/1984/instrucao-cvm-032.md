@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-32"
+id: "cvm:instrucao:32"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "32"
 titulo: "Instrução CVM 32"
+data: "1984-03-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão. Aprova os formulários anexos e Revoga a Instrução 09/79 e a Instrução 22/82."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst032.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-03-16"
 data_publicacao_dou: "1984-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre registro de companhia para negociação de seus valores mobiliários em Bolsas de Valores ou no mercado de balcão. Aprova os formulários anexos e Revoga a Instrução 09/79 e a Instrução 22/82."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst032.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst032.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 32
 

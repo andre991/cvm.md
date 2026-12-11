@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-463"
+id: "cvm:deliberacao:463"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "463"
 titulo: "Deliberação CVM 463"
+data: "2003-07-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários, revoga a Deliberação 202/96 e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-25"
 data_publicacao_dou: "2003-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos a serem seguidos nos recursos ao Colegiado de decisões dos Superintendentes da Comissão de Valores Mobiliários, revoga a Deliberação 202/96 e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli463.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli463.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli463consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 463
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-252"
+id: "cvm:resolucao:252"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "252"
 titulo: "Resolução CVM 252"
+data: "2026-11-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol252.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-11-27"
 data_publicacao_dou: "2026-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 17, de 9 de fevereiro de 2021, CVM nº 80, de 29 de março de 2022, CVM nº 86, de 31 de março de 2022, e CVM nº 160, de 13 de julho de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol252.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol252.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 252
 

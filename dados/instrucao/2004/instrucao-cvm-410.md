@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-410"
+id: "cvm:instrucao:410"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "410"
 titulo: "Instrução CVM 410"
+data: "2004-11-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 273/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-11-09"
 data_publicacao_dou: "2004-11-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 273/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst410.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst410.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 410
 

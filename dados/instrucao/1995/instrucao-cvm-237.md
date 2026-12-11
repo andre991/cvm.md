@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-237"
+id: "cvm:instrucao:237"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "237"
 titulo: "Instrução CVM 237"
+data: "1995-07-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a redação da Instrução 215/94, no que concerne à composição da carteira e resgate de quotas dos Fundos Mútuos de Investimento em Ações - carteira livre"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst237.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-07-27"
 data_publicacao_dou: "1995-07-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a redação da Instrução 215/94, no que concerne à composição da carteira e resgate de quotas dos Fundos Mútuos de Investimento em Ações - carteira livre"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst237.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst237.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 237
 

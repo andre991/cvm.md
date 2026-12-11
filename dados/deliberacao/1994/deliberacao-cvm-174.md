@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-174"
+id: "cvm:deliberacao:174"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "174"
 titulo: "Deliberação CVM 174"
+data: "1994-10-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do PND."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli174.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-10-06"
 data_publicacao_dou: "1994-10-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do PND."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli174.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli174.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 174
 

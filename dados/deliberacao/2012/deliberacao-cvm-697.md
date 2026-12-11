@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-697"
+id: "cvm:deliberacao:697"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "697"
 titulo: "Deliberação CVM 697"
+data: "2012-12-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 45 do Comitê de Pronunciamentos Contábeis, que trata de divulgação de participações em outras entidades."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli697.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-12-12"
 data_publicacao_dou: "2012-12-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 45 do Comitê de Pronunciamentos Contábeis, que trata de divulgação de participações em outras entidades."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli697.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli697.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 697
 

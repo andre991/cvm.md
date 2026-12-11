@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-250"
+id: "cvm:instrucao:250"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "250"
 titulo: "Instrução CVM 250"
+data: "1996-06-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 243/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst250.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-06-14"
 data_publicacao_dou: "1996-06-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 243/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst250.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst250.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 250
 

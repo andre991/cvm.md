@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-573"
+id: "cvm:instrucao:573"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "573"
 titulo: "Instrução CVM 573"
+data: "2015-12-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 569, de 14 de outubro de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst573.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-12-09"
 data_publicacao_dou: "2015-12-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 569, de 14 de outubro de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst573.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst573.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 573
 

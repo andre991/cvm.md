@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-841"
+id: "cvm:deliberacao:841"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "841"
 titulo: "Deliberação CVM 841"
+data: "2020-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarece o posicionamento da CVM quanto à aplicação do art. 16 do Decreto nº 10.178, de 18 de dezembro de 2019, que regulamenta o art. 3º, caput, incisos I e IX, § 1º, inciso I e § 8º da Lei nº 13.874, de 20 de setembro de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli841.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-01-28"
 data_publicacao_dou: "2020-01-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarece o posicionamento da CVM quanto à aplicação do art. 16 do Decreto nº 10.178, de 18 de dezembro de 2019, que regulamenta o art. 3º, caput, incisos I e IX, § 1º, inciso I e § 8º da Lei nº 13.874, de 20 de setembro de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli841.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli841.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 841
 

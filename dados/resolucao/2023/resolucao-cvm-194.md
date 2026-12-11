@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-194"
+id: "cvm:resolucao:194"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "194"
 titulo: "Resolução CVM 194"
+data: "2023-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 60, de 23 de dezembro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol194.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-11-17"
 data_publicacao_dou: "2023-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 60, de 23 de dezembro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol194.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol194.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 194
 

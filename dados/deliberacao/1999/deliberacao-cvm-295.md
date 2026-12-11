@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-295"
+id: "cvm:deliberacao:295"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "295"
 titulo: "Deliberação CVM 295"
+data: "1999-03-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da empresa Fazendas Integradas Ouro Branco S/A e a Bawman Agropecuária e Comercial S/A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli295.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-03-26"
 data_publicacao_dou: "1999-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da empresa Fazendas Integradas Ouro Branco S/A e a Bawman Agropecuária e Comercial S/A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli295.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli295.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 295
 

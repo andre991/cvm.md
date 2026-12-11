@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-623"
+id: "cvm:deliberacao:623"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "623"
 titulo: "Deliberação CVM 623"
+data: "2010-01-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Legítima Assessoria e Consultoria Ltda., Srs. Antônio Luiz Thomé Gantus e Antônio Luiz Thomé Gantus Filho e Crown International Investments (NBD) SDN BHD."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-01-26"
 data_publicacao_dou: "2010-01-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Legítima Assessoria e Consultoria Ltda., Srs. Antônio Luiz Thomé Gantus e Antônio Luiz Thomé Gantus Filho e Crown International Investments (NBD) SDN BHD."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli623.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli623.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 623
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-100"
+id: "cvm:resolucao:100"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "100"
 titulo: "Resolução CVM 100"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de negócios em conjunto. (Retificada no DOU de 25.05.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol100.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 19(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata de negócios em conjunto. (Retificada no DOU de 25.05.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol100.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol100.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 100
 

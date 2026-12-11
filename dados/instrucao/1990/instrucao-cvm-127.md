@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-127"
+id: "cvm:instrucao:127"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "127"
 titulo: "Instrução CVM 127"
+data: "1990-07-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dá nova redação ao caput do art. 8º da Instrução 118/90 (informações trimestrais companhias abertas)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst127.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-07-26"
 data_publicacao_dou: "1990-08-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dá nova redação ao caput do art. 8º da Instrução 118/90 (informações trimestrais companhias abertas)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst127.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst127.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 127
 

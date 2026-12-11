@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-533"
+id: "cvm:deliberacao:533"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "533"
 titulo: "Deliberação CVM 533"
+data: "2008-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Registro de Valores Mobiliários para dispensar a apresentação de estudo de viabilidade econômico-financeira, nos casos em que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli533.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-29"
 data_publicacao_dou: "2008-01-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Registro de Valores Mobiliários para dispensar a apresentação de estudo de viabilidade econômico-financeira, nos casos em que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli533.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli533.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 533
 

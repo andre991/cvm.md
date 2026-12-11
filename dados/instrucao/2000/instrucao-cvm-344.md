@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-344"
+id: "cvm:instrucao:344"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "344"
 titulo: "Instrução CVM 344"
+data: "2000-08-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina a negociação simultânea de valores mobiliários emitidos pela mesma companhia. Revoga o art. 2° da Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst344.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-08-17"
 data_publicacao_dou: "2000-08-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina a negociação simultânea de valores mobiliários emitidos pela mesma companhia. Revoga o art. 2° da Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst344.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst344.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 344
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-215"
+id: "cvm:deliberacao:215"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "215"
 titulo: "Deliberação CVM 215"
+data: "1997-04-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88, de 3 de novembro de 1988, a venda das ações do Banco de Crédito Real de Minas Gerais - CREDIREAL."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli215.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-04-09"
 data_publicacao_dou: "1997-04-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88, de 3 de novembro de 1988, a venda das ações do Banco de Crédito Real de Minas Gerais - CREDIREAL."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli215.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli215.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 215
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-151"
+id: "cvm:resolucao:151"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "151"
 titulo: "Resolução CVM 151"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Orientação Técnica OCPC 06 do Comitê de Pronunciamentos Contábeis, que trata sobre a apresentação de informações financeiras pro forma."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol151.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Orientação Técnica OCPC 06 do Comitê de Pronunciamentos Contábeis, que trata sobre a apresentação de informações financeiras pro forma."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol151.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol151.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol151consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 151
 

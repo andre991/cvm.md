@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-264"
+id: "cvm:instrucao:264"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "264"
 titulo: "Instrução CVM 264"
+data: "1997-07-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 215/94, facultando aos Fundos Mútuos de Investimento em Ações e aos Fundos Mútuos de Investimento em Ações - Carteira Livre a aplicação de seus recursos em \"Depositary Receipts\"."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst264.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-07-04"
 data_publicacao_dou: "1997-07-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 215/94, facultando aos Fundos Mútuos de Investimento em Ações e aos Fundos Mútuos de Investimento em Ações - Carteira Livre a aplicação de seus recursos em \"Depositary Receipts\"."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst264.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst264.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 264
 

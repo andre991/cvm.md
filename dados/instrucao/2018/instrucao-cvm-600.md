@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-600"
+id: "cvm:instrucao:600"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "600"
 titulo: "Instrução CVM 600"
+data: "2018-08-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o regime dos Certificados de Recebíveis do Agronegócio objeto de oferta pública de distribuição, e altera dispositivos da Instrução CVM nº 400, de 29 de dezembro de 2003, da Instrução CVM nº 414, de 30 de dezembro de 2004, da Instrução CVM nº 476, de 16 de janeiro de 2009, da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 583, de 20 de dezembro de 2016. (Retificada no DOU de 30.08.18)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst600.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-01"
 data_publicacao_dou: "2018-08-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o regime dos Certificados de Recebíveis do Agronegócio objeto de oferta pública de distribuição, e altera dispositivos da Instrução CVM nº 400, de 29 de dezembro de 2003, da Instrução CVM nº 414, de 30 de dezembro de 2004, da Instrução CVM nº 476, de 16 de janeiro de 2009, da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 583, de 20 de dezembro de 2016. (Retificada no DOU de 30.08.18)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst600.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst600.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst600consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 600
 

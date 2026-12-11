@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-486"
+id: "cvm:deliberacao:486"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "486"
 titulo: "Deliberação CVM 486"
+data: "2005-08-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Deliberações 390/01 e 457/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-08-17"
 data_publicacao_dou: "2005-08-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Deliberações 390/01 e 457/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli486.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli486.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 486
 

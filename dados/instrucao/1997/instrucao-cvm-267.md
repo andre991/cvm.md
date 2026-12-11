@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-267"
+id: "cvm:instrucao:267"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "267"
 titulo: "Instrução CVM 267"
+data: "1997-08-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca de emissão de Certificados a termo de Energia Elétrica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst267.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-08-01"
 data_publicacao_dou: "1997-08-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca de emissão de Certificados a termo de Energia Elétrica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst267.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst267.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 267
 

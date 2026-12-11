@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-403"
+id: "cvm:instrucao:403"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "403"
 titulo: "Instrução CVM 403"
+data: "2004-01-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a contratação de terceiros para a prestação de serviços, diretamente pelos Fundos de Investimento Financeiro-FIFs; nos Fundos de Aplicação em Cotas de Fundos de Investimento Financeiro-FAQ-FIF; nos Fundos de Investimento no Exterior - FIEX e nos Fundos de Investimentos em Títulos e Valores Mobiliários - FITVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-01-30"
 data_publicacao_dou: "2004-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a contratação de terceiros para a prestação de serviços, diretamente pelos Fundos de Investimento Financeiro-FIFs; nos Fundos de Aplicação em Cotas de Fundos de Investimento Financeiro-FAQ-FIF; nos Fundos de Investimento no Exterior - FIEX e nos Fundos de Investimentos em Títulos e Valores Mobiliários - FITVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst403.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst403.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 403
 

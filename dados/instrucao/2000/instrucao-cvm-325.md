@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-325"
+id: "cvm:instrucao:325"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "325"
 titulo: "Instrução CVM 325"
+data: "2000-01-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidor não residente no País, de que trata a Resolução CMN n° 2.689/00, e dá outras providências. Revoga as Instruções 169/92; 210/94; 242/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst325.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-01-27"
 data_publicacao_dou: "2000-02-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidor não residente no País, de que trata a Resolução CMN n° 2.689/00, e dá outras providências. Revoga as Instruções 169/92; 210/94; 242/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst325.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst325.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst325consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 325
 

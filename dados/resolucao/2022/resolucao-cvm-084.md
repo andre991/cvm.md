@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-84"
+id: "cvm:resolucao:84"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "84"
 titulo: "Resolução CVM 84"
+data: "2022-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção – CEPAC e revoga as Instruções CVM nº 401, de 29 de dezembro de 2003 e nº 550, de 17 de julho de 2014."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol084.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-31"
 data_publicacao_dou: "2022-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os registros de negociação e de distribuição pública de Certificados de Potencial Adicional de Construção – CEPAC e revoga as Instruções CVM nº 401, de 29 de dezembro de 2003 e nº 550, de 17 de julho de 2014."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol084.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol084.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 84
 

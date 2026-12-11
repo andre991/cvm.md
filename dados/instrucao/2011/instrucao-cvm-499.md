@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-499"
+id: "cvm:instrucao:499"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "499"
 titulo: "Instrução CVM 499"
+data: "2011-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM 461/07."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst499.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-07-13"
 data_publicacao_dou: "2011-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM 461/07."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst499.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst499.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 499
 

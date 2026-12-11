@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-372"
+id: "cvm:instrucao:372"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "372"
 titulo: "Instrução CVM 372"
+data: "2002-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o adiamento de Assembléia Geral e a interrupção da fluência do prazo de sua convocação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst372.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-06-28"
 data_publicacao_dou: "2002-07-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o adiamento de Assembléia Geral e a interrupção da fluência do prazo de sua convocação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst372.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst372.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 372
 

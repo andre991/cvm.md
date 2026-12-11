@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-405"
+id: "cvm:deliberacao:405"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "405"
 titulo: "Deliberação CVM 405"
+data: "2001-10-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Relações com o Mercado e Intermediários para baixar Atos Declaratórios de autorização da prestação de serviços de valores mobiliários escriturais, de custódia, compensação e liquidação de valores mobiliários e de agente emissor de certificados. Revoga a Deliberação 196/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli405.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-10-10"
 data_publicacao_dou: "2001-10-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Relações com o Mercado e Intermediários para baixar Atos Declaratórios de autorização da prestação de serviços de valores mobiliários escriturais, de custódia, compensação e liquidação de valores mobiliários e de agente emissor de certificados. Revoga a Deliberação 196/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli405.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli405.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 405
 

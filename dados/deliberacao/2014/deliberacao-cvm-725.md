@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-725"
+id: "cvm:deliberacao:725"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "725"
 titulo: "Deliberação CVM 725"
+data: "2014-09-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Cabral Garcia Empreendimentos Imobiliários Ltda., Sr. Jaime Garcia Dias e Sra. Aline Coutinho Cabral Garcia Dias."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli725.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-09-10"
 data_publicacao_dou: "2014-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários - Cabral Garcia Empreendimentos Imobiliários Ltda., Sr. Jaime Garcia Dias e Sra. Aline Coutinho Cabral Garcia Dias."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli725.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli725.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 725
 

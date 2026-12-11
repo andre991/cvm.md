@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-230"
+id: "cvm:resolucao:230"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "230"
 titulo: "Resolução CVM 230"
+data: "2025-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 215 e 216, ambas de 29 de outubro de 2024."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol230.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-06-18"
 data_publicacao_dou: "2025-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 215 e 216, ambas de 29 de outubro de 2024."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol230.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol230.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 230
 

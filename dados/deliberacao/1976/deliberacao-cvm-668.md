@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-668"
+id: "cvm:deliberacao:668"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "668"
 titulo: "Deliberação CVM 668"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 36(R2) do Comitê de Pronunciamentos Contábeis que trata de demonstrações consolidadas. Revoga a Deliberação 608/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli668.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2011-08-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 36(R2) do Comitê de Pronunciamentos Contábeis que trata de demonstrações consolidadas. Revoga a Deliberação 608/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli668.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli668.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 668
 

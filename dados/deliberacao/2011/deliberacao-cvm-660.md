@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-660"
+id: "cvm:deliberacao:660"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "660"
 titulo: "Deliberação CVM 660"
+data: "2011-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Sr. Altino de Medeiros Dantas."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli660.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-03-29"
 data_publicacao_dou: "2011-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Sr. Altino de Medeiros Dantas."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli660.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli660.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 660
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-705"
+id: "cvm:deliberacao:705"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "705"
 titulo: "Deliberação CVM 705"
+data: "2013-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Midas Investimentos Imobiliários Ltda. e Sr. Ismael José Perpetuo Decol."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli705.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-03-27"
 data_publicacao_dou: "2013-03-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Midas Investimentos Imobiliários Ltda. e Sr. Ismael José Perpetuo Decol."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli705.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli705.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 705
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-55"
+id: "cvm:instrucao:55"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "55"
 titulo: "Instrução CVM 55"
+data: "1986-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o disposto no inciso XXVIII da Instrução CVM nº 03, de 17.08.78 (cancelamento de registro de companhia aberta)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-10-20"
 data_publicacao_dou: "1986-11-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o disposto no inciso XXVIII da Instrução CVM nº 03, de 17.08.78 (cancelamento de registro de companhia aberta)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst055.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst055.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 55
 

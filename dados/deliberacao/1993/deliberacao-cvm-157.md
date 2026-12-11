@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-157"
+id: "cvm:deliberacao:157"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "157"
 titulo: "Deliberação CVM 157"
+data: "1993-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência aos titulares da Superintendência Jurídica e das Gerências de Consultoria e Contencioso 1 e 2 para receberem citações, intimações e notificações pela CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli157.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-07-16"
 data_publicacao_dou: "1993-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência aos titulares da Superintendência Jurídica e das Gerências de Consultoria e Contencioso 1 e 2 para receberem citações, intimações e notificações pela CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli157.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli157.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 157
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-562"
+id: "cvm:instrucao:562"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "562"
 titulo: "Instrução CVM 562"
+data: "2015-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução 510, de 5 de dezembro de 2011."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst562.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-04-15"
 data_publicacao_dou: "2015-04-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução 510, de 5 de dezembro de 2011."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst562.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst562.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 562
 

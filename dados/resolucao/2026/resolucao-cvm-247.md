@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-247"
+id: "cvm:resolucao:247"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "247"
 titulo: "Resolução CVM 247"
+data: "2026-10-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 60, de 23 de dezembro de 2021 e a Resolução 175, de 23 de dezembro de 2023.."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol247.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-10-02"
 data_publicacao_dou: "2026-10-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 60, de 23 de dezembro de 2021 e a Resolução 175, de 23 de dezembro de 2023.."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol247.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol247.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 247
 

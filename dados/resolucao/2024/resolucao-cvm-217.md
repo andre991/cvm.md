@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-217"
+id: "cvm:resolucao:217"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "217"
 titulo: "Resolução CVM 217"
+data: "2024-10-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CBPS nº 01 – Requisitos Gerais para Divulgação de Informações Financeiras relacionadas à Sustentabilidade, emitido pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade – CBPS."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol217.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-10-29"
 data_publicacao_dou: "2024-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CBPS nº 01 – Requisitos Gerais para Divulgação de Informações Financeiras relacionadas à Sustentabilidade, emitido pelo Comitê Brasileiro de Pronunciamentos de Sustentabilidade – CBPS."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol217.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol217.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 217
 

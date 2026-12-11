@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-849"
+id: "cvm:deliberacao:849"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "849"
 titulo: "Deliberação CVM 849"
+data: "2020-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece o prazo para apresentação, pelas companhias abertas, de informações com vencimento no exercício de 2020 e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli849.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-31"
 data_publicacao_dou: "2020-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece o prazo para apresentação, pelas companhias abertas, de informações com vencimento no exercício de 2020 e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli849.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli849.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 849
 

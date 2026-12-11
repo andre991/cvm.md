@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-54"
+id: "cvm:resolucao:54"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "54"
 titulo: "Resolução CVM 54"
+data: "2021-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários e revoga as Instruções CVM nº 110, de 28 de dezembro de 1989, e CVM nº 420, de 24 de junho de 2005, e a Deliberação CVM nº 507, de 10 de julho de 2006."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol054.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-10-20"
 data_publicacao_dou: "2021-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a Taxa de Fiscalização dos Mercados de Títulos e Valores Mobiliários e revoga as Instruções CVM nº 110, de 28 de dezembro de 1989, e CVM nº 420, de 24 de junho de 2005, e a Deliberação CVM nº 507, de 10 de julho de 2006."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol054.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol054.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol054consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 54
 

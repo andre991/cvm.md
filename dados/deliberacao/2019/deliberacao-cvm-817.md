@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-817"
+id: "cvm:deliberacao:817"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "817"
 titulo: "Deliberação CVM 817"
+data: "2019-04-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação CVM nº 559, de 18 de novembro de 2008."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli817.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-04-18"
 data_publicacao_dou: "2019-04-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação CVM nº 559, de 18 de novembro de 2008."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli817.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli817.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 817
 

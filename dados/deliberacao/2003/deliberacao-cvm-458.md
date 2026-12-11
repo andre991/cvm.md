@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-458"
+id: "cvm:deliberacao:458"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "458"
 titulo: "Deliberação CVM 458"
+data: "2003-04-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece procedimentos para arrolamento de bens e direitos previsto no Decreto no 70.235/72 que dispõe sobre o Processo Administrativo Fiscal, modificado pela Lei 10.522/02"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-04-29"
 data_publicacao_dou: "2003-05-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece procedimentos para arrolamento de bens e direitos previsto no Decreto no 70.235/72 que dispõe sobre o Processo Administrativo Fiscal, modificado pela Lei 10.522/02"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli458.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli458.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 458
 

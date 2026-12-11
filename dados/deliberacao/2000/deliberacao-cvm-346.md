@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-346"
+id: "cvm:deliberacao:346"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "346"
 titulo: "Deliberação CVM 346"
+data: "2000-06-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Eugênio Kirchner, Teresinha Schmidt Dal Paz, Norival Krueger, Rogério Alves da Rocha, Sylvio Carlos Sobrosa Rocha, Rita Isabel Rocha, Leandro Tadeu Silvestrini, Sergio Aidar, Luiz Ildefonso Augusto da Silva, Vicente João Gomes, Paulo Volni Broering Filho, Sergio Augusto Gomes Coelho, Coracy Machado Kern, Fabio de Souza Neto, Valdir Luis Berticelli, Eleda Toigo Berticelli, Manoel Marques de Souto Nóbrega, Almério de Oliveira Nóbrega, Joaquim Carlota Junior, Susanna Ribeiro Dornelles, Ronan Bernardes Galdino, Walfredo Barbosa Oliveira, Romero Maranhão Carneiro, Sebastião Cândido Dos Santos, Protec Projetos Técnicos e Obras de Engenharia Ltda. e Jr Repres Com Ass Int Neg Mobiliários Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli346.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-30"
 data_publicacao_dou: "2000-07-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Eugênio Kirchner, Teresinha Schmidt Dal Paz, Norival Krueger, Rogério Alves da Rocha, Sylvio Carlos Sobrosa Rocha, Rita Isabel Rocha, Leandro Tadeu Silvestrini, Sergio Aidar, Luiz Ildefonso Augusto da Silva, Vicente João Gomes, Paulo Volni Broering Filho, Sergio Augusto Gomes Coelho, Coracy Machado Kern, Fabio de Souza Neto, Valdir Luis Berticelli, Eleda Toigo Berticelli, Manoel Marques de Souto Nóbrega, Almério de Oliveira Nóbrega, Joaquim Carlota Junior, Susanna Ribeiro Dornelles, Ronan Bernardes Galdino, Walfredo Barbosa Oliveira, Romero Maranhão Carneiro, Sebastião Cândido Dos Santos, Protec Projetos Técnicos e Obras de Engenharia Ltda. e Jr Repres Com Ass Int Neg Mobiliários Ltda. não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli346.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli346.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli346consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 346
 

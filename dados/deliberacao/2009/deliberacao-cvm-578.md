@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-578"
+id: "cvm:deliberacao:578"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "578"
 titulo: "Deliberação CVM 578"
+data: "2009-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Premium Intermediação, Administração e Participação Ltda e Srs. Ailton Rattis, Alexandre Audino Campos e Lucimara de Carvalho Gouveia."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli578.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-06-25"
 data_publicacao_dou: "2009-06-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Premium Intermediação, Administração e Participação Ltda e Srs. Ailton Rattis, Alexandre Audino Campos e Lucimara de Carvalho Gouveia."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli578.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli578.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 578
 

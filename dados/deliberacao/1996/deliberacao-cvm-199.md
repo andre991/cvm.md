@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-199"
+id: "cvm:deliberacao:199"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "199"
 titulo: "Deliberação CVM 199"
+data: "1996-08-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Composição da Comissão Consultiva de Assuntos Internacionais. Altera a Deliberação 186/95."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli199.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-29"
 data_publicacao_dou: "1996-09-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Composição da Comissão Consultiva de Assuntos Internacionais. Altera a Deliberação 186/95."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli199.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli199.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 199
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-601"
+id: "cvm:instrucao:601"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "601"
 titulo: "Instrução CVM 601"
+data: "2018-08-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos às Instruções CVM nº 400, de 29 de dezembro de 2003, e nº 476, de 16 de janeiro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst601.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-23"
 data_publicacao_dou: "2018-08-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos às Instruções CVM nº 400, de 29 de dezembro de 2003, e nº 476, de 16 de janeiro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst601.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst601.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 601
 

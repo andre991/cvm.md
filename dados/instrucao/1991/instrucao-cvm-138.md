@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-138"
+id: "cvm:instrucao:138"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "138"
 titulo: "Instrução CVM 138"
-data_assinatura: "1991-01-16"
+data: "1991-01-16"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. (Publicada no DOU de 18/01/91)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst138.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-01-16"
 ementa: "Altera dispositivos da Instrução 64/87, que dispõe sobre os procedimentos para elaboração e publicação de demonstrações contábeis complementares, em moeda de capacidade aquisitiva constante, para pleno atendimento ao Princípio do Denominador Comum Monetário. (Publicada no DOU de 18/01/91)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst138.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst138.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 138
 

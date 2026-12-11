@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-28"
+id: "cvm:resolucao:28"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "28"
 titulo: "Resolução CVM 28"
+data: "2021-04-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC para Entidades em Liquidação. (Retificada no DOU de 20.04.2021 e de 22.04.2021)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol028.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-04-16"
 data_publicacao_dou: "2021-04-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC para Entidades em Liquidação. (Retificada no DOU de 20.04.2021 e de 22.04.2021)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol028.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol028.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 28
 

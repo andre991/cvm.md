@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-113"
+id: "cvm:instrucao:113"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "113"
 titulo: "Instrução CVM 113"
+data: "1990-03-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre multa cominatória."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst113.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-03-13"
 data_publicacao_dou: "1990-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre multa cominatória."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst113.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst113.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst113consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 113
 

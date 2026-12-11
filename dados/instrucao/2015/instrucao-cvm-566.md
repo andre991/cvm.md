@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-566"
+id: "cvm:instrucao:566"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "566"
 titulo: "Instrução CVM 566"
+data: "2015-07-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de nota promissória. Altera o Anexo II da Instrução 400/03. Revoga as instruções 134/90, 155/91, 422/05, 429/06 e os arts. 4° e 11 da instrução 554/14."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst566.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-07-31"
 data_publicacao_dou: "2015-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de nota promissória. Altera o Anexo II da Instrução 400/03. Revoga as instruções 134/90, 155/91, 422/05, 429/06 e os arts. 4° e 11 da instrução 554/14."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst566.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst566.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst566consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 566
 

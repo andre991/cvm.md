@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-363"
+id: "cvm:instrucao:363"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "363"
 titulo: "Instrução CVM 363"
+data: "2002-04-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "ALTERA a Instrução 209/94, que dispõe sobre o conceito de empresa emergente dos Fundos. (Retificada no DOU de 08.04.02)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst363.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-04-02"
 data_publicacao_dou: "2002-04-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "ALTERA a Instrução 209/94, que dispõe sobre o conceito de empresa emergente dos Fundos. (Retificada no DOU de 08.04.02)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst363.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst363.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 363
 

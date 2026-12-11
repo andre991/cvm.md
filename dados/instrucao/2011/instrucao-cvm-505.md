@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-505"
+id: "cvm:instrucao:505"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "505"
 titulo: "Instrução CVM 505"
+data: "2011-09-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários em mercados regulamentados de valores mobiliários. Revoga as Instruções 122/90; 348/01; 387/03; 395/03; 437/06; os arts. 1º e 2º da Instrução 419/05 e a Deliberação 372/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst505.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-27"
 data_publicacao_dou: "2011-09-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários em mercados regulamentados de valores mobiliários. Revoga as Instruções 122/90; 348/01; 387/03; 395/03; 437/06; os arts. 1º e 2º da Instrução 419/05 e a Deliberação 372/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst505.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst505.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst505consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 505
 

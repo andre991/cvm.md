@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-542"
+id: "cvm:instrucao:542"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "542"
 titulo: "Instrução CVM 542"
+data: "2013-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de custódia de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst542.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-12-04"
 data_publicacao_dou: "2013-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de custódia de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst542.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst542.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst542consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 542
 

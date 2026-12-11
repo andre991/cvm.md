@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-149"
+id: "cvm:resolucao:149"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "149"
 titulo: "Resolução CVM 149"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Interpretação Técnica ICPC 23 do Comitê de Pronunciamentos Contábeis – CPC, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Interpretação Técnica ICPC 23 do Comitê de Pronunciamentos Contábeis – CPC, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol149.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol149.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 149
 

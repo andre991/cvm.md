@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-417"
+id: "cvm:instrucao:417"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "417"
 titulo: "Instrução CVM 417"
+data: "2005-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastramento de bancos comerciais e bancos múltiplos sem carteira de investimento na CVM. (Retificada no DOU de 05.04.05)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-03-29"
 data_publicacao_dou: "2005-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastramento de bancos comerciais e bancos múltiplos sem carteira de investimento na CVM. (Retificada no DOU de 05.04.05)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst417.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst417.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 417
 

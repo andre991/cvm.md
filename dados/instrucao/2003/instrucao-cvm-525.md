@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-525"
+id: "cvm:instrucao:525"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "525"
 titulo: "Instrução CVM 525"
+data: "2003-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos das Instruções 400/03 e 480/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst525.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-12-29"
 data_publicacao_dou: "2012-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos das Instruções 400/03 e 480/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst525.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst525.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 525
 

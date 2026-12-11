@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-531"
+id: "cvm:instrucao:531"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "531"
 titulo: "Instrução CVM 531"
+data: "2013-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 356/01 e da Instrução 400/03. Revoga o § 7º do art. 40 da Instrução 356/01."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst531.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-02-06"
 data_publicacao_dou: "2013-02-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 356/01 e da Instrução 400/03. Revoga o § 7º do art. 40 da Instrução 356/01."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst531.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst531.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 531
 

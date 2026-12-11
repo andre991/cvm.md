@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-615"
+id: "cvm:instrucao:615"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "615"
 titulo: "Instrução CVM 615"
+data: "2019-10-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e revoga dispositivos das Instruções CVM 153, de 24 de julho de 1991; 186, de 17 de março de 1992; 227, de 23 de dezembro de 1994; 279, de 14 de maio de 1998; 356, de 17 de dezembro de 2001; 359, de 22 de janeiro de 2002; 398, de 28 de outubro de 2003; 399, de 21 de novembro 2003; 462, de 26 de novembro de 2007; 472, de 31 de outubro de 2008; 555, de 17 de dezembro de 2014 e 578, de 30 de agosto de 2016."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst615.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-10-02"
 data_publicacao_dou: "2019-10-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e revoga dispositivos das Instruções CVM 153, de 24 de julho de 1991; 186, de 17 de março de 1992; 227, de 23 de dezembro de 1994; 279, de 14 de maio de 1998; 356, de 17 de dezembro de 2001; 359, de 22 de janeiro de 2002; 398, de 28 de outubro de 2003; 399, de 21 de novembro 2003; 462, de 26 de novembro de 2007; 472, de 31 de outubro de 2008; 555, de 17 de dezembro de 2014 e 578, de 30 de agosto de 2016."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst615.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst615.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst615consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 615
 

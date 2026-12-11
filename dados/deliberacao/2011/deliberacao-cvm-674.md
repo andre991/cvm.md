@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-674"
+id: "cvm:deliberacao:674"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "674"
 titulo: "Deliberação CVM 674"
+data: "2011-10-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Powerinvest Negócios & Participações Ltda., Sr. Marcos Antônio Lopes e Sra. Carla Cristiane Moretti Lopes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli674.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-10-26"
 data_publicacao_dou: "2011-10-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Powerinvest Negócios & Participações Ltda., Sr. Marcos Antônio Lopes e Sra. Carla Cristiane Moretti Lopes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli674.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli674.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 674
 

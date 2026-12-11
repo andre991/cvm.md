@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-336"
+id: "cvm:instrucao:336"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "336"
 titulo: "Instrução CVM 336"
+data: "2000-05-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 302/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst336.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-05-15"
 data_publicacao_dou: "2000-05-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 302/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst336.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst336.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 336
 

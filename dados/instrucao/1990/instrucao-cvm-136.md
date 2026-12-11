@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-136"
+id: "cvm:instrucao:136"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "136"
 titulo: "Instrução CVM 136"
+data: "1990-12-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as anuidades a serem pagas pelas sociedades beneficiárias de recursos oriundos de incentivos fiscais. Revoga a Instrução 133/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-12-05"
 data_publicacao_dou: "1990-12-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as anuidades a serem pagas pelas sociedades beneficiárias de recursos oriundos de incentivos fiscais. Revoga a Instrução 133/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst136.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst136.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 136
 

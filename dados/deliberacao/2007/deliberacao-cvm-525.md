@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-525"
+id: "cvm:deliberacao:525"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "525"
 titulo: "Deliberação CVM 525"
+data: "2007-09-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a obrigatoriedade de identificação dos acionistas, conforme elencados no caput do art. 12 da Instrução 358/02, de companhias abertas e estrangeiras, até o nível das pessoas físicas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli525.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-09-05"
 data_publicacao_dou: "2007-09-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a obrigatoriedade de identificação dos acionistas, conforme elencados no caput do art. 12 da Instrução 358/02, de companhias abertas e estrangeiras, até o nível das pessoas físicas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli525.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli525.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 525
 

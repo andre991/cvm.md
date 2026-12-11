@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-136"
+id: "cvm:deliberacao:136"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "136"
 titulo: "Deliberação CVM 136"
+data: "1991-10-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os limites vinculados ao volume de exportações das cias. emissoras de debêntures com cláusula de variação cambial."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-10-23"
 data_publicacao_dou: "1991-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os limites vinculados ao volume de exportações das cias. emissoras de debêntures com cláusula de variação cambial."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli136.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli136.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 136
 

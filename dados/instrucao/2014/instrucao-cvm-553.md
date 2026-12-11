@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-553"
+id: "cvm:instrucao:553"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "553"
 titulo: "Instrução CVM 553"
+data: "2014-10-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 301/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst553.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-10-16"
 data_publicacao_dou: "2014-10-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 301/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst553.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst553.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 553
 

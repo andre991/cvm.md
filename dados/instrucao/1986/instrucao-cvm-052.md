@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-52"
+id: "cvm:instrucao:52"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "52"
 titulo: "Instrução CVM 52"
+data: "1986-06-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a Correção Monetária complementar com base na OTN de Cz$ 106,40 (cento e quarenta e seis cruzados e quarenta centavos)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst052.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-06-18"
 data_publicacao_dou: "1986-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a Correção Monetária complementar com base na OTN de Cz$ 106,40 (cento e quarenta e seis cruzados e quarenta centavos)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst052.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst052.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 52
 

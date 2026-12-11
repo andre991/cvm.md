@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-108"
+id: "cvm:deliberacao:108"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "108"
 titulo: "Deliberação CVM 108"
-data_assinatura: "1991-03-07"
+data: "1991-03-07"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, em parte, a Deliberação 83/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-03-07"
 ementa: "Altera, em parte, a Deliberação 83/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli108.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli108.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 108
 

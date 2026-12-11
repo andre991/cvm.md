@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-184"
+id: "cvm:instrucao:184"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "184"
 titulo: "Instrução CVM 184"
+data: "1992-02-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 179/92 e dá outras providências (fluxo de informações para acompanhamento de mercado)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-19"
 data_publicacao_dou: "1992-02-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 179/92 e dá outras providências (fluxo de informações para acompanhamento de mercado)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst184.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst184.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 184
 

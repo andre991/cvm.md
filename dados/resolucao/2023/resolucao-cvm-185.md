@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-185"
+id: "cvm:resolucao:185"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "185"
 titulo: "Resolução CVM 185"
+data: "2023-07-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 9, de 27 de outubro de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-07-12"
 data_publicacao_dou: "2023-07-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 9, de 27 de outubro de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol185.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol185.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 185
 

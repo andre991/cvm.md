@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-462"
+id: "cvm:deliberacao:462"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "462"
 titulo: "Deliberação CVM 462"
+data: "2003-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estrutura da CVM. Revoga as Deliberações 236/97; 401/01; 410/01; 432/02; 441/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-22"
 data_publicacao_dou: "2003-07-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estrutura da CVM. Revoga as Deliberações 236/97; 401/01; 410/01; 432/02; 441/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli462.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli462.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 462
 

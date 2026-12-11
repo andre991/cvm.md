@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-125"
+id: "cvm:instrucao:125"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "125"
 titulo: "Instrução CVM 125"
+data: "1990-07-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o § 4º do art. 6º da Instrução 117/90 (carteira própria sociedades corretoras) e o inciso IV do art. 1º da Instrução 113/90 (multa cominatória)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst125.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-07-04"
 data_publicacao_dou: "1990-07-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o § 4º do art. 6º da Instrução 117/90 (carteira própria sociedades corretoras) e o inciso IV do art. 1º da Instrução 113/90 (multa cominatória)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst125.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst125.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 125
 

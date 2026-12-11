@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-30"
+id: "cvm:resolucao:30"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "30"
 titulo: "Resolução CVM 30"
+data: "2021-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente e revoga a Instrução CVM nº 539, de 13 de novembro de 2013."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-11"
 data_publicacao_dou: "2021-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o dever de verificação da adequação dos produtos, serviços e operações ao perfil do cliente e revoga a Instrução CVM nº 539, de 13 de novembro de 2013."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol030.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol030.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol030consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 30
 

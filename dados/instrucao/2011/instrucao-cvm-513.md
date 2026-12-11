@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-513"
+id: "cvm:instrucao:513"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "513"
 titulo: "Instrução CVM 513"
+data: "2011-12-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera artigo da Instrução 427/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst513.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-26"
 data_publicacao_dou: "2011-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera artigo da Instrução 427/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst513.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst513.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 513
 

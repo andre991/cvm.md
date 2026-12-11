@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-19"
+id: "cvm:instrucao:19"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "19"
 titulo: "Instrução CVM 19"
+data: "1981-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o mercado futuro de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst019.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1981-12-11"
 data_publicacao_dou: "1981-12-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o mercado futuro de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst019.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst019.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 19
 

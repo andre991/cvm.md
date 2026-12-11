@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-187"
+id: "cvm:instrucao:187"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "187"
 titulo: "Instrução CVM 187"
+data: "1992-04-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização monetária das demonstrações contábeis, a partir de janeiro de 1992. Revoga a Deliberação 139/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-04-28"
 data_publicacao_dou: "1992-04-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização monetária das demonstrações contábeis, a partir de janeiro de 1992. Revoga a Deliberação 139/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst187.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst187.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 187
 

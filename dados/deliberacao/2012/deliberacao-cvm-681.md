@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-681"
+id: "cvm:deliberacao:681"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "681"
 titulo: "Deliberação CVM 681"
+data: "2012-07-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Platz Empreendimentos e Administradora Ltda e Sr. Felipe Ferreira Franco Neto."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli681.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-07-31"
 data_publicacao_dou: "2012-08-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Platz Empreendimentos e Administradora Ltda e Sr. Felipe Ferreira Franco Neto."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli681.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli681.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 681
 

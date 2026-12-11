@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-418"
+id: "cvm:deliberacao:418"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "418"
 titulo: "Deliberação CVM 418"
+data: "2001-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que foi suspensa a distribuição pública de Cédulas de Produto Rural Financeira de emissão da Bawman Agropecuária e Comercial S.A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli418.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-12-11"
 data_publicacao_dou: "2002-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que foi suspensa a distribuição pública de Cédulas de Produto Rural Financeira de emissão da Bawman Agropecuária e Comercial S.A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli418.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli418.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 418
 

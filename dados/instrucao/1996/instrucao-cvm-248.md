@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-248"
+id: "cvm:instrucao:248"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "248"
 titulo: "Instrução CVM 248"
+data: "1996-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e a divulgação de demonstrações financeiras e informações trimestrais adaptadas às disposições contidas nos arts. 4º e 5º da Lei 9.249/95. Revoga o art. 1º da Instrução 191/92. Revoga a Instrução 201/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst248.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-03-29"
 data_publicacao_dou: "1996-03-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e a divulgação de demonstrações financeiras e informações trimestrais adaptadas às disposições contidas nos arts. 4º e 5º da Lei 9.249/95. Revoga o art. 1º da Instrução 191/92. Revoga a Instrução 201/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst248.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst248.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 248
 

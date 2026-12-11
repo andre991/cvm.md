@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-171"
+id: "cvm:resolucao:171"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "171"
 titulo: "Resolução CVM 171"
+data: "2022-10-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 54, de 20 de outubro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol171.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-10-27"
 data_publicacao_dou: "2022-10-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 54, de 20 de outubro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol171.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol171.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 171
 

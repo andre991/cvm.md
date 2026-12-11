@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-372"
+id: "cvm:deliberacao:372"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "372"
 titulo: "Deliberação CVM 372"
+data: "2001-01-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Contratação irregular de agenciadores no mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli372.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-01-23"
 data_publicacao_dou: "2001-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Contratação irregular de agenciadores no mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli372.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli372.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 372
 

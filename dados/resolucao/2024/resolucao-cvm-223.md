@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-223"
+id: "cvm:resolucao:223"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "223"
 titulo: "Resolução CVM 223"
+data: "2024-12-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação Técnica OCPC 10 – Créditos de Carbono, Permissões de Emissões ( allowances) e Créditos de Descarbonização (CBIO)."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol223.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-12-16"
 data_publicacao_dou: "2024-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação Técnica OCPC 10 – Créditos de Carbono, Permissões de Emissões ( allowances) e Créditos de Descarbonização (CBIO)."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol223.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol223.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 223
 

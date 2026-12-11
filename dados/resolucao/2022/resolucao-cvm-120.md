@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-120"
+id: "cvm:resolucao:120"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "120"
 titulo: "Resolução CVM 120"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 39 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Apresentação. (Retificada no DOU de 08.07.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 39 do Comitê de Pronunciamentos Contábeis – CPC, que trata de Instrumentos Financeiros: Apresentação. (Retificada no DOU de 08.07.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol120.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol120.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 120
 

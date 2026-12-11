@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-736"
+id: "cvm:deliberacao:736"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "736"
 titulo: "Deliberação CVM 736"
+data: "2015-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM 498/06."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli736.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-06-23"
 data_publicacao_dou: "2015-06-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM 498/06."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli736.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli736.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 736
 

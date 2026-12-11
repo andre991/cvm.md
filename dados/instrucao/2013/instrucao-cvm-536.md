@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-536"
+id: "cvm:instrucao:536"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "536"
 titulo: "Instrução CVM 536"
+data: "2013-08-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta dispositivo à Instrução 409/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst536.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-08-23"
 data_publicacao_dou: "2013-08-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta dispositivo à Instrução 409/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst536.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst536.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 536
 

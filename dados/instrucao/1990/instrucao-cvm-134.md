@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-134"
+id: "cvm:instrucao:134"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "134"
 titulo: "Instrução CVM 134"
+data: "1990-02-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca da emissão de nota promissória para distribuição pública."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-02-01"
 data_publicacao_dou: "1990-11-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca da emissão de nota promissória para distribuição pública."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst134.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst134consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 134
 

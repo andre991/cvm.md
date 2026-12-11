@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-40"
+id: "cvm:instrucao:40"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "40"
 titulo: "Instrução CVM 40"
+data: "1984-11-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição e funcionamento de Clubes de Investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-11-07"
 data_publicacao_dou: "1984-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição e funcionamento de Clubes de Investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst040.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst040consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 40
 

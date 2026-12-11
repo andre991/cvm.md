@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-618"
+id: "cvm:instrucao:618"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "618"
 titulo: "Instrução CVM 618"
+data: "2020-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o prazo de entrada em vigor de dispositivos da Instrução CVM nº 612, de 21 de agosto de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-01-28"
 data_publicacao_dou: "2020-01-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o prazo de entrada em vigor de dispositivos da Instrução CVM nº 612, de 21 de agosto de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst618.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst618.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 618
 

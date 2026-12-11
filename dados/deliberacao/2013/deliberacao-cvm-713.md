@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-713"
+id: "cvm:deliberacao:713"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "713"
 titulo: "Deliberação CVM 713"
+data: "2013-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Gerabank Administração de Investimentos Ltda e o Sr. Valdinei Antonio Domingues Bonetti."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli713.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-07-23"
 data_publicacao_dou: "2013-07-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Gerabank Administração de Investimentos Ltda e o Sr. Valdinei Antonio Domingues Bonetti."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli713.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli713.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 713
 

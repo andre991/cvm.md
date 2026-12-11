@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-98"
+id: "cvm:instrucao:98"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "98"
 titulo: "Instrução CVM 98"
+data: "1989-06-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "PRORROGA por 90 dias o prazo previsto no parágrafo único do art. 26 da Instrução 92/88. (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-06-02"
 data_publicacao_dou: "1989-06-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "PRORROGA por 90 dias o prazo previsto no parágrafo único do art. 26 da Instrução 92/88. (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst098.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst098.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 98
 

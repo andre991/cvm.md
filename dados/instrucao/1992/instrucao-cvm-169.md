@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-169"
+id: "cvm:instrucao:169"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "169"
 titulo: "Instrução CVM 169"
+data: "1992-01-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidores institucionais estrangeiros que venham a constituir carteira de títulos e valores mobiliários no País, de que trata o Regulamento Anexo IV à Resolução CMN nº 1.289/87, aprovado pela Resolução CMN nº 1.832/91 e dá outras providências. Revoga a Instrução 160/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst169.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-02"
 data_publicacao_dou: "1992-01-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro, na Comissão de Valores Mobiliários, de investidores institucionais estrangeiros que venham a constituir carteira de títulos e valores mobiliários no País, de que trata o Regulamento Anexo IV à Resolução CMN nº 1.289/87, aprovado pela Resolução CMN nº 1.832/91 e dá outras providências. Revoga a Instrução 160/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst169.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst169.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 169
 

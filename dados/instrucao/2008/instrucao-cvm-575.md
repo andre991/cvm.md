@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-575"
+id: "cvm:instrucao:575"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "575"
 titulo: "Instrução CVM 575"
+data: "2008-08-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 471, de 8 de agosto de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst575.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-08-08"
 data_publicacao_dou: "2016-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 471, de 8 de agosto de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst575.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst575.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 575
 

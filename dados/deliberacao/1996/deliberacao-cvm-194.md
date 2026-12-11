@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-194"
+id: "cvm:deliberacao:194"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "194"
 titulo: "Deliberação CVM 194"
+data: "1996-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de que trata o art. 19 da Lei 6.385/76, no caso que especifica."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli194.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-08-14"
 data_publicacao_dou: "1996-08-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de que trata o art. 19 da Lei 6.385/76, no caso que especifica."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli194.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli194.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 194
 

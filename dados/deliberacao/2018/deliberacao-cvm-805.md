@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-805"
+id: "cvm:deliberacao:805"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "805"
 titulo: "Deliberação CVM 805"
+data: "2018-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 42 do Comitê de Pronunciamentos Contábeis, que trata de contabilidade em economia hiperinflacionária."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-12-27"
 data_publicacao_dou: "2018-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 42 do Comitê de Pronunciamentos Contábeis, que trata de contabilidade em economia hiperinflacionária."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli805.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli805.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 805
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-12"
+id: "cvm:resolucao:12"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "12"
 titulo: "Resolução CVM 12"
+data: "2020-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Clubes de Investimento."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol012.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-11-18"
 data_publicacao_dou: "2020-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Clubes de Investimento."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol012.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol012.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 12
 

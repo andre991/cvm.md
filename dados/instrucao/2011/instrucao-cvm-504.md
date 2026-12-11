@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-504"
+id: "cvm:instrucao:504"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "504"
 titulo: "Instrução CVM 504"
+data: "2011-09-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst504.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-21"
 data_publicacao_dou: "2011-09-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst504.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst504.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst504consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 504
 

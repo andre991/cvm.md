@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-247"
+id: "cvm:instrucao:247"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "247"
 titulo: "Instrução CVM 247"
+data: "1996-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas, para o pleno atendimento aos Princípios Fundamentais de Contabilidade. Revoga as Instruções 01/78; 15/80; 30/84. Revoga o art. 2º da Instrução 170/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst247.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-03-27"
 data_publicacao_dou: "1996-03-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a avaliação de investimentos em sociedades coligadas e controladas e sobre os procedimentos para elaboração e divulgação das demonstrações contábeis consolidadas, para o pleno atendimento aos Princípios Fundamentais de Contabilidade. Revoga as Instruções 01/78; 15/80; 30/84. Revoga o art. 2º da Instrução 170/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst247.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst247.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst247consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 247
 

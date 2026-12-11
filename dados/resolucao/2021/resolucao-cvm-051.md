@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-51"
+id: "cvm:resolucao:51"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "51"
 titulo: "Resolução CVM 51"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Instrução CVM nº 510, de 5 de dezembro de 2011. (Retificada no DOU de 18.03.2022)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol051.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Instrução CVM nº 510, de 5 de dezembro de 2011. (Retificada no DOU de 18.03.2022)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol051.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol051.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol051consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 51
 

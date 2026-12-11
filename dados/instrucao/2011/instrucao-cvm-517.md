@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-517"
+id: "cvm:instrucao:517"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "517"
 titulo: "Instrução CVM 517"
+data: "2011-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 472/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst517.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-29"
 data_publicacao_dou: "2011-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 472/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst517.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst517.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 517
 

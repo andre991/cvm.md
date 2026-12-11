@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-142"
+id: "cvm:deliberacao:142"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "142"
 titulo: "Deliberação CVM 142"
+data: "1992-02-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o dever, do administrador de carteira de valores mobiliários, de fornecer a CVM, informações relativas às operações realizadas nos mercados a vista e derivativos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-04"
 data_publicacao_dou: "1992-02-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o dever, do administrador de carteira de valores mobiliários, de fornecer a CVM, informações relativas às operações realizadas nos mercados a vista e derivativos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli142.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli142.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 142
 

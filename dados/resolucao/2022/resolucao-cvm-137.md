@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-137"
+id: "cvm:resolucao:137"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "137"
 titulo: "Resolução CVM 137"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica o Pronunciamento Técnico CPC 08(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre custos de transação e prêmios na emissão de títulos e valores mobiliários. (Retificada no DOU de 22.06.2022)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica o Pronunciamento Técnico CPC 08(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre custos de transação e prêmios na emissão de títulos e valores mobiliários. (Retificada no DOU de 22.06.2022)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol137.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol137.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 137
 

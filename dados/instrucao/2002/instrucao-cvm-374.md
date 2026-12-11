@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-374"
+id: "cvm:instrucao:374"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "374"
 titulo: "Instrução CVM 374"
+data: "2002-08-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta o parágrafo único ao art. 4º da Instrução 303/99. (Retificada no DOU de 12.08.02)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst374.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-08-06"
 data_publicacao_dou: "2002-08-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta o parágrafo único ao art. 4º da Instrução 303/99. (Retificada no DOU de 12.08.02)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst374.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst374.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 374
 

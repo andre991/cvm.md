@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-109"
+id: "cvm:deliberacao:109"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "109"
 titulo: "Deliberação CVM 109"
-data_assinatura: "1991-03-07"
+data: "1991-03-07"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Transfere para Brasília-DF, a partir desta data, os componentes organizacionais que menciona."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-03-07"
 ementa: "Transfere para Brasília-DF, a partir desta data, os componentes organizacionais que menciona."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli109.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli109.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 109
 

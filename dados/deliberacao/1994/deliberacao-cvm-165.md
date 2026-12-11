@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-165"
+id: "cvm:deliberacao:165"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "165"
 titulo: "Deliberação CVM 165"
+data: "1994-03-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o estorno da Reserva de Reavaliação nos casos de descontinuidade dos bens reavaliados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli165.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-03-01"
 data_publicacao_dou: "1994-03-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o estorno da Reserva de Reavaliação nos casos de descontinuidade dos bens reavaliados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli165.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli165.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 165
 

@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-88"
+id: "cvm:resolucao:88"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "88"
 titulo: "Resolução CVM 88"
+data: "2022-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo e revoga a Instrução CVM nº 588, de 13 de julho de 2017. (Retificada no DOU de 04.05.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol088.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-04-27"
 data_publicacao_dou: "2022-04-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de valores mobiliários de emissão de sociedades empresárias de pequeno porte realizada com dispensa de registro por meio de plataforma eletrônica de investimento participativo e revoga a Instrução CVM nº 588, de 13 de julho de 2017. (Retificada no DOU de 04.05.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol088.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol088.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol088consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 88
 

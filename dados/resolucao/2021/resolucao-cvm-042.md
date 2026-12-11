@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-42"
+id: "cvm:resolucao:42"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "42"
 titulo: "Resolução CVM 42"
+data: "2021-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 50 – Contratos de Seguros."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol042.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-07-22"
 data_publicacao_dou: "2021-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 50 – Contratos de Seguros."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol042.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol042.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 42
 

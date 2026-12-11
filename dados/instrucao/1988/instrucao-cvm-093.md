@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-93"
+id: "cvm:instrucao:93"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "93"
 titulo: "Instrução CVM 93"
+data: "1988-12-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina o funcionamento do mercado de balcão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst093.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-12-26"
 data_publicacao_dou: "1988-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina o funcionamento do mercado de balcão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst093.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst093.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 93
 

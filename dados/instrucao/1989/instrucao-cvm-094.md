@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-94"
+id: "cvm:instrucao:94"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "94"
 titulo: "Instrução CVM 94"
+data: "1989-01-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta parágrafo único ao art. 11 da Instrução 82/88, que dispõe sobre a administração de carteira de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst094.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-01-04"
 data_publicacao_dou: "1989-01-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta parágrafo único ao art. 11 da Instrução 82/88, que dispõe sobre a administração de carteira de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst094.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst094.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 94
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-485"
+id: "cvm:deliberacao:485"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "485"
 titulo: "Deliberação CVM 485"
+data: "2005-07-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Deliberação 61/88."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-07-26"
 data_publicacao_dou: "2005-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Deliberação 61/88."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli485.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli485.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 485
 

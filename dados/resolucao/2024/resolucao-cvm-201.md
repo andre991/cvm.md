@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-201"
+id: "cvm:resolucao:201"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "201"
 titulo: "Resolução CVM 201"
+data: "2024-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol201.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-03-27"
 data_publicacao_dou: "2024-03-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 24, de 5 de março de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol201.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol201.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 201
 

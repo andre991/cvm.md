@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-172"
+id: "cvm:deliberacao:172"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "172"
 titulo: "Deliberação CVM 172"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Composição da Comissão Consultiva sobre Normas Contábeis. Altera o item II da Deliberação 161/94."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli172.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "1994-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Composição da Comissão Consultiva sobre Normas Contábeis. Altera o item II da Deliberação 161/94."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli172.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli172.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 172
 

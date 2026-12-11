@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-591"
+id: "cvm:deliberacao:591"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "591"
 titulo: "Deliberação CVM 591"
+data: "2009-08-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com o Mercado e Intermediários para suspender atividades de intermediação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 15 da Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli591.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-08-11"
 data_publicacao_dou: "2009-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com o Mercado e Intermediários para suspender atividades de intermediação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos do artigo 15 da Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli591.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli591.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 591
 

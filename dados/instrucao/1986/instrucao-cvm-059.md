@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-59"
+id: "cvm:instrucao:59"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "59"
 titulo: "Instrução CVM 59"
+data: "1986-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a obrigatoriedade de elaboração e publicação da demonstração das mutações do patrimônio líquido pelas companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst059.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-12-22"
 data_publicacao_dou: "1986-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a obrigatoriedade de elaboração e publicação da demonstração das mutações do patrimônio líquido pelas companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst059.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst059.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 59
 

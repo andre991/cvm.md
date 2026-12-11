@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-161"
+id: "cvm:deliberacao:161"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "161"
 titulo: "Deliberação CVM 161"
+data: "1994-01-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria Comissão Consultiva sobre Normas Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli161.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-01-27"
 data_publicacao_dou: "1994-02-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria Comissão Consultiva sobre Normas Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli161.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli161.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 161
 

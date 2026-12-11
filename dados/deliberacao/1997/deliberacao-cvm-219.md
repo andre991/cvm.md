@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-219"
+id: "cvm:deliberacao:219"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "219"
 titulo: "Deliberação CVM 219"
+data: "1997-08-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina a imediata suspensão do exercício das atividades de intermediação no mercado de valores mobiliários da New Way Técnicas Administrativas Assessoria e Planejamento Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli219.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-08-07"
 data_publicacao_dou: "1997-08-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina a imediata suspensão do exercício das atividades de intermediação no mercado de valores mobiliários da New Way Técnicas Administrativas Assessoria e Planejamento Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli219.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli219.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 219
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-646"
+id: "cvm:deliberacao:646"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "646"
 titulo: "Deliberação CVM 646"
+data: "2010-12-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 07(R1) do Comitê de Pronunciamentos Contábeis, que trata de subvenção e assistência governamentais. Revoga a Deliberação 555/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-02"
 data_publicacao_dou: "2010-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 07(R1) do Comitê de Pronunciamentos Contábeis, que trata de subvenção e assistência governamentais. Revoga a Deliberação 555/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli646.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli646.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 646
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-416"
+id: "cvm:deliberacao:416"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "416"
 titulo: "Deliberação CVM 416"
+data: "2001-12-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Adauto Medeiros Ribeiro e Liliane Muniz da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli416.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-12-04"
 data_publicacao_dou: "2002-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Adauto Medeiros Ribeiro e Liliane Muniz da Silva não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli416.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli416.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 416
 

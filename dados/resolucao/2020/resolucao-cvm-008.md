@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-8"
+id: "cvm:resolucao:8"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "8"
 titulo: "Resolução CVM 8"
+data: "2020-10-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as ofertas públicas de distribuição de Certificado de Operações Estruturadas – COE e dos títulos de crédito Letra Financeira – LF e Letra Imobiliária Garantida – LIG realizadas com dispensa de registro, altera dispositivos da Instrução CVM nº 400, de 29 dezembro de 2003, da Instrução CVM nº 476, de 16 de janeiro de 2009, da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 541, de 20 de dezembro de 2013, e revoga a Instrução CVM nº 569, de 14 de outubro de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol008.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-10-14"
 data_publicacao_dou: "2020-10-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as ofertas públicas de distribuição de Certificado de Operações Estruturadas – COE e dos títulos de crédito Letra Financeira – LF e Letra Imobiliária Garantida – LIG realizadas com dispensa de registro, altera dispositivos da Instrução CVM nº 400, de 29 dezembro de 2003, da Instrução CVM nº 476, de 16 de janeiro de 2009, da Instrução CVM nº 480, de 7 de dezembro de 2009, e da Instrução CVM nº 541, de 20 de dezembro de 2013, e revoga a Instrução CVM nº 569, de 14 de outubro de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol008.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol008consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 8
 

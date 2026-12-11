@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-355"
+id: "cvm:deliberacao:355"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "355"
 titulo: "Deliberação CVM 355"
+data: "2000-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Elenca exigências a serem cumpridas pela Odebrecht S.A. por força da suspensão da oferta pública de compra de ações."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli355.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-08-31"
 data_publicacao_dou: "2000-09-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Elenca exigências a serem cumpridas pela Odebrecht S.A. por força da suspensão da oferta pública de compra de ações."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli355.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli355.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 355
 

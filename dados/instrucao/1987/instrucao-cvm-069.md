@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-69"
+id: "cvm:instrucao:69"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "69"
 titulo: "Instrução CVM 69"
+data: "1987-09-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina a divulgação de Informações na Aquisição de Ações com Direito a Voto de companhia aberta. Revoga a Instrução 20/82."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst069.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-09-08"
 data_publicacao_dou: "1987-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina a divulgação de Informações na Aquisição de Ações com Direito a Voto de companhia aberta. Revoga a Instrução 20/82."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst069.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst069.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 69
 

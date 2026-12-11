@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-171"
+id: "cvm:deliberacao:171"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "171"
 titulo: "Deliberação CVM 171"
+data: "1994-08-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Esclarecimento às companhias acerca das disposições contidas nos artigos 52 da Lei 8.212/91 e 942 do Decreto 1.041/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli171.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-08-05"
 data_publicacao_dou: "1994-08-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Esclarecimento às companhias acerca das disposições contidas nos artigos 52 da Lei 8.212/91 e 942 do Decreto 1.041/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli171.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli171.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 171
 

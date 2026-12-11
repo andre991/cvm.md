@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-6"
+id: "cvm:instrucao:6"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "6"
 titulo: "Instrução CVM 6"
+data: "1979-02-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do Art. 11 da Lei nº 6385/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst006.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1979-02-19"
 data_publicacao_dou: "1979-03-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre hipótese de infração grave para efeito de aplicação de penalidades dos incisos I a VI do Art. 11 da Lei nº 6385/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst006.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst006.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 6
 

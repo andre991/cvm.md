@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-423"
+id: "cvm:deliberacao:423"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "423"
 titulo: "Deliberação CVM 423"
+data: "2002-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar João Savaris, Flávio Martins, Francisco de Assis da Silva, Jean Vanroo, João Carlos de Ávila Bortoncello, Joaquim Luiz Melo, Lizandro Oliveira Dias, Luiz Alberis Agostini, Paulo Henrique Fiuza Cruz, Sebastião Alves Vieira, Vani Antonio da Rosa, Elaine Cristina de Oliveira, Elira Maria Gotardo, Leonice Balestrin Moraes e Nelsi Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli423.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-03-05"
 data_publicacao_dou: "2002-03-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar João Savaris, Flávio Martins, Francisco de Assis da Silva, Jean Vanroo, João Carlos de Ávila Bortoncello, Joaquim Luiz Melo, Lizandro Oliveira Dias, Luiz Alberis Agostini, Paulo Henrique Fiuza Cruz, Sebastião Alves Vieira, Vani Antonio da Rosa, Elaine Cristina de Oliveira, Elira Maria Gotardo, Leonice Balestrin Moraes e Nelsi Engel não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli423.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli423.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 423
 

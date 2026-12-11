@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-659"
+id: "cvm:deliberacao:659"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "659"
 titulo: "Deliberação CVM 659"
+data: "2010-12-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli659.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-16"
 data_publicacao_dou: "2011-02-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a incorporação da Decisão 31/10 do Conselho do Mercado Comum (CMC) do MERCOSUL, aprovada no XL CMC de 16 de dezembro de 2010, que trata da Regulamentação Mínima do Mercado de Valores Mobiliários sobre a Elaboração e Divulgação das Demonstrações Financeiras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli659.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli659.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 659
 

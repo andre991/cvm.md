@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-396"
+id: "cvm:instrucao:396"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "396"
 titulo: "Instrução CVM 396"
+data: "2003-10-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o envio de informações, por companhias abertas, aos cotistas de Fundos Mútuos de Privatização - FGTS e de Clubes de Investimento - FGTS, cujas carteiras sejam compostas exclusivamente por valores mobiliários de sua emissão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-10-10"
 data_publicacao_dou: "2003-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o envio de informações, por companhias abertas, aos cotistas de Fundos Mútuos de Privatização - FGTS e de Clubes de Investimento - FGTS, cujas carteiras sejam compostas exclusivamente por valores mobiliários de sua emissão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst396.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst396.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 396
 

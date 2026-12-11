@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-528"
+id: "cvm:deliberacao:528"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "528"
 titulo: "Deliberação CVM 528"
+data: "2007-11-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - TDS System Ltda e Sr. Marco Aurélio Carvalho Côrtes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli528.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-11-23"
 data_publicacao_dou: "2007-11-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - TDS System Ltda e Sr. Marco Aurélio Carvalho Côrtes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli528.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli528.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 528
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-460"
+id: "cvm:instrucao:460"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "460"
 titulo: "Instrução CVM 460"
+data: "2007-10-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os Fundos de Investimento em Participações em Infra-Estrutura e altera a Instrução CVM nº 406/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst460.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-10-10"
 data_publicacao_dou: "2007-10-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os Fundos de Investimento em Participações em Infra-Estrutura e altera a Instrução CVM nº 406/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst460.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst460.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst460consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 460
 

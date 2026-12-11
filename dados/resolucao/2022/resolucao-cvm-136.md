@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-136"
+id: "cvm:resolucao:136"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "136"
 titulo: "Resolução CVM 136"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica o Pronunciamento Técnico CPC 00(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata da Estrutura Conceitual para Relatório Financeiro."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica o Pronunciamento Técnico CPC 00(R2) do Comitê de Pronunciamentos Contábeis – CPC, que trata da Estrutura Conceitual para Relatório Financeiro."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol136.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol136.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 136
 

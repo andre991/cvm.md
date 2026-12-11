@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-180"
+id: "cvm:instrucao:180"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "180"
 titulo: "Instrução CVM 180"
+data: "1992-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre limites de posições em aberto no mercado futuro de índices."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst180.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-13"
 data_publicacao_dou: "1992-02-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre limites de posições em aberto no mercado futuro de índices."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst180.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst180.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 180
 

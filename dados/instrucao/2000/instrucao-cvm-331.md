@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-331"
+id: "cvm:instrucao:331"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "331"
 titulo: "Instrução CVM 331"
+data: "2000-04-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro de companhia para emissão e nogociação de certificados de depósitos de valores mobiliários - Programas de BDRs Níveis II e III com lastro em valores mobiliários de emissão de companhias abertas ou assemelhadas, com sede no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst331.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-04"
 data_publicacao_dou: "2000-04-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro de companhia para emissão e nogociação de certificados de depósitos de valores mobiliários - Programas de BDRs Níveis II e III com lastro em valores mobiliários de emissão de companhias abertas ou assemelhadas, com sede no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst331.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst331.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst331consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 331
 

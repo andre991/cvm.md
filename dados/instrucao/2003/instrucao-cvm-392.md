@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-392"
+id: "cvm:instrucao:392"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "392"
 titulo: "Instrução CVM 392"
+data: "2003-07-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de garantias para operações do próprio fundo e de empréstimo de títulos e valores mobiliários pelos fundos de investimento financeiro e pelos fundos de aplicação em cotas de fundos de investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst392.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-18"
 data_publicacao_dou: "2003-07-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de garantias para operações do próprio fundo e de empréstimo de títulos e valores mobiliários pelos fundos de investimento financeiro e pelos fundos de aplicação em cotas de fundos de investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst392.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst392.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 392
 

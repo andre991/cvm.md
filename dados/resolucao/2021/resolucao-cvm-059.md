@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-59"
+id: "cvm:resolucao:59"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "59"
 titulo: "Resolução CVM 59"
+data: "2021-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 480, de 7 de dezembro de 2009, e a Instrução CVM nº 481, de 17 de dezembro de 2009. (Re, com alterações, conforme determinado pela Resolução 87/22. Republicação retificada no DOU de 18.04.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol059.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-12-22"
 data_publicacao_dou: "2021-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 480, de 7 de dezembro de 2009, e a Instrução CVM nº 481, de 17 de dezembro de 2009. (Re, com alterações, conforme determinado pela Resolução 87/22. Republicação retificada no DOU de 18.04.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol059.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol059.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol059consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 59
 

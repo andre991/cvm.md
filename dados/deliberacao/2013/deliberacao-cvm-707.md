@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-707"
+id: "cvm:deliberacao:707"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "707"
 titulo: "Deliberação CVM 707"
+data: "2013-04-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à SMI para autorizar a adoção de sistemas alternativos de cadastro de que trata o § 5º do art. 3º da Instrução 301/99."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli707.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-04-02"
 data_publicacao_dou: "2013-04-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à SMI para autorizar a adoção de sistemas alternativos de cadastro de que trata o § 5º do art. 3º da Instrução 301/99."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli707.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli707.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 707
 

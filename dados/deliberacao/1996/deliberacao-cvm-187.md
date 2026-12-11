@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-187"
+id: "cvm:deliberacao:187"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "187"
 titulo: "Deliberação CVM 187"
+data: "1996-01-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa o atendimento à condição estabelecida no inciso I do artigo 6º da Instrução 82/88. Revoga a Deliberação 151/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli187.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-01-17"
 data_publicacao_dou: "1996-01-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa o atendimento à condição estabelecida no inciso I do artigo 6º da Instrução 82/88. Revoga a Deliberação 151/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli187.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli187.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 187
 

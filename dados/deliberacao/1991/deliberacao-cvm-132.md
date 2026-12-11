@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-132"
+id: "cvm:deliberacao:132"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "132"
 titulo: "Deliberação CVM 132"
-data_assinatura: "1991-08-22"
+data: "1991-08-22"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Atribui responsabilidades de coordenação e supervisão das atividades executadas pelos componentes organizacionais da CVM."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-08-22"
 ementa: "Atribui responsabilidades de coordenação e supervisão das atividades executadas pelos componentes organizacionais da CVM."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli132.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli132.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 132
 

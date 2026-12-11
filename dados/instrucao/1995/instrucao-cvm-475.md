@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-475"
+id: "cvm:instrucao:475"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "475"
 titulo: "Instrução CVM 475"
+data: "1995-03-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a apresentação de informações sobre instrumentos financeiros, em nota explicativa específica, e sobre a divulgação do quadro demonstrativo de análise de sensibilidade. Revoga a Instrução 235/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst475.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-03-23"
 data_publicacao_dou: "2008-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a apresentação de informações sobre instrumentos financeiros, em nota explicativa específica, e sobre a divulgação do quadro demonstrativo de análise de sensibilidade. Revoga a Instrução 235/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst475.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst475.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 475
 

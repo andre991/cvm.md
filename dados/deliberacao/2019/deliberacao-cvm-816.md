@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-816"
+id: "cvm:deliberacao:816"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "816"
 titulo: "Deliberação CVM 816"
+data: "2019-04-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli816.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-04-09"
 data_publicacao_dou: "2019-04-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli816.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli816.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 816
 

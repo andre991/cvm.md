@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-103"
+id: "cvm:instrucao:103"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "103"
 titulo: "Instrução CVM 103"
+data: "1989-10-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga até 31.12.89 o prazo previsto no parágrafo único do art. 26 da Instrução 92/88. (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst103.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-10-25"
 data_publicacao_dou: "1989-11-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga até 31.12.89 o prazo previsto no parágrafo único do art. 26 da Instrução 92/88. (Registro e fiscalização de sociedades beneficiárias de recursos oriundos de incentivos fiscais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst103.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst103.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 103
 

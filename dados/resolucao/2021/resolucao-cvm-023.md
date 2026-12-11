@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-23"
+id: "cvm:resolucao:23"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "23"
 titulo: "Resolução CVM 23"
+data: "2021-02-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol023.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-25"
 data_publicacao_dou: "2021-02-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e as responsabilidades dos administradores das entidades auditadas no relacionamento com os auditores independentes."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol023.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol023.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 23
 

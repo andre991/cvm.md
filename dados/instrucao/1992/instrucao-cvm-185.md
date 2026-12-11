@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-185"
+id: "cvm:instrucao:185"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "185"
 titulo: "Instrução CVM 185"
+data: "1992-02-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei 6.385/76. Revoga as Instruções 03/78; 55/86."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-27"
 data_publicacao_dou: "1992-02-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei 6.385/76. Revoga as Instruções 03/78; 55/86."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst185.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst185.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 185
 

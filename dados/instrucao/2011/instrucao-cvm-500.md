@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-500"
+id: "cvm:instrucao:500"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "500"
 titulo: "Instrução CVM 500"
+data: "2011-07-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o artigo 1º da Instrução 476/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst500.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-07-15"
 data_publicacao_dou: "2011-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o artigo 1º da Instrução 476/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst500.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst500.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 500
 

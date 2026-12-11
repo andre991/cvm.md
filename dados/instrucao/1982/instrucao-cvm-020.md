@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-20"
+id: "cvm:instrucao:20"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "20"
 titulo: "Instrução CVM 20"
+data: "1982-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina a divulgação de informações na aquisição de ações com direito a voto de companhia aberta. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst020.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-01-29"
 data_publicacao_dou: "1982-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina a divulgação de informações na aquisição de ações com direito a voto de companhia aberta. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst020.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst020.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 20
 

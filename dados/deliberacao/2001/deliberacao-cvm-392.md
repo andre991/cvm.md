@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-392"
+id: "cvm:deliberacao:392"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "392"
 titulo: "Deliberação CVM 392"
+data: "2001-05-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a suspensão de registro de companhia aberta - Indústrias Químicas do Norte S.A. - Quimicanorte."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli392.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-05-08"
 data_publicacao_dou: "2001-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a suspensão de registro de companhia aberta - Indústrias Químicas do Norte S.A. - Quimicanorte."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli392.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli392.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 392
 

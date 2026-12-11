@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-620"
+id: "cvm:instrucao:620"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "620"
 titulo: "Instrução CVM 620"
+data: "2020-03-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aquisição, por companhias emissoras, de debêntures de sua própria emissão, conforme o disposto no art. 55 da Lei nº 6.404, de 15 de dezembro de 1976, nos mercados regulamentados de valores mobiliários, e altera dispositivos das instruções CVM nº 358, de 3 de janeiro de 2002, 480, de 7 de dezembro de 2009, 481, de 17 de dezembro de 2009, e 583, de 20 de dezembro de 2016. (Retificada no DOU de 05.01.2021)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-17"
 data_publicacao_dou: "2020-03-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aquisição, por companhias emissoras, de debêntures de sua própria emissão, conforme o disposto no art. 55 da Lei nº 6.404, de 15 de dezembro de 1976, nos mercados regulamentados de valores mobiliários, e altera dispositivos das instruções CVM nº 358, de 3 de janeiro de 2002, 480, de 7 de dezembro de 2009, 481, de 17 de dezembro de 2009, e 583, de 20 de dezembro de 2016. (Retificada no DOU de 05.01.2021)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst620.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst620.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 620
 

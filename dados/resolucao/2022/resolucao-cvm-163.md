@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-163"
+id: "cvm:resolucao:163"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "163"
 titulo: "Resolução CVM 163"
+data: "2022-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a oferta pública de distribuição de nota promissória e revoga a Instrução CVM nº 566, de 31 de julho de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol163.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-07-13"
 data_publicacao_dou: "2022-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a oferta pública de distribuição de nota promissória e revoga a Instrução CVM nº 566, de 31 de julho de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol163.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol163.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 163
 

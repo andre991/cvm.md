@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-353"
+id: "cvm:instrucao:353"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "353"
 titulo: "Instrução CVM 353"
+data: "2001-07-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta parágrafo ao art. 2° da Instrução 325/00, que dispõe sobre o registro, na CVM, de investidor não residente no País, de que trata a Resolução do CMN n° 2.689/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst353.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-07-17"
 data_publicacao_dou: "2001-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta parágrafo ao art. 2° da Instrução 325/00, que dispõe sobre o registro, na CVM, de investidor não residente no País, de que trata a Resolução do CMN n° 2.689/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst353.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst353.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 353
 

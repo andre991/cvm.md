@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-515"
+id: "cvm:instrucao:515"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "515"
 titulo: "Instrução CVM 515"
+data: "2011-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução 497/11."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst515.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-29"
 data_publicacao_dou: "2011-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução 497/11."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst515.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst515.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 515
 

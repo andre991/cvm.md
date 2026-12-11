@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-598"
+id: "cvm:deliberacao:598"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "598"
 titulo: "Deliberação CVM 598"
+data: "2009-09-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 31 do Comitê de Pronunciamentos Contábeis, que trata de ativo não-circulante mantido para venda e operação descontinuada."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli598.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-09-08"
 data_publicacao_dou: "2009-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 31 do Comitê de Pronunciamentos Contábeis, que trata de ativo não-circulante mantido para venda e operação descontinuada."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli598.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli598.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 598
 

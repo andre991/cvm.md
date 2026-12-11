@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-769"
+id: "cvm:deliberacao:769"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "769"
 titulo: "Deliberação CVM 769"
+data: "2017-04-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revogação da suspensão de oferta pública de valores mobiliários distribuída com esforços restritos em inobservância ao artigo 9º da Instrução CVM nº 476, de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli769.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-04-27"
 data_publicacao_dou: "2017-05-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revogação da suspensão de oferta pública de valores mobiliários distribuída com esforços restritos em inobservância ao artigo 9º da Instrução CVM nº 476, de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli769.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli769.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 769
 

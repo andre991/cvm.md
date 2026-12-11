@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-626"
+id: "cvm:instrucao:626"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "626"
 titulo: "Instrução CVM 626"
+data: "2020-05-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as regras para constituição e funcionamento de ambiente regulatório experimental ( sandbox regulatório)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst626.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-05-15"
 data_publicacao_dou: "2020-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as regras para constituição e funcionamento de ambiente regulatório experimental ( sandbox regulatório)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst626.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst626.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 626
 

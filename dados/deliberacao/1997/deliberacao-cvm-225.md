@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-225"
+id: "cvm:deliberacao:225"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "225"
 titulo: "Deliberação CVM 225"
+data: "1997-09-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Consolida os critérios para o reconhecimento de órgão equivalente à Comissão de Valores Mobiliários, para fins do disposto na Instrução 169/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli225.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-09-26"
 data_publicacao_dou: "1997-10-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Consolida os critérios para o reconhecimento de órgão equivalente à Comissão de Valores Mobiliários, para fins do disposto na Instrução 169/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli225.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli225.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 225
 

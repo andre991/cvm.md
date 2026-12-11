@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-428"
+id: "cvm:instrucao:428"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "428"
 titulo: "Instrução CVM 428"
+data: "2006-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 67/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-02-06"
 data_publicacao_dou: "2006-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 67/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst428.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst428.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 428
 

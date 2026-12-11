@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-762"
+id: "cvm:deliberacao:762"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "762"
 titulo: "Deliberação CVM 762"
+data: "2016-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis, que trata de receita de contrato com cliente. Revoga as Deliberações 612/09, 620/09, 691/12 e 692/12."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli762.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-22"
 data_publicacao_dou: "2016-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 47 do Comitê de Pronunciamentos Contábeis, que trata de receita de contrato com cliente. Revoga as Deliberações 612/09, 620/09, 691/12 e 692/12."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli762.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli762.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 762
 

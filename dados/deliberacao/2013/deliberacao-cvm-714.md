@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-714"
+id: "cvm:deliberacao:714"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "714"
 titulo: "Deliberação CVM 714"
+data: "2013-09-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 18 do Comitê de Pronunciamentos Contábeis, que trata dos custos de remoção de estéril ( stripping) de mina de superfície na fase de produção."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli714.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-09-18"
 data_publicacao_dou: "2013-09-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 18 do Comitê de Pronunciamentos Contábeis, que trata dos custos de remoção de estéril ( stripping) de mina de superfície na fase de produção."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli714.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli714.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 714
 

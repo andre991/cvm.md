@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-233"
+id: "cvm:deliberacao:233"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "233"
 titulo: "Deliberação CVM 233"
+data: "1997-12-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Signus Corretores Associados S/C Ltda., Luiz Fernando Boullosa, Trajano Ferreira dos Santos e Fabrizio Braga Saes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli233.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-12-02"
 data_publicacao_dou: "1997-12-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral de que a Signus Corretores Associados S/C Ltda., Luiz Fernando Boullosa, Trajano Ferreira dos Santos e Fabrizio Braga Saes não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli233.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/noindex/deli233.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 233
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-404"
+id: "cvm:instrucao:404"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "404"
 titulo: "Instrução CVM 404"
+data: "2004-02-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o procedimento simplificado de registro e padrões de cláusulas e condições que devem ser adotados nas escrituras de emissão de debêntures destinadas a negociação em segmento especial de bolsas de valores ou entidades do mercado de balcão organizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-02-13"
 data_publicacao_dou: "2004-03-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o procedimento simplificado de registro e padrões de cláusulas e condições que devem ser adotados nas escrituras de emissão de debêntures destinadas a negociação em segmento especial de bolsas de valores ou entidades do mercado de balcão organizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst404.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst404.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 404
 

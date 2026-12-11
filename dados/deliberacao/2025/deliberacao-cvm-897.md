@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-897"
+id: "cvm:deliberacao:897"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "897"
 titulo: "Deliberação CVM 897"
+data: "2025-03-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Deliberação CVM Nº 896/2025."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli897.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-03-28"
 data_publicacao_dou: "2025-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Deliberação CVM Nº 896/2025."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli897.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli897.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 897
 

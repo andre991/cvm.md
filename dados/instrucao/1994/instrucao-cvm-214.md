@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-214"
+id: "cvm:instrucao:214"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "214"
 titulo: "Instrução CVM 214"
+data: "1994-05-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o parágrafo 1º do art. 1º da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções referenciados em valores mobiliários. Altera a Instrução 120/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst214.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-05-31"
 data_publicacao_dou: "1994-06-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o parágrafo 1º do art. 1º da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções referenciados em valores mobiliários. Altera a Instrução 120/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst214.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst214.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 214
 

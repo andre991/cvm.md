@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-210"
+id: "cvm:resolucao:210"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "210"
 titulo: "Resolução CVM 210"
+data: "2024-08-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a portabilidade de valores mobiliários. (Retificada no DOU de 23.06.2025)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol210.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-08-26"
 data_publicacao_dou: "2024-08-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a portabilidade de valores mobiliários. (Retificada no DOU de 23.06.2025)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol210.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol210.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/200/resol210consolid.htm"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 210
 

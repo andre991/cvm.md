@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-496"
+id: "cvm:instrucao:496"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "496"
 titulo: "Instrução CVM 496"
+data: "2011-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta artigos à Instrução 391/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst496.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-05-11"
 data_publicacao_dou: "2011-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta artigos à Instrução 391/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst496.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst496.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 496
 

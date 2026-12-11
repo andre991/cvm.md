@@ -1,16 +1,20 @@
 ---
-id: "instrucao-cvm-400"
+id: "cvm:instrucao:400"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "400"
 titulo: "Instrução CVM 400"
-data_assinatura: "2003-12-29"
+data: "2003-12-29"
 orgao: "Comissão de Valores Mobiliários"
-revogada: true
+situacao: "revogada"
 url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst400.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2003-12-29"
+revogada: true
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst400consolid2.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 400
 

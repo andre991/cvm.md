@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-122"
+id: "cvm:deliberacao:122"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "122"
 titulo: "Deliberação CVM 122"
+data: "1991-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, em parte, a Deliberação 83/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-06-13"
 data_publicacao_dou: "1991-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera, em parte, a Deliberação 83/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli122.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli122.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 122
 

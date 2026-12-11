@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-117"
+id: "cvm:resolucao:117"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "117"
 titulo: "Resolução CVM 117"
+data: "2022-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a consolidação do Pronunciamento Técnico CPC 09 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre demonstração do valor adicionado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-03"
 data_publicacao_dou: "2022-06-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a consolidação do Pronunciamento Técnico CPC 09 do Comitê de Pronunciamentos Contábeis – CPC, que trata sobre demonstração do valor adicionado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol117.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol117.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 117
 

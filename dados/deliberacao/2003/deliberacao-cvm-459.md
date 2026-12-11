@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-459"
+id: "cvm:deliberacao:459"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "459"
 titulo: "Deliberação CVM 459"
+data: "2003-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre cadastro na CVM dos fundos de investimento financeiro, fundos de aplicação em cotas de fundo de investimento e fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-05-20"
 data_publicacao_dou: "2003-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre cadastro na CVM dos fundos de investimento financeiro, fundos de aplicação em cotas de fundo de investimento e fundos de investimento no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli459.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli459.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 459
 

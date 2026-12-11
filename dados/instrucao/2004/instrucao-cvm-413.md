@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-413"
+id: "cvm:instrucao:413"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "413"
 titulo: "Instrução CVM 413"
+data: "2004-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 409/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-12-30"
 data_publicacao_dou: "2004-12-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 409/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst413.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst413.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 413
 

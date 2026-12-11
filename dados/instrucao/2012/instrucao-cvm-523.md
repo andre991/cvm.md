@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-523"
+id: "cvm:instrucao:523"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "523"
 titulo: "Instrução CVM 523"
+data: "2012-05-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera artigos da Instrução 301/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst523.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-05-28"
 data_publicacao_dou: "2012-05-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera artigos da Instrução 301/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst523.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst523.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 523
 

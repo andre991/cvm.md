@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-559"
+id: "cvm:instrucao:559"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "559"
 titulo: "Instrução CVM 559"
+data: "2015-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a aprovação de programas de Depositary Receipts para negociação no exterior. Revoga as Instruções 317/99; 334/00 e 342/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst559.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-03-27"
 data_publicacao_dou: "2015-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a aprovação de programas de Depositary Receipts para negociação no exterior. Revoga as Instruções 317/99; 334/00 e 342/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst559.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst559.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 559
 

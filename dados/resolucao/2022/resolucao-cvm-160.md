@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-160"
+id: "cvm:resolucao:160"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "160"
 titulo: "Resolução CVM 160"
+data: "2022-07-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as Instruções CVM nº 400, de 29 de dezembro de 2003, CVM nº 471, de 8 de agosto de 2008, CVM nº 476, de 16 de janeiro de 2009, CVM nº 530, de 22 de novembro de 2012, e as Deliberações CVM nº 476, de 25 de janeiro de 2005, CVM nº 533, de 29 de janeiro de 2008, CVM nº 809, de 19 de fevereiro de 2019, CVM nº 818, de 30 de abril de 2019 e CVM nº 850, de 7 de abril de 2020. (Retificada no DOU de 05.12.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-07-13"
 data_publicacao_dou: "2022-07-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as ofertas públicas de distribuição primária ou secundária de valores mobiliários e a negociação dos valores mobiliários ofertados nos mercados regulamentados, e revoga as Instruções CVM nº 400, de 29 de dezembro de 2003, CVM nº 471, de 8 de agosto de 2008, CVM nº 476, de 16 de janeiro de 2009, CVM nº 530, de 22 de novembro de 2012, e as Deliberações CVM nº 476, de 25 de janeiro de 2005, CVM nº 533, de 29 de janeiro de 2008, CVM nº 809, de 19 de fevereiro de 2019, CVM nº 818, de 30 de abril de 2019 e CVM nº 850, de 7 de abril de 2020. (Retificada no DOU de 05.12.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol160.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol160.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/100/resol160consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 160
 

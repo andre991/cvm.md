@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-436"
+id: "cvm:instrucao:436"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "436"
 titulo: "Instrução CVM 436"
+data: "2006-07-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Acrescenta o Anexo III e altera a Instrução 361/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-07-05"
 data_publicacao_dou: "2006-07-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Acrescenta o Anexo III e altera a Instrução 361/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst436.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst436.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 436
 

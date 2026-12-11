@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-119"
+id: "cvm:deliberacao:119"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "119"
 titulo: "Deliberação CVM 119"
-data_assinatura: "1991-05-21"
+data: "1991-05-21"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera em parte a Deliberação 83/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-05-21"
 ementa: "Altera em parte a Deliberação 83/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli119.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli119.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 119
 

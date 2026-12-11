@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-263"
+id: "cvm:instrucao:263"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "263"
 titulo: "Instrução CVM 263"
+data: "1997-05-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a negociação de títulos de dívida consolidada emitidos por governos estaduais e por companhias cujo controle acionário seja detido por esses governos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst263.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-05-21"
 data_publicacao_dou: "1997-05-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a negociação de títulos de dívida consolidada emitidos por governos estaduais e por companhias cujo controle acionário seja detido por esses governos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst263.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst263.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 263
 

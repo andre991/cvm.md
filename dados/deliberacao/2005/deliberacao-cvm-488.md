@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-488"
+id: "cvm:deliberacao:488"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "488"
 titulo: "Deliberação CVM 488"
+data: "2005-10-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgação."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-10-03"
 data_publicacao_dou: "2005-10-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento do IBRACON NPC nº 27 sobre Demonstrações Contábeis - Apresentação e Divulgação."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli488.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli488.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 488
 

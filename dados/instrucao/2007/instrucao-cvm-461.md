@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-461"
+id: "cvm:instrucao:461"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "461"
 titulo: "Instrução CVM 461"
+data: "2007-10-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Disciplina os mercados regulamentados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado. Revoga as Instruções 42/85; 179/92; 184/92; 203/93; 263/97; 344/00; 362/02; 379/02; o art. 6º da Instrução 312/99; os arts. 1º a 14 e 17 da Instrução 243/96; 250/96; arts. 2º a 7º, caput e §1º do art. 8º, arts. 10, 13, 15 e 16 da Instrução 297/98; o parágrafo único do art. 1º e o art. 3º da Instrução 202/93; e a Deliberação 20/85. (Retificada no DOU de 09.12.09)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst461.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-10-23"
 data_publicacao_dou: "2007-10-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Disciplina os mercados regulamentados de valores mobiliários e dispõe sobre a constituição, organização, funcionamento e extinção das bolsas de valores, bolsas de mercadorias e futuros e mercados de balcão organizado. Revoga as Instruções 42/85; 179/92; 184/92; 203/93; 263/97; 344/00; 362/02; 379/02; o art. 6º da Instrução 312/99; os arts. 1º a 14 e 17 da Instrução 243/96; 250/96; arts. 2º a 7º, caput e §1º do art. 8º, arts. 10, 13, 15 e 16 da Instrução 297/98; o parágrafo único do art. 1º e o art. 3º da Instrução 202/93; e a Deliberação 20/85. (Retificada no DOU de 09.12.09)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst461.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst461.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst461consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 461
 

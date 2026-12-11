@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-80"
+id: "cvm:resolucao:80"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "80"
 titulo: "Resolução CVM 80"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro e a prestação de informações periódicas e eventuais dos emissores de valores mobiliários admitidos à negociação em mercados regulamentados de valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol080.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol080.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol080consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 80
 

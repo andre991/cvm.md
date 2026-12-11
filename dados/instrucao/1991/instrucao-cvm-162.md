@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-162"
+id: "cvm:instrucao:162"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "162"
 titulo: "Instrução CVM 162"
+data: "1991-09-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o critério de composição e diversificação das carteiras do fundo de privatização - capital estrangeiro e do fundo de privatização - CP. Altera os arts. 25 e 26 da Instrução 157/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst162.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-09-11"
 data_publicacao_dou: "1991-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o critério de composição e diversificação das carteiras do fundo de privatização - capital estrangeiro e do fundo de privatização - CP. Altera os arts. 25 e 26 da Instrução 157/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst162.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst162.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 162
 

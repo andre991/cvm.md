@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-271"
+id: "cvm:instrucao:271"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "271"
 titulo: "Instrução CVM 271"
+data: "1998-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a inclusão de quotas de Fundos de Investimento Financeiro como garantia de operações nas Bolsas de Valores e Bolsas de Futuros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst271.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-01-28"
 data_publicacao_dou: "1998-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a inclusão de quotas de Fundos de Investimento Financeiro como garantia de operações nas Bolsas de Valores e Bolsas de Futuros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst271.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst271.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 271
 

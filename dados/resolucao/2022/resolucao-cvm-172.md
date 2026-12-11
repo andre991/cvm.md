@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-172"
+id: "cvm:resolucao:172"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "172"
 titulo: "Resolução CVM 172"
+data: "2022-11-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios relacionados ao envio e à publicidade de demonstrativos de composição e diversificação de carteira dos fundos de investimento que especifica."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol172.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-11-01"
 data_publicacao_dou: "2022-11-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios relacionados ao envio e à publicidade de demonstrativos de composição e diversificação de carteira dos fundos de investimento que especifica."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol172.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol172.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 172
 

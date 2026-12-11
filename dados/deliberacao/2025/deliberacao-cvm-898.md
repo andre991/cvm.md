@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-898"
+id: "cvm:deliberacao:898"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "898"
 titulo: "Deliberação CVM 898"
+data: "2025-04-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli898.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-04-01"
 data_publicacao_dou: "2025-04-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli898.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli898site.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 898
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-10"
+id: "cvm:resolucao:10"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "10"
 titulo: "Resolução CVM 10"
+data: "2020-11-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as sociedades beneficiárias de recursos oriundos de incentivos fiscais. (Retificada no DOU de 17.11.2020)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol010.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-11-03"
 data_publicacao_dou: "2020-11-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as sociedades beneficiárias de recursos oriundos de incentivos fiscais. (Retificada no DOU de 17.11.2020)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol010.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol010.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 10
 

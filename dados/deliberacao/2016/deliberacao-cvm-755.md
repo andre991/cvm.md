@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-755"
+id: "cvm:deliberacao:755"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "755"
 titulo: "Deliberação CVM 755"
+data: "2016-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, arts. 7º e 18 da Instrução CVM nº 555, de 01 de outubro de 2015, art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli755.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-09-29"
 data_publicacao_dou: "2016-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoas não autorizadas pela CVM, nos termos dos arts. 15, 19, § 4º e 23 da Lei nº 6.385, de 7 de dezembro de 1976, arts. 7º e 18 da Instrução CVM nº 555, de 01 de outubro de 2015, art. 2º da Instrução CVM nº 558, de 26 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli755.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli755.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 755
 

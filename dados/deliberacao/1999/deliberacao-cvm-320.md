@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-320"
+id: "cvm:deliberacao:320"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "320"
 titulo: "Deliberação CVM 320"
+data: "1999-11-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a suspensão dos registros de distribuição secundária e de oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL, e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não aos leilões."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli320.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-11-11"
 data_publicacao_dou: "1999-11-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a suspensão dos registros de distribuição secundária e de oferta pública voluntária de compra de ações emitidas por Companhia Paulista de Força e Luz - CPFL, e estabelece a obrigatoriedade de concessão de novo prazo para a manifestação de vontade dos investidores em aderir ou não aos leilões."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli320.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli320.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 320
 

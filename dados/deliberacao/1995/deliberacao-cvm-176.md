@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-176"
+id: "cvm:deliberacao:176"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "176"
 titulo: "Deliberação CVM 176"
+data: "1995-02-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à SNC para o fim de baixar Atos Declaratórios autorizando o exercício da atividade de auditoria independente no MVM, e cancelando a autorização de auditores independentes registrados na CVM. Revoga a Deliberação 115/91."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli176.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-03"
 data_publicacao_dou: "1995-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à SNC para o fim de baixar Atos Declaratórios autorizando o exercício da atividade de auditoria independente no MVM, e cancelando a autorização de auditores independentes registrados na CVM. Revoga a Deliberação 115/91."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli176.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli176.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 176
 

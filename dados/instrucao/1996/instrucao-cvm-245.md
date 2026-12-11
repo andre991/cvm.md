@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-245"
+id: "cvm:instrucao:245"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "245"
 titulo: "Instrução CVM 245"
+data: "1996-03-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as informações a serem prestadas pelas companhias abertas com registro para negociação de seus títulos e valores mobiliários em bolsa de valores ou mercado de balcão organizado, e cujo faturamento bruto anual consolidado seja inferior a R$ 100.000.000,00 (cem milhões de reais). Altera a Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst245.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-03-01"
 data_publicacao_dou: "1996-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as informações a serem prestadas pelas companhias abertas com registro para negociação de seus títulos e valores mobiliários em bolsa de valores ou mercado de balcão organizado, e cujo faturamento bruto anual consolidado seja inferior a R$ 100.000.000,00 (cem milhões de reais). Altera a Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst245.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst245.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst245consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 245
 

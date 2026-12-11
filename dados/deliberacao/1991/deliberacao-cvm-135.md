@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-135"
+id: "cvm:deliberacao:135"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "135"
 titulo: "Deliberação CVM 135"
-data_assinatura: "1991-09-30"
+data: "1991-09-30"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, em parte, o item II da Deliberação 132/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-09-30"
 ementa: "Altera, em parte, o item II da Deliberação 132/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli135.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli135.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 135
 

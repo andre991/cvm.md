@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-47"
+id: "cvm:resolucao:47"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "47"
 titulo: "Resolução CVM 47"
+data: "2021-08-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre multas cominatórias aplicadas pela CVM, e revoga a Instrução CVM nº 608, de 25 de junho de 2019."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol047.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-31"
 data_publicacao_dou: "2021-09-02"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre multas cominatórias aplicadas pela CVM, e revoga a Instrução CVM nº 608, de 25 de junho de 2019."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol047.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol047.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol047consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 47
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-501"
+id: "cvm:deliberacao:501"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "501"
 titulo: "Deliberação CVM 501"
+data: "2006-03-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a incidência de juros de mora sobre débitos provenientes de multas aplicadas em Processo Administrativo Sancionador e multas cominatórias."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli501.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-03-03"
 data_publicacao_dou: "2006-03-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a incidência de juros de mora sobre débitos provenientes de multas aplicadas em Processo Administrativo Sancionador e multas cominatórias."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli501.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli501.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 501
 

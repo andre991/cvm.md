@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-309"
+id: "cvm:instrucao:309"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "309"
 titulo: "Instrução CVM 309"
+data: "1999-06-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 202/93."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst309.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-06-10"
 data_publicacao_dou: "1999-06-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 202/93."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst309.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst309.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 309
 

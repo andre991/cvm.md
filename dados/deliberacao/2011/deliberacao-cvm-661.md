@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-661"
+id: "cvm:deliberacao:661"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "661"
 titulo: "Deliberação CVM 661"
+data: "2011-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Intrader Corretora de Mercadorias Ltda., Sr. Edson Hydalgo Junior e Sra.Thais Cervigne Tamborim; Trust Partners Análise de Investimentos e Participações Ltda., Sr. Edson Hydalgo Junior e Sr. Raphael Bettin; Trust Partners Agentes Autônomos de Investimentos Ltda., Sr. Edson Hydalgo Junior e Sr. José Simão da Silva Junior."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli661.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-03-31"
 data_publicacao_dou: "2011-04-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Intrader Corretora de Mercadorias Ltda., Sr. Edson Hydalgo Junior e Sra.Thais Cervigne Tamborim; Trust Partners Análise de Investimentos e Participações Ltda., Sr. Edson Hydalgo Junior e Sr. Raphael Bettin; Trust Partners Agentes Autônomos de Investimentos Ltda., Sr. Edson Hydalgo Junior e Sr. José Simão da Silva Junior."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli661.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli661.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 661
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-199"
+id: "cvm:resolucao:199"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "199"
 titulo: "Resolução CVM 199"
+data: "2024-02-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 09 (R1) – Demonstração do Valor Adicionado, emitido pelo Comitê de Pronunciamentos Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-02-09"
 data_publicacao_dou: "2024-02-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 09 (R1) – Demonstração do Valor Adicionado, emitido pelo Comitê de Pronunciamentos Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol199.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol199.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 199
 

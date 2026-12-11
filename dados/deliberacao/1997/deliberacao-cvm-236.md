@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-236"
+id: "cvm:deliberacao:236"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "236"
 titulo: "Deliberação CVM 236"
+data: "1997-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação. Revoga as Deliberações 197/96; 218/97."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-12-30"
 data_publicacao_dou: "1998-01-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a estrutura organizacional da CVM, estabelecendo componentes, siglas e subordinação. Revoga as Deliberações 197/96; 218/97."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli236.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli236.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 236
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-814"
+id: "cvm:deliberacao:814"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "814"
 titulo: "Deliberação CVM 814"
+data: "2019-04-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 558, de 12 de novembro de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli814.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-04-03"
 data_publicacao_dou: "2019-04-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 558, de 12 de novembro de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli814.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli814.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 814
 

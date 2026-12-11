@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-2"
+id: "cvm:instrucao:2"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "2"
 titulo: "Instrução CVM 2"
+data: "1978-05-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o regime das publicações ordenadas pela Lei nº 6.404/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1978-05-04"
 data_publicacao_dou: "1978-05-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o regime das publicações ordenadas pela Lei nº 6.404/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst002.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst002.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 2
 

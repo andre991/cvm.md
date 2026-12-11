@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-532"
+id: "cvm:instrucao:532"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "532"
 titulo: "Instrução CVM 532"
+data: "2013-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 504/11, que dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst532.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-03-27"
 data_publicacao_dou: "2013-03-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 504/11, que dispõe sobre o envio de informações dos fundos de investimento que especifica ao Sistema de Informações de Créditos - SCR do Banco Central do Brasil - BCB."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst532.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst532.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 532
 

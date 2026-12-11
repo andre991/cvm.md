@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-317"
+id: "cvm:instrucao:317"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "317"
 titulo: "Instrução CVM 317"
+data: "1999-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro na CVM de programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst317.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-10-15"
 data_publicacao_dou: "1999-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro na CVM de programas de \"Depositary Receipts\" - DRs, para negociação no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst317.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst317.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst317consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 317
 

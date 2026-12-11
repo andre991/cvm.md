@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-173"
+id: "cvm:instrucao:173"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "173"
 titulo: "Instrução CVM 173"
+data: "1992-01-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 116 e 117/90, que dispõem sobre a carteira própria de valores mobiliários das sociedades distribuidoras e corretoras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst173.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-01-29"
 data_publicacao_dou: "1992-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 116 e 117/90, que dispõem sobre a carteira própria de valores mobiliários das sociedades distribuidoras e corretoras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst173.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst173.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 173
 

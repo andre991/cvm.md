@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-701"
+id: "cvm:deliberacao:701"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "701"
 titulo: "Deliberação CVM 701"
+data: "2013-01-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Sr. Hindemburg Melão Junior."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli701.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-01-08"
 data_publicacao_dou: "2013-01-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Sr. Hindemburg Melão Junior."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli701.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli701.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 701
 

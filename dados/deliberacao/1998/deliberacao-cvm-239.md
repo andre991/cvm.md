@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-239"
+id: "cvm:deliberacao:239"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "239"
 titulo: "Deliberação CVM 239"
+data: "1998-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da COELCE - Companhia Energética do Ceará."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli239.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-01-28"
 data_publicacao_dou: "1998-02-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações da COELCE - Companhia Energética do Ceará."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli239.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli239.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 239
 

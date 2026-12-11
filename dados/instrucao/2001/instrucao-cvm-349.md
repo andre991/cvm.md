@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-349"
+id: "cvm:instrucao:349"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "349"
 titulo: "Instrução CVM 349"
+data: "2001-03-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 319/99, que dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst349.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-03-06"
 data_publicacao_dou: "2001-03-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 319/99, que dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst349.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst349.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 349
 

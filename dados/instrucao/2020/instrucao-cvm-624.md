@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-624"
+id: "cvm:instrucao:624"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "624"
 titulo: "Instrução CVM 624"
+data: "2020-05-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 607, de 17 de junho de 2019."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst624.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-05-13"
 data_publicacao_dou: "2020-05-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 607, de 17 de junho de 2019."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst624.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst624.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 624
 

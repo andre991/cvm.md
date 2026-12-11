@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-307"
+id: "cvm:instrucao:307"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "307"
 titulo: "Instrução CVM 307"
+data: "1999-05-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o art. 1° da Instrução 281/98, que dispõe sobre o registro de distribuição pública de debêntures por companhias securitizadoras de créditos financeiros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst307.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-05-07"
 data_publicacao_dou: "1999-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o art. 1° da Instrução 281/98, que dispõe sobre o registro de distribuição pública de debêntures por companhias securitizadoras de créditos financeiros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst307.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst307.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 307
 

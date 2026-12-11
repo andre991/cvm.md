@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-107"
+id: "cvm:resolucao:107"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "107"
 titulo: "Resolução CVM 107"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 28 do Comitê de Pronunciamentos Contábeis – CPC, que trata de propriedade para investimento."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 28 do Comitê de Pronunciamentos Contábeis – CPC, que trata de propriedade para investimento."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol107.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol107.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 107
 

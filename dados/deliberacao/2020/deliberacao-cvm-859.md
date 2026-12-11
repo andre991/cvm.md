@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-859"
+id: "cvm:deliberacao:859"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "859"
 titulo: "Deliberação CVM 859"
+data: "2020-07-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 16, referente ao Pronunciamento Técnico CPC 06 (R2), emitido pelo Comitê de Pronunciamentos Contábeis - CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli859.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-07-07"
 data_publicacao_dou: "2020-07-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 16, referente ao Pronunciamento Técnico CPC 06 (R2), emitido pelo Comitê de Pronunciamentos Contábeis - CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli859.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli859.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 859
 

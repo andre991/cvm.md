@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-249"
+id: "cvm:instrucao:249"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "249"
 titulo: "Instrução CVM 249"
+data: "1996-04-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Regulamenta o empréstimo de ações pelas entidades prestadoras de serviços de liquidação, registro e custódia de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst249.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-04-11"
 data_publicacao_dou: "1996-04-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Regulamenta o empréstimo de ações pelas entidades prestadoras de serviços de liquidação, registro e custódia de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst249.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst249.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst249consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 249
 

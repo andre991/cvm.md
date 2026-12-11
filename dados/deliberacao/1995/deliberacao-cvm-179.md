@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-179"
+id: "cvm:deliberacao:179"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "179"
 titulo: "Deliberação CVM 179"
+data: "1995-02-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao SMI com o fim de baixar Atos Declaratórios. Revoga a Deliberação 126/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli179.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-16"
 data_publicacao_dou: "1995-02-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao SMI com o fim de baixar Atos Declaratórios. Revoga a Deliberação 126/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli179.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli179.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 179
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-38"
+id: "cvm:instrucao:38"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "38"
 titulo: "Instrução CVM 38"
+data: "1984-09-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca do exercício da atividade de Auditoria Independente no âmbito do mercado de valores mobiliários, compreendendo as companhias abertas, grupos de sociedades que incluam companhia aberta, instituições, sociedades ou empresas que integram o sistema de distribuição e intermediação de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst038.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1984-09-13"
 data_publicacao_dou: "1984-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca do exercício da atividade de Auditoria Independente no âmbito do mercado de valores mobiliários, compreendendo as companhias abertas, grupos de sociedades que incluam companhia aberta, instituições, sociedades ou empresas que integram o sistema de distribuição e intermediação de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst038.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst038.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 38
 

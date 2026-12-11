@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-411"
+id: "cvm:instrucao:411"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "411"
 titulo: "Instrução CVM 411"
+data: "2004-11-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 409/04. Revoga a Instrução 392/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-11-26"
 data_publicacao_dou: "2004-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 409/04. Revoga a Instrução 392/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst411.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst411.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 411
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-280"
+id: "cvm:instrucao:280"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "280"
 titulo: "Instrução CVM 280"
+data: "1998-05-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração e o funcionamento de Clubes de Investimento - FGTS destinados exclusivamente à aquisição de cotas de Fundos Mútuos de Privatização - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst280.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-05-14"
 data_publicacao_dou: "1998-05-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração e o funcionamento de Clubes de Investimento - FGTS destinados exclusivamente à aquisição de cotas de Fundos Mútuos de Privatização - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst280.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst280.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst280consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 280
 

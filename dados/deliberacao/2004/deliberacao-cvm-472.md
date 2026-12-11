@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-472"
+id: "cvm:deliberacao:472"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "472"
 titulo: "Deliberação CVM 472"
+data: "2004-07-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os registros mantidos pelas instituições autorizadas pela CVM a prestar serviços de custódia de ações fungíveis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-07-27"
 data_publicacao_dou: "2004-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os registros mantidos pelas instituições autorizadas pela CVM a prestar serviços de custódia de ações fungíveis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli472.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli472.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 472
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-252"
+id: "cvm:instrucao:252"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "252"
 titulo: "Instrução CVM 252"
+data: "1996-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a obrigatoriedade da prestação de informações à Comissão de Valores Mobiliários, pelas Bolsas de Valores, Bolsas de Futuros e Companhias de Liquidação e Compensação de Operações com Valores Mobiliários. Revoga o art. 3º da Instrução 168/91 e o art. 3º da Instrução 180/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst252.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-07-11"
 data_publicacao_dou: "1996-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a obrigatoriedade da prestação de informações à Comissão de Valores Mobiliários, pelas Bolsas de Valores, Bolsas de Futuros e Companhias de Liquidação e Compensação de Operações com Valores Mobiliários. Revoga o art. 3º da Instrução 168/91 e o art. 3º da Instrução 180/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst252.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst252.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 252
 

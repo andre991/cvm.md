@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-472"
+id: "cvm:instrucao:472"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "472"
 titulo: "Instrução CVM 472"
+data: "2008-10-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII. Revoga as Instruções 205/94, 389/03, 418/05 e 455/07. Acrescenta o Anexo III-B à Instrução 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst472.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-10-31"
 data_publicacao_dou: "2008-11-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento, a oferta pública de distribuição de cotas e a divulgação de informações dos Fundos de Investimento Imobiliário - FII. Revoga as Instruções 205/94, 389/03, 418/05 e 455/07. Acrescenta o Anexo III-B à Instrução 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst472.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst472.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst472consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 472
 

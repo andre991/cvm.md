@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-327"
+id: "cvm:instrucao:327"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "327"
 titulo: "Instrução CVM 327"
+data: "2000-02-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece novo prazo para a adaptação dos Fundos de investimento em Títulos e Valores Mobiliários, de que trata a Instrução 302/99. Altera a Instrução 302/99."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst327.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-02-18"
 data_publicacao_dou: "2000-02-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece novo prazo para a adaptação dos Fundos de investimento em Títulos e Valores Mobiliários, de que trata a Instrução 302/99. Altera a Instrução 302/99."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst327.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst327.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 327
 

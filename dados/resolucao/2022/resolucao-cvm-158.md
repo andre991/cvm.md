@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-158"
+id: "cvm:resolucao:158"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "158"
 titulo: "Resolução CVM 158"
+data: "2022-06-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 88, de 27 de abril de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol158.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-28"
 data_publicacao_dou: "2022-06-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 88, de 27 de abril de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol158.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol158.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 158
 

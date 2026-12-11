@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-16"
+id: "cvm:resolucao:16"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "16"
 titulo: "Resolução CVM 16"
+data: "2021-02-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de agente autônomo de investimento e revoga a Instrução CVM nº 497, de 3 de junho de 2011, a Instrução CVM nº 515, de 29 de dezembro de 2011, e a Instrução CVM nº 610, de 5 de agosto de 2019. (Retificada no DOU de 12.02.2021)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol016.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-02-09"
 data_publicacao_dou: "2021-02-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de agente autônomo de investimento e revoga a Instrução CVM nº 497, de 3 de junho de 2011, a Instrução CVM nº 515, de 29 de dezembro de 2011, e a Instrução CVM nº 610, de 5 de agosto de 2019. (Retificada no DOU de 12.02.2021)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol016.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol016.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 16
 

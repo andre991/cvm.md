@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-144"
+id: "cvm:deliberacao:144"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "144"
 titulo: "Deliberação CVM 144"
+data: "1992-04-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa dos registros de que tratam os artigos 19 e 21 da Lei 6.385/76 nos casos que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-04-03"
 data_publicacao_dou: "1992-04-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa dos registros de que tratam os artigos 19 e 21 da Lei 6.385/76 nos casos que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli144.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli144.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 144
 

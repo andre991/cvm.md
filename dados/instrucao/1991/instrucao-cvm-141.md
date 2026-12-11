@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-141"
+id: "cvm:instrucao:141"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "141"
 titulo: "Instrução CVM 141"
+data: "1991-03-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de privatização integralizados com Certificados de Privatização."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst141.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-03-27"
 data_publicacao_dou: "1991-04-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos mútuos de privatização integralizados com Certificados de Privatização."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst141.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst141.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst141consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 141
 

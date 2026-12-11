@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-440"
+id: "cvm:instrucao:440"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "440"
 titulo: "Instrução CVM 440"
+data: "2006-10-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 243/96."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-10-18"
 data_publicacao_dou: "2006-10-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 243/96."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst440.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst440.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 440
 

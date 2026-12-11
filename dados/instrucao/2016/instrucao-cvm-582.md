@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-582"
+id: "cvm:instrucao:582"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "582"
 titulo: "Instrução CVM 582"
+data: "2016-11-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 543, de 20 de dezembro de 2013, a Instrução CVM nº 555, de 17 de dezembro de 2014, e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst582.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-11-22"
 data_publicacao_dou: "2016-11-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 543, de 20 de dezembro de 2013, a Instrução CVM nº 555, de 17 de dezembro de 2014, e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst582.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst582.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 582
 

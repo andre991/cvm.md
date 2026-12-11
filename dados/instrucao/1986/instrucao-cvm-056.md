@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-56"
+id: "cvm:instrucao:56"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "56"
 titulo: "Instrução CVM 56"
+data: "1986-12-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst056.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-12-01"
 data_publicacao_dou: "1986-12-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o valor nominal mínimo e grupamento de ações emitidas por companhias abertas, bem como sobre a padronização de certificados de ações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst056.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst056.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst056consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 56
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-251"
+id: "cvm:resolucao:251"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "251"
 titulo: "Resolução CVM 251"
+data: "2026-11-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 9, de 27 de outubro de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-11-05"
 data_publicacao_dou: "2026-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 9, de 27 de outubro de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol251.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol251.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 251
 

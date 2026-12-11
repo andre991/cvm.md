@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-446"
+id: "cvm:instrucao:446"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "446"
 titulo: "Instrução CVM 446"
+data: "2006-12-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 356/01 e 414/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-12-19"
 data_publicacao_dou: "2006-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 356/01 e 414/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst446.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst446.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/instrucoes/anexos/400/inst446consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 446
 

@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-793"
+id: "cvm:deliberacao:793"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "793"
 titulo: "Deliberação CVM 793"
+data: "2018-05-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação CVM 748/15."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli793.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-05-18"
 data_publicacao_dou: "2018-05-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação CVM 748/15."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli793.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli793.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli793consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 793
 

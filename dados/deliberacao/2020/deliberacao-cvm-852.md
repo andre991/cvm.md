@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-852"
+id: "cvm:deliberacao:852"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "852"
 titulo: "Deliberação CVM 852"
+data: "2020-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece o prazo para apresentação, pelos empreendimentos hoteleiros e por emissores não registrados que realizaram ofertas ao amparo da Instrução CVM nº 476/09, de informações com vencimento em 2020, altera a Deliberação CVM nº 849, de 31 de março de 2020, e revoga (*) a Deliberação CVM nº 846, de 16 de março de 2020."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli852.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-15"
 data_publicacao_dou: "2020-04-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece o prazo para apresentação, pelos empreendimentos hoteleiros e por emissores não registrados que realizaram ofertas ao amparo da Instrução CVM nº 476/09, de informações com vencimento em 2020, altera a Deliberação CVM nº 849, de 31 de março de 2020, e revoga (*) a Deliberação CVM nº 846, de 16 de março de 2020."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli852.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli852.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 852
 

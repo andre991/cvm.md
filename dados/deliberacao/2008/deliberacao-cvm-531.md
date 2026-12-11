@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-531"
+id: "cvm:deliberacao:531"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "531"
 titulo: "Deliberação CVM 531"
+data: "2008-01-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - IFOREX."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli531.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-01-15"
 data_publicacao_dou: "2008-01-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - IFOREX."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli531.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli531.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 531
 

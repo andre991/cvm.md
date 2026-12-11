@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-719"
+id: "cvm:deliberacao:719"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "719"
 titulo: "Deliberação CVM 719"
+data: "2014-04-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para a distribuição pública de títulos de dívida pelo Banco Interamericano de Desenvolvimento – BID."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli719.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-04-08"
 data_publicacao_dou: "2014-04-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para a distribuição pública de títulos de dívida pelo Banco Interamericano de Desenvolvimento – BID."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli719.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli719.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 719
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-605"
+id: "cvm:deliberacao:605"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "605"
 titulo: "Deliberação CVM 605"
+data: "2009-11-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 18, do Comitê de Pronunciamentos Contábeis, que trata de investimento em coligada e em controlada."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-11-24"
 data_publicacao_dou: "2009-11-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 18, do Comitê de Pronunciamentos Contábeis, que trata de investimento em coligada e em controlada."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli605.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli605.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 605
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-508"
+id: "cvm:deliberacao:508"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "508"
 titulo: "Deliberação CVM 508"
+data: "2006-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determinar a suspensão imediata da oferta irregular de ações no mercado de valores mobiliários pela Universidades Hotel Campinas S/A e alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a \"Home Hunters Assessoria Imobiliária e Serviços\" não está autorizada por esta Autarquia para atuação como entidade integrante do sistema de distribuição."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli508.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-09-20"
 data_publicacao_dou: "2006-09-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determinar a suspensão imediata da oferta irregular de ações no mercado de valores mobiliários pela Universidades Hotel Campinas S/A e alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a \"Home Hunters Assessoria Imobiliária e Serviços\" não está autorizada por esta Autarquia para atuação como entidade integrante do sistema de distribuição."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli508.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli508.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 508
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-592"
+id: "cvm:instrucao:592"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "592"
 titulo: "Instrução CVM 592"
+data: "2017-11-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de consultoria de valores mobiliários. Revoga a Instrução 43/85. (Retificada no DOU de 24.01.18)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst592.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-11-17"
 data_publicacao_dou: "2017-11-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de consultoria de valores mobiliários. Revoga a Instrução 43/85. (Retificada no DOU de 24.01.18)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst592.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst592.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst592consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 592
 

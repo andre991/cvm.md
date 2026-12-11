@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-563"
+id: "cvm:instrucao:563"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "563"
 titulo: "Instrução CVM 563"
+data: "2015-05-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução 555, de 17 de dezembro de 2014."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst563.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-05-18"
 data_publicacao_dou: "2015-05-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução 555, de 17 de dezembro de 2014."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst563.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst563.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 563
 

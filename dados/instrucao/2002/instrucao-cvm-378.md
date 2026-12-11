@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-378"
+id: "cvm:instrucao:378"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "378"
 titulo: "Instrução CVM 378"
+data: "2002-11-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga o prazo previsto no art. 22 da Instrução 376/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst378.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-11-12"
 data_publicacao_dou: "2002-11-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga o prazo previsto no art. 22 da Instrução 376/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst378.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst378.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 378
 

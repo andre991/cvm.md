@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-649"
+id: "cvm:deliberacao:649"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "649"
 titulo: "Deliberação CVM 649"
+data: "2010-12-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 08(R1) do Comitê de Pronunciamentos Contábeis, que trata dos Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários. Revoga a Deliberação 556/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-14"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 08(R1) do Comitê de Pronunciamentos Contábeis, que trata dos Custos de Transação e Prêmios na Emissão de Títulos e Valores Mobiliários. Revoga a Deliberação 556/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli649.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli649.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 649
 

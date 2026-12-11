@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-430"
+id: "cvm:instrucao:430"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "430"
 titulo: "Instrução CVM 430"
+data: "2006-03-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga o § 5º do art. 3º da Instrução 388/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-03-30"
 data_publicacao_dou: "2006-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga o § 5º do art. 3º da Instrução 388/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst430.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst430.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 430
 

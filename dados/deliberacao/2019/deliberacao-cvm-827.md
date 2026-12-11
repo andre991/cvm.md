@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-827"
+id: "cvm:deliberacao:827"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "827"
 titulo: "Deliberação CVM 827"
+data: "2019-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Convalida e extingue colegiados."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli827.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-21"
 data_publicacao_dou: "2019-08-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Convalida e extingue colegiados."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli827.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli827.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 827
 

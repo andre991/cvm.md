@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-887"
+id: "cvm:deliberacao:887"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "887"
 titulo: "Deliberação CVM 887"
+data: "2023-05-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 874, de 30 de setembro de 2021."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli887.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-05-04"
 data_publicacao_dou: "2023-05-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 874, de 30 de setembro de 2021."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli887.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli887.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 887
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-485"
+id: "cvm:instrucao:485"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "485"
 titulo: "Instrução CVM 485"
+data: "2010-09-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 457/07, que dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst485.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-09-01"
 data_publicacao_dou: "2010-09-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 457/07, que dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst485.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst485.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 485
 

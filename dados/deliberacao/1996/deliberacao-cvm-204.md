@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-204"
+id: "cvm:deliberacao:204"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "204"
 titulo: "Deliberação CVM 204"
+data: "1996-11-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Cria a Comissão Consultiva sobre a Política de Divulgação de informações das Companhias Abertas ao mercado de Valores Mobiliários. Revoga a Deliberação 96/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli204.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-11-08"
 data_publicacao_dou: "1996-11-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Cria a Comissão Consultiva sobre a Política de Divulgação de informações das Companhias Abertas ao mercado de Valores Mobiliários. Revoga a Deliberação 96/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli204.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli204.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 204
 

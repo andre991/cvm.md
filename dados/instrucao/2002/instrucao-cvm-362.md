@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-362"
+id: "cvm:instrucao:362"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "362"
 titulo: "Instrução CVM 362"
+data: "2002-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece regras transitórias a serem observadas pelas bolsas de mercadorias e de futuros."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst362.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-03-05"
 data_publicacao_dou: "2002-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece regras transitórias a serem observadas pelas bolsas de mercadorias e de futuros."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst362.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst362.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 362
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-297"
+id: "cvm:instrucao:297"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "297"
 titulo: "Instrução CVM 297"
+data: "1998-12-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre normas e procedimentos relativos à suspensão de negociação com valores mobiliários nos mercados secundários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst297.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-12-18"
 data_publicacao_dou: "1998-12-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre normas e procedimentos relativos à suspensão de negociação com valores mobiliários nos mercados secundários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst297.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst297.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst297consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 297
 

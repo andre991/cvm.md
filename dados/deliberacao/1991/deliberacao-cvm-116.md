@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-116"
+id: "cvm:deliberacao:116"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "116"
 titulo: "Deliberação CVM 116"
+data: "1991-04-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Constitui grupo de trabalho para colaborar com a CVM no desenvolvimento dos estudos e elaboração dos projetos normativos referentes ao Fundo Agro-Pastoril."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-04-26"
 data_publicacao_dou: "1991-05-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Constitui grupo de trabalho para colaborar com a CVM no desenvolvimento dos estudos e elaboração dos projetos normativos referentes ao Fundo Agro-Pastoril."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli116.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli116.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 116
 

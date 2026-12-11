@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-750"
+id: "cvm:deliberacao:750"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "750"
 titulo: "Deliberação CVM 750"
+data: "2016-03-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM n° 296, de 18 de dezembro de 1998, na Instrução CVM nº 400, de 29 de dezembro de 2003, e na Instrução CVM nº 480, de 7 de dezembro de 2009, ou sem a dispensa de registro prevista na Deliberação CVM n° 734, de 17 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli750.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-03-03"
 data_publicacao_dou: "2016-03-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Colocação irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os competentes registros previstos na Lei n.º 6.385, de 7 de dezembro de 1976, na Instrução CVM n° 296, de 18 de dezembro de 1998, na Instrução CVM nº 400, de 29 de dezembro de 2003, e na Instrução CVM nº 480, de 7 de dezembro de 2009, ou sem a dispensa de registro prevista na Deliberação CVM n° 734, de 17 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli750.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli750.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 750
 

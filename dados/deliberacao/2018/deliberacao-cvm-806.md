@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-806"
+id: "cvm:deliberacao:806"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "806"
 titulo: "Deliberação CVM 806"
+data: "2018-12-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 23 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-12-27"
 data_publicacao_dou: "2018-12-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 23 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da abordagem de atualização monetária prevista no Pronunciamento Técnico CPC 42."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli806.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli806.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 806
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-357"
+id: "cvm:deliberacao:357"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "357"
 titulo: "Deliberação CVM 357"
+data: "2000-09-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Opção RN Corretora de Commodities Ltda e sua sócia Maria de Fátima dos Santos Rodrigues, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli357.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-09-06"
 data_publicacao_dou: "2000-09-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que a Opção RN Corretora de Commodities Ltda e sua sócia Maria de Fátima dos Santos Rodrigues, não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli357.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli357.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 357
 

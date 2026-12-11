@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-221"
+id: "cvm:resolucao:221"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "221"
 titulo: "Resolução CVM 221"
+data: "2024-12-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 86, de 31 de março de 2022."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol221.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-12-10"
 data_publicacao_dou: "2024-12-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 86, de 31 de março de 2022."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol221.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol221.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 221
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-7"
+id: "cvm:instrucao:7"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "7"
 titulo: "Instrução CVM 7"
+data: "1979-09-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o uso de Chancela Mecânica pelas Companhias Abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst007.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1979-09-21"
 data_publicacao_dou: "1979-10-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o uso de Chancela Mecânica pelas Companhias Abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst007.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst007.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 7
 

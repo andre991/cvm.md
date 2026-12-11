@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-204"
+id: "cvm:instrucao:204"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "204"
 titulo: "Instrução CVM 204"
-data_assinatura: "1993-12-07"
+data: "1993-12-07"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e responsabilidades dos auditores independentes, bem como os casos em que o registro pode ser recusado, suspenso ou cancelado. Revoga as Instruções 04/78; 38/84; 145/91. Altera a Instrução 135/90. (Publicada DOU 17.12.93)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst204.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1993-12-07"
 ementa: "Dispõe sobre o registro e o exercício da atividade de auditoria independente no âmbito do mercado de valores mobiliários, define os deveres e responsabilidades dos auditores independentes, bem como os casos em que o registro pode ser recusado, suspenso ou cancelado. Revoga as Instruções 04/78; 38/84; 145/91. Altera a Instrução 135/90. (Publicada DOU 17.12.93)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst204.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst204.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 204
 

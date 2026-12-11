@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-163"
+id: "cvm:deliberacao:163"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "163"
 titulo: "Deliberação CVM 163"
+data: "1994-02-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do Pragrama Nacional de Desestatização."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli163.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-02-17"
 data_publicacao_dou: "1994-01-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a adoção de procedimento especial na distribuição secundária de ações no âmbito do Pragrama Nacional de Desestatização."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli163.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli163.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 163
 

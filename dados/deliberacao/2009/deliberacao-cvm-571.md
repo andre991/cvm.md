@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-571"
+id: "cvm:deliberacao:571"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "571"
 titulo: "Deliberação CVM 571"
+data: "2009-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder a dispensa de atendimento ao art. 105 da Instrução 409/04, e o cancelamento do registro de fundos de investimento, nas hipóteses que especifica."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli571.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-03-31"
 data_publicacao_dou: "2009-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Investidores Institucionais - SIN para conceder a dispensa de atendimento ao art. 105 da Instrução 409/04, e o cancelamento do registro de fundos de investimento, nas hipóteses que especifica."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli571.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli571.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 571
 

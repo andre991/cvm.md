@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-466"
+id: "cvm:instrucao:466"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "466"
 titulo: "Instrução CVM 466"
+data: "2008-03-12"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 441/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst466.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-03-12"
 data_publicacao_dou: "2008-03-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 441/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst466.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst466.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 466
 

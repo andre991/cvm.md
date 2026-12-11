@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-760"
+id: "cvm:deliberacao:760"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "760"
 titulo: "Deliberação CVM 760"
+data: "2016-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 09 referente aos Pronunciamentos CPC 02 (R2), CPC 26 (R1), CPC 39 e Interpretação Técnica ICPC 09 (R2) emitidos pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli760.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-22"
 data_publicacao_dou: "2016-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 09 referente aos Pronunciamentos CPC 02 (R2), CPC 26 (R1), CPC 39 e Interpretação Técnica ICPC 09 (R2) emitidos pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli760.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli760.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 760
 

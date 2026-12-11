@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-43"
+id: "cvm:resolucao:43"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "43"
 titulo: "Resolução CVM 43"
+data: "2021-08-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a instituição da Ouvidoria no âmbito do mercado de valores mobiliários e revoga a Instrução CVM nº 529, de 1º de novembro de 2012."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol043.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-08-17"
 data_publicacao_dou: "2021-08-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a instituição da Ouvidoria no âmbito do mercado de valores mobiliários e revoga a Instrução CVM nº 529, de 1º de novembro de 2012."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol043.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol043.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol043consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 43
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-612"
+id: "cvm:instrucao:612"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "612"
 titulo: "Instrução CVM 612"
+data: "2019-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, acrescenta e revoga dispositivos à Instrução CVM nº 505, de 27 de setembro de 2011, e revoga a Instrução CVM nº 380, de 23 de dezembro de 2002."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst612.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-21"
 data_publicacao_dou: "2019-08-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera, acrescenta e revoga dispositivos à Instrução CVM nº 505, de 27 de setembro de 2011, e revoga a Instrução CVM nº 380, de 23 de dezembro de 2002."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst612.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst612.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst612consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 612
 

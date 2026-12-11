@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-475"
+id: "cvm:deliberacao:475"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "475"
 titulo: "Deliberação CVM 475"
+data: "2004-12-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento, entidades fechadas de previdência privada e sociedades seguradoras, da condição prevista no inciso I do art. 7º da Instrução 306/99. Revoga a Deliberação 246/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-12-30"
 data_publicacao_dou: "2004-12-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa o atendimento, por bancos comerciais, caixas econômicas, bancos múltiplos sem carteira de investimento, sociedades de crédito, financiamento e investimento, entidades fechadas de previdência privada e sociedades seguradoras, da condição prevista no inciso I do art. 7º da Instrução 306/99. Revoga a Deliberação 246/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli475.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli475.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 475
 

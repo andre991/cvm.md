@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-234"
+id: "cvm:resolucao:234"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "234"
 titulo: "Resolução CVM 234"
+data: "2025-08-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Resolução CVM nº 51, de 31 de agosto de 2021. (Retificada no DOU de 06.08.2025)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol234.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-08-04"
 data_publicacao_dou: "2025-08-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o cadastro de participantes do mercado de valores mobiliários na Comissão de Valores Mobiliários e revoga a Resolução CVM nº 51, de 31 de agosto de 2021. (Retificada no DOU de 06.08.2025)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol234.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol234.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 234
 

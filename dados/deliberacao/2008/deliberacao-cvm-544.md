@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-544"
+id: "cvm:deliberacao:544"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "544"
 titulo: "Deliberação CVM 544"
+data: "2008-07-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Agente BR Sociedade Corretora de Câmbio Ltda. e Sr. Tulio Vinicius Vertullo."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli544.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-07-29"
 data_publicacao_dou: "2008-07-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Agente BR Sociedade Corretora de Câmbio Ltda. e Sr. Tulio Vinicius Vertullo."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli544.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli544.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 544
 

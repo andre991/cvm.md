@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-516"
+id: "cvm:instrucao:516"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "516"
 titulo: "Instrução CVM 516"
+data: "2011-12-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento Imobiliário - FII, regidos pela Instrução 472/08."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst516.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-12-29"
 data_publicacao_dou: "2011-12-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento Imobiliário - FII, regidos pela Instrução 472/08."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst516.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst516.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 516
 

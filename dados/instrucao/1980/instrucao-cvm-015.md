@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-15"
+id: "cvm:instrucao:15"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "15"
 titulo: "Instrução CVM 15"
+data: "1980-11-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as normas e procedimentos para elaboração de demonstrações financeiras consolidadas de companhia aberta e de sociedade de comando de grupo que inclua companhia aberta."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst015.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-11-03"
 data_publicacao_dou: "1980-11-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as normas e procedimentos para elaboração de demonstrações financeiras consolidadas de companhia aberta e de sociedade de comando de grupo que inclua companhia aberta."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst015.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst015.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 15
 

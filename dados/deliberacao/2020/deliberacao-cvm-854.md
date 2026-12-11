@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-854"
+id: "cvm:deliberacao:854"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "854"
 titulo: "Deliberação CVM 854"
+data: "2020-04-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 15 referente aos Pronunciamentos Técnicos CPC 38, CPC 40 (R1) e CPC 48 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli854.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-04-24"
 data_publicacao_dou: "2020-04-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 15 referente aos Pronunciamentos Técnicos CPC 38, CPC 40 (R1) e CPC 48 emitidos pelo Comitê de Pronunciamentos Contábeis - CPC."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli854.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli854.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 854
 

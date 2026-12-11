@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-339"
+id: "cvm:instrucao:339"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "339"
 titulo: "Instrução CVM 339"
+data: "2000-06-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 279/98 e 280/98, que dispõem sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst339.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-21"
 data_publicacao_dou: "2000-06-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 279/98 e 280/98, que dispõem sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS e Clubes de Investimento - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst339.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst339.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 339
 

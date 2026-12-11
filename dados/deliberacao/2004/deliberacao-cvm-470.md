@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-470"
+id: "cvm:deliberacao:470"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "470"
 titulo: "Deliberação CVM 470"
+data: "2004-07-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 457/02."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2004-07-22"
 data_publicacao_dou: "2004-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 457/02."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli470.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli470.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 470
 

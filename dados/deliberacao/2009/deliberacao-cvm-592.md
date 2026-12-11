@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-592"
+id: "cvm:deliberacao:592"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "592"
 titulo: "Deliberação CVM 592"
+data: "2009-09-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 23 do Comitê de Pronunciamentos Contábeis, que trata de políticas contábeis, mudança de estimativa e retificação de erro. Revoga a Deliberação 506/06, a partir de dezembro de 2010."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli592.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-09-08"
 data_publicacao_dou: "2009-09-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 23 do Comitê de Pronunciamentos Contábeis, que trata de políticas contábeis, mudança de estimativa e retificação de erro. Revoga a Deliberação 506/06, a partir de dezembro de 2010."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli592.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli592.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 592
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-538"
+id: "cvm:instrucao:538"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "538"
 titulo: "Instrução CVM 538"
+data: "2013-10-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 483/10, que dispõe sobre a atividade de analista de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst538.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-10-23"
 data_publicacao_dou: "2013-10-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 483/10, que dispõe sobre a atividade de analista de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst538.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst538.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 538
 

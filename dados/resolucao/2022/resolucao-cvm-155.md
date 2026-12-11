@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-155"
+id: "cvm:resolucao:155"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "155"
 titulo: "Resolução CVM 155"
+data: "2022-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol155.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-23"
 data_publicacao_dou: "2022-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das demonstrações financeiras consolidadas, com base no padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol155.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol155.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 155
 

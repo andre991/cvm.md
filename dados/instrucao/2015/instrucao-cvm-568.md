@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-568"
+id: "cvm:instrucao:568"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "568"
 titulo: "Instrução CVM 568"
+data: "2015-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução CVM nº 358, de 3 de janeiro de 2002, e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009. Revoga o inciso IV do caput do art. 12 da Instrução 358/02 e o inciso VII do §3º do art. 24 da Instrução 480/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst568.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-09-17"
 data_publicacao_dou: "2015-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução CVM nº 358, de 3 de janeiro de 2002, e altera dispositivos da Instrução CVM nº 480, de 7 de dezembro de 2009. Revoga o inciso IV do caput do art. 12 da Instrução 358/02 e o inciso VII do §3º do art. 24 da Instrução 480/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst568.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst568.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 568
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-190"
+id: "cvm:deliberacao:190"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "190"
 titulo: "Deliberação CVM 190"
+data: "1996-05-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dilata o prazo de apresentação da informação trimestral devida em 15 de maio de 1996 para 31 de maio de 1996."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli190.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-05-09"
 data_publicacao_dou: "1996-05-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dilata o prazo de apresentação da informação trimestral devida em 15 de maio de 1996 para 31 de maio de 1996."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli190.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli190.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 190
 

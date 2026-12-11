@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-488"
+id: "cvm:instrucao:488"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "488"
 titulo: "Instrução CVM 488"
+data: "2010-12-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta artigos às Instruções 400/03, 476/09, 480/09. (Retificada no DOU de 13.01.11)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst488.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-16"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta artigos às Instruções 400/03, 476/09, 480/09. (Retificada no DOU de 13.01.11)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst488.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst488.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 488
 

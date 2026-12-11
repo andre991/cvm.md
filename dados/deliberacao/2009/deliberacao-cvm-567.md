@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-567"
+id: "cvm:deliberacao:567"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "567"
 titulo: "Deliberação CVM 567"
+data: "2009-01-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral que a Investverde Investimentos Sustentáveis Ltda. não se encontra habilitada a ofertar publicamente quaisquer títulos ou contratos de investimento coletivo e que a oferta pública realizada por tal sociedade também não foi registrada nesta Autarquia, configurando, portanto, procedimento irregular."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli567.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-01-14"
 data_publicacao_dou: "2009-01-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral que a Investverde Investimentos Sustentáveis Ltda. não se encontra habilitada a ofertar publicamente quaisquer títulos ou contratos de investimento coletivo e que a oferta pública realizada por tal sociedade também não foi registrada nesta Autarquia, configurando, portanto, procedimento irregular."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli567.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli567.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 567
 

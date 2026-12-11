@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-439"
+id: "cvm:instrucao:439"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "439"
 titulo: "Instrução CVM 439"
+data: "2006-08-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o prazo de adaptação dos fundos de investimento referidos no art. 1º da Instrução CVM 438/06, às disposições do Plano Contábil dos Fundos de Investimento - COFI."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-08-22"
 data_publicacao_dou: "2006-08-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o prazo de adaptação dos fundos de investimento referidos no art. 1º da Instrução CVM 438/06, às disposições do Plano Contábil dos Fundos de Investimento - COFI."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst439.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst439.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 439
 

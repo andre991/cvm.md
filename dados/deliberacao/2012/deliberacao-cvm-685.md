@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-685"
+id: "cvm:deliberacao:685"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "685"
 titulo: "Deliberação CVM 685"
+data: "2012-09-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - CRS Medianeira, Corretora de Títulos e Valores Mobiliários São Gabriel & Associados, Sr. Cristiano Rodrigues da Silva e Sr. Roberto Hideyoshi Kuriyama."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli685.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-09-11"
 data_publicacao_dou: "2012-09-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - CRS Medianeira, Corretora de Títulos e Valores Mobiliários São Gabriel & Associados, Sr. Cristiano Rodrigues da Silva e Sr. Roberto Hideyoshi Kuriyama."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli685.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli685.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 685
 

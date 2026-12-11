@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-692"
+id: "cvm:deliberacao:692"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "692"
 titulo: "Deliberação CVM 692"
+data: "2012-11-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 30(R1) do Comitê de Pronunciamentos Contábeis, que trata de receitas. Revoga a Deliberação 597/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli692.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-11-06"
 data_publicacao_dou: "2012-11-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 30(R1) do Comitê de Pronunciamentos Contábeis, que trata de receitas. Revoga a Deliberação 597/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli692.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli692.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 692
 

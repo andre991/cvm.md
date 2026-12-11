@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-643"
+id: "cvm:deliberacao:643"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "643"
 titulo: "Deliberação CVM 643"
+data: "2010-10-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 629/10."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-10-14"
 data_publicacao_dou: "2010-10-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 629/10."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli643.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli643.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 643
 

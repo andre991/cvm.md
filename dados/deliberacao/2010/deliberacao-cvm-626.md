@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-626"
+id: "cvm:deliberacao:626"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "626"
 titulo: "Deliberação CVM 626"
+data: "2010-03-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 603/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-03-31"
 data_publicacao_dou: "2010-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 603/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli626.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli626.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 626
 

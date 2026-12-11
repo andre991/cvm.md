@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-176"
+id: "cvm:instrucao:176"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "176"
 titulo: "Instrução CVM 176"
+data: "1992-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 167/91, que estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e no Decreto nº 332/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-02-06"
 data_publicacao_dou: "1992-02-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 167/91, que estabelece critérios e orientações sobre procedimentos a serem adotados no registro da correção monetária prevista na Lei nº 8.200/91 e no Decreto nº 332/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst176.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst176.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 176
 

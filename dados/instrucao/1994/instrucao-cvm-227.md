@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-227"
+id: "cvm:instrucao:227"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "227"
 titulo: "Instrução CVM 227"
+data: "1994-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece disposições sobre os fundos de conversão e consolida a legislação sobre a matéria. Revoga a Instrução 91/88 e os arts. 1º e 2º da Instrução 213/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-12-23"
 data_publicacao_dou: "1994-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece disposições sobre os fundos de conversão e consolida a legislação sobre a matéria. Revoga a Instrução 91/88 e os arts. 1º e 2º da Instrução 213/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst227.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst227.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst227consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 227
 

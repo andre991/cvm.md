@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-624"
+id: "cvm:deliberacao:624"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "624"
 titulo: "Deliberação CVM 624"
+data: "2010-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o documento de revisão nº 01 referente aos Pronunciamentos CPC 02, CPC 03, CPC 16, CPC 26 e CPC 36 e à Orientação Técnica OCPC 01 emitidos pelo Comitê de Pronunciamentos Contábeis. Altera as Deliberações 534/08; 547/08; 561/08; 575/09; 595/09 e 608/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-01-28"
 data_publicacao_dou: "2010-01-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o documento de revisão nº 01 referente aos Pronunciamentos CPC 02, CPC 03, CPC 16, CPC 26 e CPC 36 e à Orientação Técnica OCPC 01 emitidos pelo Comitê de Pronunciamentos Contábeis. Altera as Deliberações 534/08; 547/08; 561/08; 575/09; 595/09 e 608/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli624.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli624.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 624
 

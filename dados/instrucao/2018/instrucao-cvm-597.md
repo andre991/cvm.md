@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-597"
+id: "cvm:instrucao:597"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "597"
 titulo: "Instrução CVM 597"
+data: "2018-04-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 558, de 26 de março de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst597.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-04-26"
 data_publicacao_dou: "2018-04-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 558, de 26 de março de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst597.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst597.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 597
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-198"
+id: "cvm:instrucao:198"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "198"
 titulo: "Instrução CVM 198"
+data: "1977-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 188/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1977-07-11"
 data_publicacao_dou: "1993-03-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da tabela de corretagens adotada pelos membros das Bolsas de Valores. Revoga a Instrução 188/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst198.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst198.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 198
 

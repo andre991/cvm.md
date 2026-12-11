@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-74"
+id: "cvm:resolucao:74"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "74"
 titulo: "Resolução CVM 74"
+data: "2022-03-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 29, do Comitê de Pronunciamentos Contábeis - CPC, que trata de ativo biológico e produto agrícola. (Retificada no DOU de 07.04.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol074.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-22"
 data_publicacao_dou: "2022-03-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 29, do Comitê de Pronunciamentos Contábeis - CPC, que trata de ativo biológico e produto agrícola. (Retificada no DOU de 07.04.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol074.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol074.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 74
 

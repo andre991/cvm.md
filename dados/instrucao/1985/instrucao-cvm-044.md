@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-44"
+id: "cvm:instrucao:44"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "44"
 titulo: "Instrução CVM 44"
+data: "1985-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a utilização de posições opostas, para fins de garantia nos mercados a termo, a futuro e de opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1985-08-21"
 data_publicacao_dou: "1985-08-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a utilização de posições opostas, para fins de garantia nos mercados a termo, a futuro e de opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst044.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst044.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 44
 

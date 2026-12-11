@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-483"
+id: "cvm:instrucao:483"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "483"
 titulo: "Instrução CVM 483"
+data: "2010-07-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de analista de valores mobiliários. Revoga as Instruções 388/03; 412/04; 430/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst483.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-07-06"
 data_publicacao_dou: "2010-07-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de analista de valores mobiliários. Revoga as Instruções 388/03; 412/04; 430/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst483.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst483.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst483consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 483
 

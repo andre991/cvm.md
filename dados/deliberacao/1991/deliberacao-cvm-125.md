@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-125"
+id: "cvm:deliberacao:125"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "125"
 titulo: "Deliberação CVM 125"
+data: "1991-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro prévio na CVM as ofertas que envolvam a procura de interessados na aquisição de valores mobiliários de emissão de companhia incluída no processo de privatização observados os requisitos mencionados."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-24"
 data_publicacao_dou: "1991-07-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro prévio na CVM as ofertas que envolvam a procura de interessados na aquisição de valores mobiliários de emissão de companhia incluída no processo de privatização observados os requisitos mencionados."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli125.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli125.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 125
 

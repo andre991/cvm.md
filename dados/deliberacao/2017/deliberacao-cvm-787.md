@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-787"
+id: "cvm:deliberacao:787"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "787"
 titulo: "Deliberação CVM 787"
+data: "2017-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 06 (R2) do Comitê de Pronunciamentos Contábeis, que trata de operações de arrendamento mercantil. Revoga a Deliberação CVM 645/10 - (Republicada no DOU de 26.12.17)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli787.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-12-20"
 data_publicacao_dou: "2017-12-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 06 (R2) do Comitê de Pronunciamentos Contábeis, que trata de operações de arrendamento mercantil. Revoga a Deliberação CVM 645/10 - (Republicada no DOU de 26.12.17)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli787.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli787.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 787
 

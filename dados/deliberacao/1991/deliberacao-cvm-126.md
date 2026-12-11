@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-126"
+id: "cvm:deliberacao:126"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "126"
 titulo: "Deliberação CVM 126"
+data: "1991-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao SMI para baixar Atos Declaratórios cancelando autorização para funcionamento das sociedades corretoras, bem como para o exercício das atividades das sociedades distribuidoras no mercado de valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-07-24"
 data_publicacao_dou: "1991-07-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao SMI para baixar Atos Declaratórios cancelando autorização para funcionamento das sociedades corretoras, bem como para o exercício das atividades das sociedades distribuidoras no mercado de valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli126.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli126.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 126
 

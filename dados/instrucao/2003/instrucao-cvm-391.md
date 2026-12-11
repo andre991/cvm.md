@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-391"
+id: "cvm:instrucao:391"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "391"
 titulo: "Instrução CVM 391"
+data: "2003-07-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst391.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-07-16"
 data_publicacao_dou: "2003-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos Fundos de Investimento em Participações."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst391.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst391.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst391consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 391
 

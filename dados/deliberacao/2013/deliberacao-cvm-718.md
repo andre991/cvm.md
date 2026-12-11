@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-718"
+id: "cvm:deliberacao:718"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "718"
 titulo: "Deliberação CVM 718"
+data: "2013-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 03 referente aos Pronunciamentos CPC 01 (R1), CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 05 (R1), CPC 06 (R1), CPC 07 (R1), CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 16, CPC 19 (R2), CPC 21 (R1), CPC 23, CPC 24, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 32, CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39 e CPC 41 emitidos pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2013-12-17"
 data_publicacao_dou: "2013-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 03 referente aos Pronunciamentos CPC 01 (R1), CPC 02 (R2), CPC 03 (R2), CPC 04 (R1), CPC 05 (R1), CPC 06 (R1), CPC 07 (R1), CPC 10 (R1), CPC 11, CPC 15 (R1), CPC 16, CPC 19 (R2), CPC 21 (R1), CPC 23, CPC 24, CPC 26 (R1), CPC 27, CPC 28, CPC 29, CPC 31, CPC 32, CPC 36 (R3), CPC 37 (R1), CPC 38, CPC 39 e CPC 41 emitidos pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli718.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli718.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 718
 

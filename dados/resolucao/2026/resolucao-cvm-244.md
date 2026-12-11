@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-244"
+id: "cvm:resolucao:244"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "244"
 titulo: "Resolução CVM 244"
+data: "2026-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol244.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-05-29"
 data_publicacao_dou: "2026-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 193, de 20 de outubro de 2023."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol244.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol244.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 244
 

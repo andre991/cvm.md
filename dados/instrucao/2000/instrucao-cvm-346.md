@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-346"
+id: "cvm:instrucao:346"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "346"
 titulo: "Instrução CVM 346"
+data: "2000-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a contabilização e a divulgação de informações, pelas companhias abertas, dos efeitos decorrentes da adesão ao programa de Recuperação Fiscal - REFIS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst346.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-09-29"
 data_publicacao_dou: "2000-10-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a contabilização e a divulgação de informações, pelas companhias abertas, dos efeitos decorrentes da adesão ao programa de Recuperação Fiscal - REFIS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst346.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst346.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 346
 

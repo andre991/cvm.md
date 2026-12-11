@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-375"
+id: "cvm:instrucao:375"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "375"
 titulo: "Instrução CVM 375"
+data: "2002-08-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst375.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-08-14"
 data_publicacao_dou: "2002-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os critérios para registro e avaliação contábil de títulos e valores mobiliários pelos fundos de investimento financeiro, pelos fundos de aplicação em quotas de fundos de investimento e pelos fundos de investimento no exterior."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst375.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst375.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 375
 

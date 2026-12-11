@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-238"
+id: "cvm:resolucao:238"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "238"
 titulo: "Resolução CVM 238"
+data: "2025-12-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 28 – Alterações decorrentes do Pronunciamento Técnico CPC 51, emitido pelo Comitê de Pronunciamentos Contábeis – CPC. (Retificada no DOU de 21.05.2026)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol238.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-12-23"
 data_publicacao_dou: "2025-12-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 28 – Alterações decorrentes do Pronunciamento Técnico CPC 51, emitido pelo Comitê de Pronunciamentos Contábeis – CPC. (Retificada no DOU de 21.05.2026)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol238.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol238.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 238
 

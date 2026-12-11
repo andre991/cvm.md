@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-450"
+id: "cvm:deliberacao:450"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "450"
 titulo: "Deliberação CVM 450"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandro Cambuim Barreto, Amplo Fomento Mercantil Ltda., Ana Maria Lage Pessoa Patrus, Ana Paula Pereira dos Santos, Carlos Andre Lopes da Silva, Cassio Tadeu Siqueira, Catia Soraia Beck Kirchner, Cristhian Reis Fidelis, Denison Resplandes dos Santos, Edivando Ferreira Lara, Eli Moreira da Silva, Erneide de Araújo Gomes, Giovanni Porto Miglio, Girlane Coutinho de Melo, Gleidson Correia Sena Tome, Gloria Peixoto Calixto, Igor Luciano Vieira, Isabel Cristina Franco Cavalcante, Jaqueline Franco Miranda Batista, JLC Representações Ltda., José Airton Santiago Pereira, Juarez Felissimo Soares, Lucival de Lima Rabelo, Luciano Charlon Silva Cruz, Magna Maria de Oliveira, Marconi de Azevedo, Maria de Lourdes da Silva, Maria Ivonete Sabino da Silva, Maria Marlene Silva Monteiro, Mirna Kelly Raiol Fontes, Nadja Tereza Barroso dos Santos, Nelson Farina Fonseca, Osmar dos Santos, Oziel Ramos, Renato Zanol Santos Neves, Samuel Azevedo dos Santos, Sebastião Rodrigues Monteiro -, Vanderlei Lamas Gomes, Vilma Terezinha da Silva e Zelia Maria Nicolino de Mendonça não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli450.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "2002-10-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Alexandro Cambuim Barreto, Amplo Fomento Mercantil Ltda., Ana Maria Lage Pessoa Patrus, Ana Paula Pereira dos Santos, Carlos Andre Lopes da Silva, Cassio Tadeu Siqueira, Catia Soraia Beck Kirchner, Cristhian Reis Fidelis, Denison Resplandes dos Santos, Edivando Ferreira Lara, Eli Moreira da Silva, Erneide de Araújo Gomes, Giovanni Porto Miglio, Girlane Coutinho de Melo, Gleidson Correia Sena Tome, Gloria Peixoto Calixto, Igor Luciano Vieira, Isabel Cristina Franco Cavalcante, Jaqueline Franco Miranda Batista, JLC Representações Ltda., José Airton Santiago Pereira, Juarez Felissimo Soares, Lucival de Lima Rabelo, Luciano Charlon Silva Cruz, Magna Maria de Oliveira, Marconi de Azevedo, Maria de Lourdes da Silva, Maria Ivonete Sabino da Silva, Maria Marlene Silva Monteiro, Mirna Kelly Raiol Fontes, Nadja Tereza Barroso dos Santos, Nelson Farina Fonseca, Osmar dos Santos, Oziel Ramos, Renato Zanol Santos Neves, Samuel Azevedo dos Santos, Sebastião Rodrigues Monteiro -, Vanderlei Lamas Gomes, Vilma Terezinha da Silva e Zelia Maria Nicolino de Mendonça não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli450.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli450.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 450
 

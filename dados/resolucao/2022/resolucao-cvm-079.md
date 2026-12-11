@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-79"
+id: "cvm:resolucao:79"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "79"
 titulo: "Resolução CVM 79"
+data: "2022-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instrução CVM nº 200, de 3 de agosto de 1993, a Instrução CVM nº 280, de 14 de maio de 1998, a Instrução CVM nº 424, de 4 de outubro de 2005, os itens IX e XII do Anexo A e os itens 9 e 12 do Anexo B da Resolução CVM nº 51, de 31 de agosto de 2001, a Deliberação CVM nº 475, de 30 de dezembro de 2004, e a Nota Explicativa à Instrução CVM nº 87, de 3 de novembro de 1988."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol079.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-29"
 data_publicacao_dou: "2022-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instrução CVM nº 200, de 3 de agosto de 1993, a Instrução CVM nº 280, de 14 de maio de 1998, a Instrução CVM nº 424, de 4 de outubro de 2005, os itens IX e XII do Anexo A e os itens 9 e 12 do Anexo B da Resolução CVM nº 51, de 31 de agosto de 2001, a Deliberação CVM nº 475, de 30 de dezembro de 2004, e a Nota Explicativa à Instrução CVM nº 87, de 3 de novembro de 1988."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol079.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol079.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 79
 

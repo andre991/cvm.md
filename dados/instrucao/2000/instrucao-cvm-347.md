@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-347"
+id: "cvm:instrucao:347"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "347"
 titulo: "Instrução CVM 347"
+data: "2000-09-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst347.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-09-29"
 data_publicacao_dou: "2000-10-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que dispõe sobre a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst347.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst347.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 347
 

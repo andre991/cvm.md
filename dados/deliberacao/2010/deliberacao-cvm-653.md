@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-653"
+id: "cvm:deliberacao:653"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "653"
 titulo: "Deliberação CVM 653"
+data: "2010-12-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Orientação OCPC 04 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da Interpretação Técnica ICPC 02 às entidades de incorporação imobiliária brasileiras."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli653.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-14"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Orientação OCPC 04 do Comitê de Pronunciamentos Contábeis, que trata da aplicação da Interpretação Técnica ICPC 02 às entidades de incorporação imobiliária brasileiras."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli653.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli653.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 653
 

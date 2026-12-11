@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-390"
+id: "cvm:deliberacao:390"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "390"
 titulo: "Deliberação CVM 390"
+data: "2001-05-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a celebração de Termo de Compromisso e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli390.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-05-08"
 data_publicacao_dou: "2001-06-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a celebração de Termo de Compromisso e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli390.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli390.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli390consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 390
 

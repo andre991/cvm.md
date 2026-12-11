@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-319"
+id: "cvm:instrucao:319"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "319"
 titulo: "Instrução CVM 319"
+data: "1999-12-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst319.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-12-03"
 data_publicacao_dou: "1999-12-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as operações de incorporação, fusão e cisão envolvendo companhia aberta."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst319.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst319.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst319consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 319
 

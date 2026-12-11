@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-621"
+id: "cvm:instrucao:621"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "621"
 titulo: "Instrução CVM 621"
+data: "2020-03-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga a Instrução CVM nº 559, de 27 de março de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-03-17"
 data_publicacao_dou: "2020-03-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga a Instrução CVM nº 559, de 27 de março de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst621.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst621.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 621
 

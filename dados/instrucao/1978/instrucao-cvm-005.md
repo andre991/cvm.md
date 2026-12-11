@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-5"
+id: "cvm:instrucao:5"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "5"
 titulo: "Instrução CVM 5"
+data: "1978-12-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a admissão à negociação de valores mobiliários emitidos pelas companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst005.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1978-12-26"
 data_publicacao_dou: "1978-12-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a admissão à negociação de valores mobiliários emitidos pelas companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst005.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst005.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 5
 

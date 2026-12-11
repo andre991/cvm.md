@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-625"
+id: "cvm:instrucao:625"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "625"
 titulo: "Instrução CVM 625"
+data: "2020-05-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre participação e votação a distância em assembleias de debenturistas e altera dispositivos da Instrução CVM nº 476, de 16 de janeiro de 2009, e da Instrução CVM nº 583, de 20 de dezembro de 2016."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst625.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-05-14"
 data_publicacao_dou: "2020-05-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre participação e votação a distância em assembleias de debenturistas e altera dispositivos da Instrução CVM nº 476, de 16 de janeiro de 2009, e da Instrução CVM nº 583, de 20 de dezembro de 2016."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst625.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/inst625.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 625
 

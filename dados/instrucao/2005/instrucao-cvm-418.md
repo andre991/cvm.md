@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-418"
+id: "cvm:instrucao:418"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "418"
 titulo: "Instrução CVM 418"
+data: "2005-04-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 205/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-04-19"
 data_publicacao_dou: "2005-04-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 205/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst418.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst418.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 418
 

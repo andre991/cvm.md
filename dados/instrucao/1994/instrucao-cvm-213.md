@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-213"
+id: "cvm:instrucao:213"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "213"
 titulo: "Instrução CVM 213"
+data: "1994-05-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 91/88, 148/91, 177/92 e 186/92, para autorizar a aplicação de recursos de fundos mútuos de investimento em ações e de fundos de investimentos cultural e artísticos em quotas de fundos de renda fixa. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst213.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-05-23"
 data_publicacao_dou: "1994-05-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 91/88, 148/91, 177/92 e 186/92, para autorizar a aplicação de recursos de fundos mútuos de investimento em ações e de fundos de investimentos cultural e artísticos em quotas de fundos de renda fixa. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst213.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst213.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst213consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 213
 

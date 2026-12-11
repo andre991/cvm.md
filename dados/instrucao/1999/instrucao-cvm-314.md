@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-314"
+id: "cvm:instrucao:314"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "314"
 titulo: "Instrução CVM 314"
+data: "1999-09-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimentos em Títulos e Valores Mobiliários, destinados, exclusivamente, a investidores qualificados durante a vigência da Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst314.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-09-24"
 data_publicacao_dou: "1999-09-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a possibilidade de negociações privadas com valores mobiliários por parte dos Fundos de Investimentos em Títulos e Valores Mobiliários, destinados, exclusivamente, a investidores qualificados durante a vigência da Contribuição Provisória sobre Movimentação ou Transmissão de Valores e de Créditos e Direitos de Natureza Financeira (CPMF)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst314.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst314.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 314
 

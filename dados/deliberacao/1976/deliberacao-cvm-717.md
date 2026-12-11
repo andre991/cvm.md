@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-717"
+id: "cvm:deliberacao:717"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "717"
 titulo: "Deliberação CVM 717"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Interpretações Técnicas nº 01 referente às Interpretações Técnicas ICPC 03, ICPC 07, ICPC 13, ICPC 14 e ICPC 16 emitidas pelo Comitê de Pronunciamentos Contábeis."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli717.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2013-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Interpretações Técnicas nº 01 referente às Interpretações Técnicas ICPC 03, ICPC 07, ICPC 13, ICPC 14 e ICPC 16 emitidas pelo Comitê de Pronunciamentos Contábeis."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli717.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli717.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 717
 

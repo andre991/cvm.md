@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-102"
+id: "cvm:deliberacao:102"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "102"
 titulo: "Deliberação CVM 102"
+data: "1991-01-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina a suspensão da negociação no mercado secundário de balcão dos extratos demonstrativos dos créditos oriundos de empréstimo compulsório conversíveis em ações preferenciais nominativas classe \"B\" de emissão da ELETROBRÁS."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-01-04"
 data_publicacao_dou: "1991-01-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina a suspensão da negociação no mercado secundário de balcão dos extratos demonstrativos dos créditos oriundos de empréstimo compulsório conversíveis em ações preferenciais nominativas classe \"B\" de emissão da ELETROBRÁS."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli102.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli102.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 102
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-193"
+id: "cvm:instrucao:193"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "193"
 titulo: "Instrução CVM 193"
+data: "1992-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Autoriza a inclusão de debêntures conversíveis em ações como ativo referencial para negociação no mercado de opções. ALTERA dispositivo da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções referenciados em valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst193.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-23"
 data_publicacao_dou: "1992-07-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Autoriza a inclusão de debêntures conversíveis em ações como ativo referencial para negociação no mercado de opções. ALTERA dispositivo da Instrução 120/90, que dispõe sobre os mercados futuros, a termo e de opções referenciados em valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst193.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst193.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 193
 

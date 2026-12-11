@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-459"
+id: "cvm:instrucao:459"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "459"
 titulo: "Instrução CVM 459"
+data: "2007-09-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento vinculados exclusivamente a planos de previdência complementar ou a seguros de vida com cláusula de cobertura por sobrevivência, estruturados na modalidade de contribuição variável, a que se referem os arts. 76 e seguintes da Lei nº 11.196, de 21 de novembro de 2005."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst459.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-09-17"
 data_publicacao_dou: "2007-09-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento vinculados exclusivamente a planos de previdência complementar ou a seguros de vida com cláusula de cobertura por sobrevivência, estruturados na modalidade de contribuição variável, a que se referem os arts. 76 e seguintes da Lei nº 11.196, de 21 de novembro de 2005."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst459.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst459.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst459consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 459
 

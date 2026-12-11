@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-489"
+id: "cvm:instrucao:489"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "489"
 titulo: "Instrução CVM 489"
+data: "2001-12-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento em Direitos Creditórios - FIDC e dos Fundos de Investimento em Cotas de Fundos de Investimento em Direitos Creditórios - FIC-FIDC, regidos pela Instrução 356/01, dos Fundos de Investimento em Direitos Creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, regidos pela Instrução 399/03 e dos Fundos de Investimento em Direitos Creditórios Não Padronizados - FIDC-NP, regidos pela Instrução 444/06. Altera a Instrução 356/01."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst489.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-12-17"
 data_publicacao_dou: "2011-01-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a elaboração e divulgação das Demonstrações Financeiras dos Fundos de Investimento em Direitos Creditórios - FIDC e dos Fundos de Investimento em Cotas de Fundos de Investimento em Direitos Creditórios - FIC-FIDC, regidos pela Instrução 356/01, dos Fundos de Investimento em Direitos Creditórios no âmbito do Programa de Incentivo à Implementação de Projetos de Interesse Social - FIDC-PIPS, regidos pela Instrução 399/03 e dos Fundos de Investimento em Direitos Creditórios Não Padronizados - FIDC-NP, regidos pela Instrução 444/06. Altera a Instrução 356/01."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst489.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst489.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 489
 

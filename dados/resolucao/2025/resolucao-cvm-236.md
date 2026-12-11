@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-236"
+id: "cvm:resolucao:236"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "236"
 titulo: "Resolução CVM 236"
+data: "2025-12-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Resoluções CVM nº 47, de 31 de agosto de 2021, e CVM nº 232, de 3 de julho de 2025."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol236.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2025-12-09"
 data_publicacao_dou: "2025-12-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Resoluções CVM nº 47, de 31 de agosto de 2021, e CVM nº 232, de 3 de julho de 2025."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol236.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol236.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 236
 

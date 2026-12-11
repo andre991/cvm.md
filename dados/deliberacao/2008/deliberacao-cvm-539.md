@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-539"
+id: "cvm:deliberacao:539"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "539"
 titulo: "Deliberação CVM 539"
+data: "2008-03-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Conceitual Básico do CPC que dispõe sobre a Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis. Revoga a Deliberação 29/86, a partir de dezembro de 2008."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli539.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-03-14"
 data_publicacao_dou: "2008-03-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Conceitual Básico do CPC que dispõe sobre a Estrutura Conceitual para a Elaboração e Apresentação das Demonstrações Contábeis. Revoga a Deliberação 29/86, a partir de dezembro de 2008."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli539.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli539.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 539
 

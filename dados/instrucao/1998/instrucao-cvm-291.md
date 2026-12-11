@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-291"
+id: "cvm:instrucao:291"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "291"
 titulo: "Instrução CVM 291"
+data: "1998-09-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 290/98, que dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst291.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-09-25"
 data_publicacao_dou: "1998-10-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 290/98, que dispõe sobre a aquisição, por companhias abertas, de ações de sua própria emissão, mediante operações com opções."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst291.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst291.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 291
 

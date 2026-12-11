@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-522"
+id: "cvm:instrucao:522"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "522"
 titulo: "Instrução CVM 522"
+data: "2012-05-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 409/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst522.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-05-08"
 data_publicacao_dou: "2012-05-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 409/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst522.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst522.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst522consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 522
 

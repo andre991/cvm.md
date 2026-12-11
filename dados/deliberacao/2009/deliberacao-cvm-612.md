@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-612"
+id: "cvm:deliberacao:612"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "612"
 titulo: "Deliberação CVM 612"
+data: "2009-12-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 02 do Comitê de Pronunciamentos Contábeis, que trata de contrato de construção do setor imobiliário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-12-22"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 02 do Comitê de Pronunciamentos Contábeis, que trata de contrato de construção do setor imobiliário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli612.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli612.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 612
 

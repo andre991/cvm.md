@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-22"
+id: "cvm:instrucao:22"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "22"
 titulo: "Instrução CVM 22"
+data: "1982-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Modifica a Instrução CVM nº 09, de 11.10.79, quanto ao envio de informações anuais à CVM por parte das companhias abertas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst022.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-04-15"
 data_publicacao_dou: "1982-04-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Modifica a Instrução CVM nº 09, de 11.10.79, quanto ao envio de informações anuais à CVM por parte das companhias abertas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst022.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst022.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 22
 

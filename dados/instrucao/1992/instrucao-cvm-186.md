@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-186"
+id: "cvm:instrucao:186"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "186"
 titulo: "Instrução CVM 186"
-data_assinatura: "1992-03-17"
+data: "1992-03-17"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento cultural e artístico. (Publicada no DOU de 24/03/92)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1992-03-17"
 ementa: "Dispõe sobre a constituição, o funcionamento e a administração dos fundos de investimento cultural e artístico. (Publicada no DOU de 24/03/92)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst186.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst186.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst186consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 186
 

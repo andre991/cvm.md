@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-569"
+id: "cvm:deliberacao:569"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "569"
 titulo: "Deliberação CVM 569"
+data: "1977-07-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 545/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli569.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1977-07-11"
 data_publicacao_dou: "2009-03-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Estrutura Organizacional da CVM. Revoga a Deliberação 545/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli569.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli569.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 569
 

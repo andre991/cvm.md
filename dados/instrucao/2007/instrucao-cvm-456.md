@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-456"
+id: "cvm:instrucao:456"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "456"
 titulo: "Instrução CVM 456"
+data: "2007-06-22"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 332/00 e 409/04."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst456.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-06-22"
 data_publicacao_dou: "2007-06-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 332/00 e 409/04."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst456.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst456.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst456consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 456
 

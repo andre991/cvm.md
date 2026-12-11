@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-536"
+id: "cvm:deliberacao:536"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "536"
 titulo: "Deliberação CVM 536"
+data: "2008-02-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a dispensa de constituição e exigência, cobrança administrativa e cobrança judicial dos créditos tributários de titularidade da CVM de valores irrisórios cuja cobrança não justifique o custo respectivo."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli536.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-02-29"
 data_publicacao_dou: "2008-03-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a dispensa de constituição e exigência, cobrança administrativa e cobrança judicial dos créditos tributários de titularidade da CVM de valores irrisórios cuja cobrança não justifique o custo respectivo."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli536.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli536.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 536
 

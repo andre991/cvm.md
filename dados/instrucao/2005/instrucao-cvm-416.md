@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-416"
+id: "cvm:instrucao:416"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "416"
 titulo: "Instrução CVM 416"
+data: "2005-03-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece prazo para adaptação da carteira dos fundos de investimento extramercado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-03-29"
 data_publicacao_dou: "2005-04-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece prazo para adaptação da carteira dos fundos de investimento extramercado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst416.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst416.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 416
 

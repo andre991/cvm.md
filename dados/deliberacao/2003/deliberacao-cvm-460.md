@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-460"
+id: "cvm:deliberacao:460"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "460"
 titulo: "Deliberação CVM 460"
+data: "2003-06-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o item II da Deliberação 161/94 que cria a Comissão Consultiva sobre Normas Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-06-17"
 data_publicacao_dou: "2003-06-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o item II da Deliberação 161/94 que cria a Comissão Consultiva sobre Normas Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli460.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli460.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 460
 

@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-188"
+id: "cvm:resolucao:188"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "188"
 titulo: "Resolução CVM 188"
+data: "2023-10-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 22, emitido pelo Comitê de Pronunciamentos Contábeis. (Retificada no DOU de 24.10.2023)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-09"
 data_publicacao_dou: "2023-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos nº 22, emitido pelo Comitê de Pronunciamentos Contábeis. (Retificada no DOU de 24.10.2023)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol188.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol188.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 188
 

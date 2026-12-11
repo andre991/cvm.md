@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-4"
+id: "cvm:resolucao:4"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "4"
 titulo: "Resolução CVM 4"
+data: "2020-08-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios estabelecidos pela Instrução CVM nº 588, de 13 de julho de 2017. (Retificada no DOU de 25.08.2020)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-08-20"
 data_publicacao_dou: "2020-08-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Promove alterações temporárias, em caráter experimental, em requisitos regulatórios estabelecidos pela Instrução CVM nº 588, de 13 de julho de 2017. (Retificada no DOU de 25.08.2020)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol004.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol004.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 4
 

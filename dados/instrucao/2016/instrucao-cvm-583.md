@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-583"
+id: "cvm:instrucao:583"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "583"
 titulo: "Instrução CVM 583"
+data: "2016-12-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o exercício da função de agente fiduciário. Altera dispositivos das Instruções 400/03, 414/04, 476/09, 480/09, 510/11 e 566/15. Revoga a Instrução 28/83 e a Nota Explicativa 27/83."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst583.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-12-20"
 data_publicacao_dou: "2016-12-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o exercício da função de agente fiduciário. Altera dispositivos das Instruções 400/03, 414/04, 476/09, 480/09, 510/11 e 566/15. Revoga a Instrução 28/83 e a Nota Explicativa 27/83."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst583.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst583.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst583consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 583
 

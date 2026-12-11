@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-446"
+id: "cvm:deliberacao:446"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "446"
 titulo: "Deliberação CVM 446"
+data: "2002-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspensão de distribuição de ações no mercado de valores, sem o registro de distribuição pública na CVM da Global Nordeste Participações e Investimentos S.A."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli446.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-09-20"
 data_publicacao_dou: "2002-09-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspensão de distribuição de ações no mercado de valores, sem o registro de distribuição pública na CVM da Global Nordeste Participações e Investimentos S.A."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli446.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli446.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 446
 

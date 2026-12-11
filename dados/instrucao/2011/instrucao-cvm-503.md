@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-503"
+id: "cvm:instrucao:503"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "503"
 titulo: "Instrução CVM 503"
+data: "2011-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revoga as Instruções 11/80; 16/80; 17/81; 67/87; 74/88; 86/88; 95/89; 111/90; 130/90; 141/91; 143/91; 157/91; 162/91; 175/92; 182/92; 194/92; 217/94; 222/94; 405/04; 407/04; 428/06."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst503.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-09-20"
 data_publicacao_dou: "2011-09-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revoga as Instruções 11/80; 16/80; 17/81; 67/87; 74/88; 86/88; 95/89; 111/90; 130/90; 141/91; 143/91; 157/91; 162/91; 175/92; 182/92; 194/92; 217/94; 222/94; 405/04; 407/04; 428/06."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst503.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst503.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 503
 

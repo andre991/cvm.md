@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-520"
+id: "cvm:instrucao:520"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "520"
 titulo: "Instrução CVM 520"
+data: "2012-04-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos à Instrução 480/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst520.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-04-16"
 data_publicacao_dou: "2012-04-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos à Instrução 480/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst520.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst520.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 520
 

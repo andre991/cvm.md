@@ -1,16 +1,21 @@
 ---
-id: "instrucao-cvm-357"
+id: "cvm:instrucao:357"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "357"
 titulo: "Instrução CVM 357"
-data_assinatura: "2001-12-21"
+data: "2001-12-21"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 229/95, que dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei nº 6.385/76."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst357.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2001-12-21"
 ementa: "Altera a Instrução 229/95, que dispõe sobre o cancelamento do registro de que trata o art. 21 da Lei nº 6.385/76."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst357.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst357.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 357
 

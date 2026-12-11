@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-632"
+id: "cvm:deliberacao:632"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "632"
 titulo: "Deliberação CVM 632"
+data: "2010-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – FIRV Consultoria e Administração de Recursos Financeiros Ltda. e Srs. Thales Emanuelle Maioline, Iany Marcia Maioline e Oseias Marques Ventura. (Retificada no DOU de 06.07.10)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-06-23"
 data_publicacao_dou: "2010-06-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – FIRV Consultoria e Administração de Recursos Financeiros Ltda. e Srs. Thales Emanuelle Maioline, Iany Marcia Maioline e Oseias Marques Ventura. (Retificada no DOU de 06.07.10)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli632.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli632.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 632
 

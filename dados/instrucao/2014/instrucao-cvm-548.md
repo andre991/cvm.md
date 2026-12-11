@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-548"
+id: "cvm:instrucao:548"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "548"
 titulo: "Instrução CVM 548"
+data: "2014-05-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, acrescenta e revoga dispositivos da Instrução 400/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst548.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-05-06"
 data_publicacao_dou: "2014-05-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera, acrescenta e revoga dispositivos da Instrução 400/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst548.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst548.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 548
 

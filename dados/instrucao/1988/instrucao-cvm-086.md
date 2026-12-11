@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-86"
+id: "cvm:instrucao:86"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "86"
 titulo: "Instrução CVM 86"
+data: "1988-10-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o plano de desenvolvimento do mercado de valores mobiliários e constitui o Conselho Curador."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst086.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-10-20"
 data_publicacao_dou: "1988-12-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o plano de desenvolvimento do mercado de valores mobiliários e constitui o Conselho Curador."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst086.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst086.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 86
 

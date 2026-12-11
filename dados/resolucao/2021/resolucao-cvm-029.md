@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-29"
+id: "cvm:resolucao:29"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "29"
 titulo: "Resolução CVM 29"
+data: "2021-05-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as regras para constituição e funcionamento de ambiente regulatório experimental (sandbox regulatório) e revoga a Instrução CVM nº 626, de 15 de maio de 2020."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol029.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-11"
 data_publicacao_dou: "2021-05-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as regras para constituição e funcionamento de ambiente regulatório experimental (sandbox regulatório) e revoga a Instrução CVM nº 626, de 15 de maio de 2020."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol029.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol029.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 29
 

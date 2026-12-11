@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-550"
+id: "cvm:instrucao:550"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "550"
 titulo: "Instrução CVM 550"
+data: "2014-07-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivo à Instrução 401/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst550.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-07-17"
 data_publicacao_dou: "2014-07-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivo à Instrução 401/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst550.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst550.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 550
 

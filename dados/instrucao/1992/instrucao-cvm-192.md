@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-192"
+id: "cvm:instrucao:192"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "192"
 titulo: "Instrução CVM 192"
+data: "1992-07-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre ajuste a valor presente e atualização monetária nos registros contábeis na forma societária, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências. Revoga a Instrução 187/92."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst192.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-15"
 data_publicacao_dou: "1992-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre ajuste a valor presente e atualização monetária nos registros contábeis na forma societária, para o pleno atendimento aos Princípios Fundamentais de Contabilidade, e dá outras providências. Revoga a Instrução 187/92."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst192.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst192.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 192
 

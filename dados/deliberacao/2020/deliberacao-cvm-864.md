@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-864"
+id: "cvm:deliberacao:864"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "864"
 titulo: "Deliberação CVM 864"
+data: "2020-07-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga a suspensão da eficácia do art. 9º da Instrução CVM nº 476, de 16 de janeiro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli864.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-07-28"
 data_publicacao_dou: "2020-07-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga a suspensão da eficácia do art. 9º da Instrução CVM nº 476, de 16 de janeiro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli864.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli864.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 864
 

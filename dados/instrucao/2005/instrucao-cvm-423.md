@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-423"
+id: "cvm:instrucao:423"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "423"
 titulo: "Instrução CVM 423"
+data: "2005-09-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o envio de informações e o registro na CVM dos Fundos de Aposentadoria Programada Individual - FAPI."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-09-28"
 data_publicacao_dou: "2005-09-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o envio de informações e o registro na CVM dos Fundos de Aposentadoria Programada Individual - FAPI."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst423.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst423.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst423consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 423
 

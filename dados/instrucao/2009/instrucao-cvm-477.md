@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-477"
+id: "cvm:instrucao:477"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "477"
 titulo: "Instrução CVM 477"
+data: "2009-01-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas Emergentes."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst477.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-01-28"
 data_publicacao_dou: "2009-01-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 209/94, que dispõe sobre a constituição, o funcionamento e a administração dos Fundos Mútuos de Investimento em Empresas Emergentes."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst477.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst477.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 477
 

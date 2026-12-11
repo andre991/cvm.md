@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-640"
+id: "cvm:deliberacao:640"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "640"
 titulo: "Deliberação CVM 640"
+data: "2010-10-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis. Revoga a Deliberação 534/08."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-10-05"
 data_publicacao_dou: "2010-10-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 02(R2) do Comitê de Pronunciamentos Contábeis - CPC sobre efeitos das mudanças nas taxas de câmbio e conversão de demonstrações contábeis. Revoga a Deliberação 534/08."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli640.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli640.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 640
 

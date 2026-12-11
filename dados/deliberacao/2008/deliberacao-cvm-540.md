@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-540"
+id: "cvm:deliberacao:540"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "540"
 titulo: "Deliberação CVM 540"
+data: "2008-03-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Srs. Hermann Greb Netto, Randergel Faria Alves Pereira e Valmir Bastos Pereira."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli540.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2008-03-25"
 data_publicacao_dou: "2008-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Srs. Hermann Greb Netto, Randergel Faria Alves Pereira e Valmir Bastos Pereira."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli540.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli540.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 540
 

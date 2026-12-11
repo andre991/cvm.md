@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-53"
+id: "cvm:instrucao:53"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "53"
 titulo: "Instrução CVM 53"
+data: "1986-07-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Financeiras Extraordinárias pelas companhias abertas que sejam instituições autorizadas a funcionar pelo Banco Central, com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86, e dá outras providências."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst053.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-07-01"
 data_publicacao_dou: "1986-07-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos para elaboração e publicação de Demonstrações Financeiras Extraordinárias pelas companhias abertas que sejam instituições autorizadas a funcionar pelo Banco Central, com vistas à adaptação à nova unidade do sistema monetário instituída pelo Decreto-Lei nº 2284/86, e dá outras providências."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst053.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst053.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 53
 

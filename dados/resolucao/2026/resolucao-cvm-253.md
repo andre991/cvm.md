@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-253"
+id: "cvm:resolucao:253"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "253"
 titulo: "Resolução CVM 253"
+data: "2026-11-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Resolução CVM nº 251, de 5 de novembro de 2026."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol253.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-11-30"
 data_publicacao_dou: "2026-12-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Resolução CVM nº 251, de 5 de novembro de 2026."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol253.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol253.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 253
 

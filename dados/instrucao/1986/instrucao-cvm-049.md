@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-49"
+id: "cvm:instrucao:49"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "49"
 titulo: "Instrução CVM 49"
+data: "1986-04-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os Procedimentos de Auditoria a serem aplicados na revisão especial das Demonstrações Financeiras Extraordinárias referidas na Instrução CVM nº 48, de 20.03.86. (Anexo Pronunciamento IBRACON sobre Revisão Especial de Demonstrações Financeiras Extraordinária)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst049.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-04-03"
 data_publicacao_dou: "1986-04-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os Procedimentos de Auditoria a serem aplicados na revisão especial das Demonstrações Financeiras Extraordinárias referidas na Instrução CVM nº 48, de 20.03.86. (Anexo Pronunciamento IBRACON sobre Revisão Especial de Demonstrações Financeiras Extraordinária)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst049.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst049.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 49
 

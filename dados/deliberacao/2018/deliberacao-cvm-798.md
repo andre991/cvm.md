@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-798"
+id: "cvm:deliberacao:798"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "798"
 titulo: "Deliberação CVM 798"
+data: "2018-08-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Revogação de proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli798.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-01"
 data_publicacao_dou: "2018-08-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Revogação de proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli798.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli798.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 798
 

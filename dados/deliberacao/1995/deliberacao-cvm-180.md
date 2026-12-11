@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-180"
+id: "cvm:deliberacao:180"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "180"
 titulo: "Deliberação CVM 180"
+data: "1995-02-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a estrutura organizacional da CVM. Revoga as Deliberações 155/93 e 166/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli180.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-02-24"
 data_publicacao_dou: "1995-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a estrutura organizacional da CVM. Revoga as Deliberações 155/93 e 166/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli180.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli180.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 180
 

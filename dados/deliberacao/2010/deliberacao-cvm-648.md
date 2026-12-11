@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-648"
+id: "cvm:deliberacao:648"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "648"
 titulo: "Deliberação CVM 648"
+data: "2010-12-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a regulamentação do disposto no Decreto nº 7.259, de 10 de agosto de 2010."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2010-12-14"
 data_publicacao_dou: "2010-12-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a regulamentação do disposto no Decreto nº 7.259, de 10 de agosto de 2010."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli648.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli648.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 648
 

@@ -1,18 +1,23 @@
 ---
-id: "deliberacao-cvm-749"
+id: "cvm:deliberacao:749"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "749"
 titulo: "Deliberação CVM 749"
+data: "2016-01-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Revoga a Deliberação CVM nº 502, de 10 de março de 2006."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli749.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2016-01-15"
 data_publicacao_dou: "2016-01-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a autorização para reprodução e utilização da sigla, do logotipo e do slogan da CVM. Revoga a Deliberação CVM nº 502, de 10 de março de 2006."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli749.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli749.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli749consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 749
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-230"
+id: "cvm:deliberacao:230"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "230"
 titulo: "Deliberação CVM 230"
+data: "1997-10-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Companhia Norte-Nordeste de Distribuição de Energia Elétrica."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli230.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-10-14"
 data_publicacao_dou: "1997-10-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Companhia Norte-Nordeste de Distribuição de Energia Elétrica."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli230.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli230.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 230
 

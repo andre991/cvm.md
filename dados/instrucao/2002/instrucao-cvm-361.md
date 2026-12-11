@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-361"
+id: "cvm:instrucao:361"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "361"
 titulo: "Instrução CVM 361"
+data: "2002-03-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o procedimento aplicável às ofertas públicas de aquisição de ações de companhia aberta, o registro das ofertas públicas de aquisição de ações para cancelamento de registro de companhia aberta, por aumento de participação de acionista controlador, por alienação de controle de companhia aberta, para aquisição de controle de companhia aberta quando envolver permuta por valores mobiliários, e de permuta por valores mobiliários. Revoga a Instrução 229/95, revoga a Instrução 299/99, revoga a Instrução 345/00, e dá outras providências. (Re– texto consolidado sem marcas)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-03-05"
 data_publicacao_dou: "2002-03-07"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o procedimento aplicável às ofertas públicas de aquisição de ações de companhia aberta, o registro das ofertas públicas de aquisição de ações para cancelamento de registro de companhia aberta, por aumento de participação de acionista controlador, por alienação de controle de companhia aberta, para aquisição de controle de companhia aberta quando envolver permuta por valores mobiliários, e de permuta por valores mobiliários. Revoga a Instrução 229/95, revoga a Instrução 299/99, revoga a Instrução 345/00, e dá outras providências. (Re– texto consolidado sem marcas)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst361.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst361consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 361
 

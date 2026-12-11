@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-111"
+id: "cvm:instrucao:111"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "111"
 titulo: "Instrução CVM 111"
+data: "1989-06-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o limite previsto no art. 1º da Instrução 100/89. (Aquisição por companhias abertas de ações de sua própria emissão). Revoga a Instrução 100/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst111.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-06-13"
 data_publicacao_dou: "1990-01-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o limite previsto no art. 1º da Instrução 100/89. (Aquisição por companhias abertas de ações de sua própria emissão). Revoga a Instrução 100/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst111.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst111.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 111
 

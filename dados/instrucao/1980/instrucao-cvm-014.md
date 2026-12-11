@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-14"
+id: "cvm:instrucao:14"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "14"
 titulo: "Instrução CVM 14"
+data: "1980-10-17"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Define as operações em bolsa de valores com opções de compra e venda de ações e estabelece os requisitos para sua realização."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst014.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1980-10-17"
 data_publicacao_dou: "1980-10-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Define as operações em bolsa de valores com opções de compra e venda de ações e estabelece os requisitos para sua realização."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst014.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst014.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst014consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 14
 

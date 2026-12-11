@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-128"
+id: "cvm:deliberacao:128"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "128"
 titulo: "Deliberação CVM 128"
+data: "1991-06-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Constitui comissão para preparar levantamento com o objetivo de divulgar todos os atos normativos da CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-06-31"
 data_publicacao_dou: "1991-08-15"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Constitui comissão para preparar levantamento com o objetivo de divulgar todos os atos normativos da CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli128.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli128.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 128
 

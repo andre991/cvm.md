@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-47"
+id: "cvm:instrucao:47"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "47"
 titulo: "Instrução CVM 47"
+data: "1985-12-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 34/84. Revoga a Instrução 46/85."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1985-12-11"
 data_publicacao_dou: "1985-12-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atualização da Tabela de Corretagens adotada pelos membros das Bolsas de Valores. Altera a Instrução 34/84. Revoga a Instrução 46/85."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst047.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst047.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 47
 

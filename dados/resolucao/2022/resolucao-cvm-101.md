@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-101"
+id: "cvm:resolucao:101"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "101"
 titulo: "Resolução CVM 101"
+data: "2022-05-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Consolidação do Pronunciamento Técnico CPC 20(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de custos de empréstimos. (Retificada no DOU de 19.07.2022)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-05-20"
 data_publicacao_dou: "2022-05-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Consolidação do Pronunciamento Técnico CPC 20(R1) do Comitê de Pronunciamentos Contábeis – CPC, que trata de custos de empréstimos. (Retificada no DOU de 19.07.2022)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol101.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol101.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 101
 

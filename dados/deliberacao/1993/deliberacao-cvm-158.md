@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-158"
+id: "cvm:deliberacao:158"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "158"
 titulo: "Deliberação CVM 158"
+data: "1993-07-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao titular da Superintendência de Relações com Investidores para o fim de baixar Atos Declaratórios autorizando o exercício das atividades de consultor/analista de valores mobiliários, previstas na Instrução 43/85 e na Instrução 82/88. Revoga a Deliberação 130/91."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli158.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-07-21"
 data_publicacao_dou: "1993-08-10"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao titular da Superintendência de Relações com Investidores para o fim de baixar Atos Declaratórios autorizando o exercício das atividades de consultor/analista de valores mobiliários, previstas na Instrução 43/85 e na Instrução 82/88. Revoga a Deliberação 130/91."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli158.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli158.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 158
 

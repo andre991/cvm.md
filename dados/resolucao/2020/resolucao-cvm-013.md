@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-13"
+id: "cvm:resolucao:13"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "13"
 titulo: "Resolução CVM 13"
+data: "2020-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol013.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-11-18"
 data_publicacao_dou: "2020-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o registro, as operações e a divulgação de informações de investidor não residente no País."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol013.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol013consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 13
 

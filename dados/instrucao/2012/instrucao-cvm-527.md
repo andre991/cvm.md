@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-527"
+id: "cvm:instrucao:527"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "527"
 titulo: "Instrução CVM 527"
+data: "2012-10-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst527.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-10-04"
 data_publicacao_dou: "2012-10-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a divulgação voluntária de informações de natureza não contábil denominadas LAJIDA e LAJIR."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst527.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst527.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 527
 

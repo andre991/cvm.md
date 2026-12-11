@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-589"
+id: "cvm:instrucao:589"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "589"
 titulo: "Instrução CVM 589"
+data: "2017-08-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 578, de 30 de agosto de 2016."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst589.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2017-08-18"
 data_publicacao_dou: "2017-08-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 578, de 30 de agosto de 2016."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst589.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst589.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 589
 

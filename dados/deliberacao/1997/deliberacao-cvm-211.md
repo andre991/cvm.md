@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-211"
+id: "cvm:deliberacao:211"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "211"
 titulo: "Deliberação CVM 211"
+data: "1997-03-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição previsto no art. 15 da Lei 6.385/76."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli211.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-03-06"
 data_publicacao_dou: "1997-03-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Intermediação irregular de ações no mercado de valores mobiliários, por parte de pessoas não integrantes do sistema de distribuição previsto no art. 15 da Lei 6.385/76."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli211.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli211.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 211
 

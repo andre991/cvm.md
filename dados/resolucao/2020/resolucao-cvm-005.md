@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-5"
+id: "cvm:resolucao:5"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "5"
 titulo: "Resolução CVM 5"
+data: "2020-08-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 481, de 17 de dezembro de 2009."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol005.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2020-08-27"
 data_publicacao_dou: "2020-08-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 481, de 17 de dezembro de 2009."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol005.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol005.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 5
 

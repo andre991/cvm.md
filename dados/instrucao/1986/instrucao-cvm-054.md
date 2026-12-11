@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-54"
+id: "cvm:instrucao:54"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "54"
 titulo: "Instrução CVM 54"
+data: "1986-07-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "ALTERA disposições da Instrução CVM nº 40, de 07 de novembro de 1984, que dispõe sobre a constituição e operação de Clubes de Investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst054.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1986-07-09"
 data_publicacao_dou: "1986-11-03"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "ALTERA disposições da Instrução CVM nº 40, de 07 de novembro de 1984, que dispõe sobre a constituição e operação de Clubes de Investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst054.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst054.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 54
 

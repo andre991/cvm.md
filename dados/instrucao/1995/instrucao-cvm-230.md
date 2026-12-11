@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-230"
+id: "cvm:instrucao:230"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "230"
 titulo: "Instrução CVM 230"
+data: "1995-01-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst230.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-01-16"
 data_publicacao_dou: "1995-01-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga os prazos previstos no caput e no inciso II do art. 17 da Instrução 220/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst230.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst230.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 230
 

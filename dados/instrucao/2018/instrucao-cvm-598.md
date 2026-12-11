@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-598"
+id: "cvm:instrucao:598"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "598"
 titulo: "Instrução CVM 598"
+data: "2018-05-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de analista de valores mobiliários. Revoga as Instruções 483/10 e 538/13. (Retificada no DOU de 23.05.18)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst598.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-05-03"
 data_publicacao_dou: "2018-05-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de analista de valores mobiliários. Revoga as Instruções 483/10 e 538/13. (Retificada no DOU de 23.05.18)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst598.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst598.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 598
 

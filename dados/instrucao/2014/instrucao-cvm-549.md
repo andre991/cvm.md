@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-549"
+id: "cvm:instrucao:549"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "549"
 titulo: "Instrução CVM 549"
+data: "2014-06-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 409/04, que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-06-24"
 data_publicacao_dou: "2014-06-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 409/04, que dispõe sobre a constituição, a administração, o funcionamento e a divulgação de informações dos fundos de investimento."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst549.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst549.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 549
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-387"
+id: "cvm:instrucao:387"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "387"
 titulo: "Instrução CVM 387"
+data: "2003-04-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e de bolsas de mercadorias e futuros e dá outras providências. Revoga as Instruções 382/03; 383/03; 385/03."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst387.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-04-28"
 data_publicacao_dou: "2003-04-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas e procedimentos a serem observados nas operações realizadas com valores mobiliários, em pregão e em sistemas eletrônicos de negociação e de registro em bolsas de valores e de bolsas de mercadorias e futuros e dá outras providências. Revoga as Instruções 382/03; 383/03; 385/03."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst387.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst387.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst387consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 387
 

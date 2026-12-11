@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-837"
+id: "cvm:deliberacao:837"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "837"
 titulo: "Deliberação CVM 837"
-data_assinatura: "2019-12-10"
+data: "2019-12-10"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003. (Publicada no DOU de 11/12/2019)"
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli837.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2019-12-10"
 ementa: "Oferta irregular de contratos de investimento coletivo no mercado de valores mobiliários sem os registros previstos na Lei nº 6.385, de 7 de dezembro de 1976 e na Instrução CVM nº 400, de 29 de dezembro de 2003. (Publicada no DOU de 11/12/2019)"
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli837.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli837.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 837
 

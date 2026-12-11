@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-352"
+id: "cvm:instrucao:352"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "352"
 titulo: "Instrução CVM 352"
+data: "2001-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a atividade de agente autônomo de investimento. (Retificada no DOU de 17.07.01)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst352.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-06-25"
 data_publicacao_dou: "2001-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a atividade de agente autônomo de investimento. (Retificada no DOU de 17.07.01)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst352.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst352.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 352
 

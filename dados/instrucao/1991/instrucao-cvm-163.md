@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-163"
+id: "cvm:instrucao:163"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "163"
 titulo: "Instrução CVM 163"
+data: "1991-10-31"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a redação do item XV da Instrução 135/90 (rito sumário). (Retificada no DOU de 08.11.91 e de 16.12.91)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst163.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-10-31"
 data_publicacao_dou: "1991-11-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a redação do item XV da Instrução 135/90 (rito sumário). (Retificada no DOU de 08.11.91 e de 16.12.91)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst163.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst163.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 163
 

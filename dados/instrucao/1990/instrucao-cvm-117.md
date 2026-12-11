@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-117"
+id: "cvm:instrucao:117"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "117"
 titulo: "Instrução CVM 117"
+data: "1990-05-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a carteira própria de valores mobiliários das sociedades corretoras e dá outras providências. Revoga a Instrução 105/89."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst117.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1990-05-03"
 data_publicacao_dou: "1990-05-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a carteira própria de valores mobiliários das sociedades corretoras e dá outras providências. Revoga a Instrução 105/89."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst117.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst117.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 117
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-118"
+id: "cvm:deliberacao:118"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "118"
 titulo: "Deliberação CVM 118"
+data: "1991-05-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a composição da Comissão de Assuntos Jurídicos do Mercado de Valores Mobiliários. Revoga a Deliberação 93/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-05-02"
 data_publicacao_dou: "1991-05-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a composição da Comissão de Assuntos Jurídicos do Mercado de Valores Mobiliários. Revoga a Deliberação 93/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli118.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli118.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 118
 

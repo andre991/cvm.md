@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-206"
+id: "cvm:instrucao:206"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "206"
 titulo: "Instrução CVM 206"
+data: "1994-01-14"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre normas contábeis aplicáveis às demonstrações financeiras dos fundos de investimento imobiliário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst206.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-01-14"
 data_publicacao_dou: "1994-01-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre normas contábeis aplicáveis às demonstrações financeiras dos fundos de investimento imobiliário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst206.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst206.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 206
 

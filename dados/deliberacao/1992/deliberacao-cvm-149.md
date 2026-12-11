@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-149"
+id: "cvm:deliberacao:149"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "149"
 titulo: "Deliberação CVM 149"
+data: "1992-07-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga a aplicação dos artigos 1º e 2º Instrução 189/92, e estabelece procedimentos para a elaboração das Informações Trimestrais - ITR."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1992-07-23"
 data_publicacao_dou: "1992-07-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga a aplicação dos artigos 1º e 2º Instrução 189/92, e estabelece procedimentos para a elaboração das Informações Trimestrais - ITR."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli149.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli149.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 149
 

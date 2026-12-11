@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-307"
+id: "cvm:deliberacao:307"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "307"
 titulo: "Deliberação CVM 307"
+data: "1999-07-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gado Forte Agropecuária-Empreendimentos e Participações Ltda."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli307.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-07-09"
 data_publicacao_dou: "1999-07-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Suspende a venda e a distribuição dos títulos ou contratos de investimento coletivo da Gado Forte Agropecuária-Empreendimentos e Participações Ltda."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli307.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli307.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 307
 

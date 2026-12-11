@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-152"
+id: "cvm:resolucao:152"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "152"
 titulo: "Resolução CVM 152"
+data: "2022-06-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Ratifica a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata sobre a evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-06-15"
 data_publicacao_dou: "2022-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Ratifica a Orientação Técnica OCPC 07 do Comitê de Pronunciamentos Contábeis, que trata sobre a evidenciação na divulgação dos relatórios contábil-financeiros de propósito geral."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol152.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol152.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 152
 

@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-611"
+id: "cvm:instrucao:611"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "611"
 titulo: "Instrução CVM 611"
+data: "2019-08-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução CVM nº 308, de 14 de maio de 1999."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst611.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-15"
 data_publicacao_dou: "2019-08-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução CVM nº 308, de 14 de maio de 1999."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst611.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst611.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 611
 

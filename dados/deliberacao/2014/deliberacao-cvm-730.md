@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-730"
+id: "cvm:deliberacao:730"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "730"
 titulo: "Deliberação CVM 730"
+data: "2014-11-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis, que trata de tributos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli730.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2014-11-25"
 data_publicacao_dou: "2014-11-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 19 do Comitê de Pronunciamentos Contábeis, que trata de tributos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli730.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli730.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 730
 

@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-422"
+id: "cvm:instrucao:422"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "422"
 titulo: "Instrução CVM 422"
+data: "2005-09-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe acerca da emissão de Nota Comercial do Agronegócio para distribuição pública e dos registros de oferta pública de distribuição e de emissora desse valor mobiliário."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-09-20"
 data_publicacao_dou: "2005-09-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe acerca da emissão de Nota Comercial do Agronegócio para distribuição pública e dos registros de oferta pública de distribuição e de emissora desse valor mobiliário."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst422.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst422consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 422
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-894"
+id: "cvm:deliberacao:894"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "894"
 titulo: "Deliberação CVM 894"
+data: "2024-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli894.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2024-08-21"
 data_publicacao_dou: "2024-08-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação CVM nº 498, de 24 de janeiro de 2006."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli894.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli894.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 894
 

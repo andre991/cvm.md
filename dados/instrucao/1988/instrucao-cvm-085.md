@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-85"
+id: "cvm:instrucao:85"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "85"
 titulo: "Instrução CVM 85"
+data: "1988-10-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera disposições da Instrução 80/88, que estabelece procedimentos a serem observados pelos fundos mútuos de ações para aceitar integralização, em ações, de quotas de sua emissão."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst085.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-10-04"
 data_publicacao_dou: "1988-10-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera disposições da Instrução 80/88, que estabelece procedimentos a serem observados pelos fundos mútuos de ações para aceitar integralização, em ações, de quotas de sua emissão."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst085.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst085.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 85
 

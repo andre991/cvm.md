@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-213"
+id: "cvm:deliberacao:213"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "213"
 titulo: "Deliberação CVM 213"
+data: "1997-03-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência ao Superintendente de Relações com o Mercado para dispensar o cadastramento de comitentes nos sistemas das bolsas de valores."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli213.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-03-21"
 data_publicacao_dou: "1997-03-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência ao Superintendente de Relações com o Mercado para dispensar o cadastramento de comitentes nos sistemas das bolsas de valores."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli213.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli213.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 213
 

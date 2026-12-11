@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-159"
+id: "cvm:instrucao:159"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "159"
 titulo: "Instrução CVM 159"
+data: "1991-08-21"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a liquidação física e financeira das operações realizadas em bolsas de valores. Altera a Instrução 120/90."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst159.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-08-21"
 data_publicacao_dou: "1991-08-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a liquidação física e financeira das operações realizadas em bolsas de valores. Altera a Instrução 120/90."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst159.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst159.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 159
 

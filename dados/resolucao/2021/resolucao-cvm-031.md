@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-31"
+id: "cvm:resolucao:31"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "31"
 titulo: "Resolução CVM 31"
+data: "2021-05-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários e revoga a Instrução CVM nº 541, de 20 de dezembro de 2013."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol031.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2021-05-19"
 data_publicacao_dou: "2021-05-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a prestação de serviços de depósito centralizado de valores mobiliários e revoga a Instrução CVM nº 541, de 20 de dezembro de 2013."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol031.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol031.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol031consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 31
 

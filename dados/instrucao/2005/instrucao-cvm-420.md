@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-420"
+id: "cvm:instrucao:420"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "420"
 titulo: "Instrução CVM 420"
+data: "2005-06-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o recolhimento da Taxa de Fiscalização de Títulos e Valores Mobiliários instituída pela Lei nº 7.940/89, altera a Instrução 110/89 e revoga a Instrução 112/90, a Instrução 128/90 e a Instrução 219/94."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2005-06-24"
 data_publicacao_dou: "2005-06-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o recolhimento da Taxa de Fiscalização de Títulos e Valores Mobiliários instituída pela Lei nº 7.940/89, altera a Instrução 110/89 e revoga a Instrução 112/90, a Instrução 128/90 e a Instrução 219/94."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst420.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/400/inst420.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 420
 

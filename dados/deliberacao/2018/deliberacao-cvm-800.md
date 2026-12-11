@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-800"
+id: "cvm:deliberacao:800"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "800"
 titulo: "Deliberação CVM 800"
+data: "2018-08-28"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli800.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-08-28"
 data_publicacao_dou: "2018-08-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários por parte de pessoa não autorizada pela CVM, nos termos do art. 23 da Lei nº 6.385, de 7 de dezembro de 1976, e na Instrução CVM nº 558, de 25 de março de 2015."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli800.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli800.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 800
 

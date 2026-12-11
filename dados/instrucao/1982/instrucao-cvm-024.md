@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-24"
+id: "cvm:instrucao:24"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "24"
 titulo: "Instrução CVM 24"
+data: "1982-05-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o mercado a futuro de ações. Altera o art. 2º da Instrução 19/81."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst024.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1982-05-10"
 data_publicacao_dou: "1982-05-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o mercado a futuro de ações. Altera o art. 2º da Instrução 19/81."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst024.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst024.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 24
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-796"
+id: "cvm:deliberacao:796"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "796"
 titulo: "Deliberação CVM 796"
+data: "2018-07-20"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli796.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2018-07-20"
 data_publicacao_dou: "2018-07-23"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Proibição temporária de atuação no âmbito de ofertas públicas de distribuição de valores mobiliários amparadas pelo regime específico da Instrução CVM n° 476, de 16 de janeiro de 2009."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli796.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli796.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 796
 

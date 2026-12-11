@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-741"
+id: "cvm:deliberacao:741"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "741"
 titulo: "Deliberação CVM 741"
+data: "2015-11-18"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os procedimentos especiais que devem ser aplicados nas assembleias gerais de 2016 das companhias que adotarem de forma facultativa o voto a distância regulamentado pela Instrução CVM nº 561, de 7 de abril de 2015."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli741.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2015-11-18"
 data_publicacao_dou: "2015-11-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os procedimentos especiais que devem ser aplicados nas assembleias gerais de 2016 das companhias que adotarem de forma facultativa o voto a distância regulamentado pela Instrução CVM nº 561, de 7 de abril de 2015."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli741.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli741.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 741
 

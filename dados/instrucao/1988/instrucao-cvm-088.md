@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-88"
+id: "cvm:instrucao:88"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "88"
 titulo: "Instrução CVM 88"
+data: "1988-11-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre distribuições secundárias de valores mobiliários e venda de sobras de ações não subscritas durante o prazo de preferência na subscrição particular de companhia aberta, sujeitas a prévio registro na CVM. (Retificada no DOU de 05.12.88)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst088.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1988-11-03"
 data_publicacao_dou: "1988-12-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre distribuições secundárias de valores mobiliários e venda de sobras de ações não subscritas durante o prazo de preferência na subscrição particular de companhia aberta, sujeitas a prévio registro na CVM. (Retificada no DOU de 05.12.88)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst088.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst088.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst088consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 88
 

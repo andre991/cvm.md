@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-613"
+id: "cvm:deliberacao:613"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "613"
 titulo: "Deliberação CVM 613"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 03 do Comitê de Pronunciamentos Contábeis, que trata de aspectos complementares das operações de arrendamento mercantil."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 03 do Comitê de Pronunciamentos Contábeis, que trata de aspectos complementares das operações de arrendamento mercantil."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli613.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli613.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 613
 

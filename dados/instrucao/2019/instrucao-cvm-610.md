@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-610"
+id: "cvm:instrucao:610"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "610"
 titulo: "Instrução CVM 610"
+data: "2019-08-05"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera dispositivos da Instrução CVM nº 497, de 3 de junho de 2011."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst610.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2019-08-05"
 data_publicacao_dou: "2019-08-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera dispositivos da Instrução CVM nº 497, de 3 de junho de 2011."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst610.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/600/Inst610.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 610
 

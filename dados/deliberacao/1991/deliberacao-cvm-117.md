@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-117"
+id: "cvm:deliberacao:117"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "117"
 titulo: "Deliberação CVM 117"
-data_assinatura: "1991-04-25"
+data: "1991-04-25"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência aos Gerentes de Acompanhamento de Mercado e de Fiscalização Externa da Delegacia Regional de São Paulo para autorizar viagens a serviço. Revoga a Deliberação 101/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-04-25"
 ementa: "Delega competência aos Gerentes de Acompanhamento de Mercado e de Fiscalização Externa da Delegacia Regional de São Paulo para autorizar viagens a serviço. Revoga a Deliberação 101/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli117.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli117.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 117
 

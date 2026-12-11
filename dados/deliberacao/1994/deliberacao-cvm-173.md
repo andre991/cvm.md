@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-173"
+id: "cvm:deliberacao:173"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "173"
 titulo: "Deliberação CVM 173"
+data: "1994-09-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Prorroga para 31.12.94 o prazo previsto na Instrução 216/94, para os auditores independentes - pessoa jurídica adaptarem os respectivos contratos sociais."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli173.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-09-30"
 data_publicacao_dou: "1994-10-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Prorroga para 31.12.94 o prazo previsto na Instrução 216/94, para os auditores independentes - pessoa jurídica adaptarem os respectivos contratos sociais."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli173.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli173.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 173
 

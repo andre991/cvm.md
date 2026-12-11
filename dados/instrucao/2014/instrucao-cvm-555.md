@@ -1,16 +1,20 @@
 ---
-id: "instrucao-cvm-555"
+id: "cvm:instrucao:555"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "555"
 titulo: "Instrução CVM 555"
-data_assinatura: "2014-12-17"
+data: "2014-12-17"
 orgao: "Comissão de Valores Mobiliários"
-revogada: true
+situacao: "revogada"
 url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst555.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2014-12-17"
+revogada: true
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst555.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst555consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 555
 

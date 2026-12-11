@@ -1,15 +1,19 @@
 ---
-id: "deliberacao-cvm-735"
+id: "cvm:deliberacao:735"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "735"
 titulo: "Deliberação CVM 735"
-data_assinatura: "2015-04-15"
+data: "2015-04-15"
 orgao: "Comissão de Valores Mobiliários"
-revogada: false
+situacao: "vigente"
 url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0700/deli735.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2015-04-15"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0700/deli735.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 735
 

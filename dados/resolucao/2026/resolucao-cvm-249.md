@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-249"
+id: "cvm:resolucao:249"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "249"
 titulo: "Resolução CVM 249"
+data: "2026-10-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Institui, em caráter experimental, o Programa Piloto DLT CVM destinado à realização de testes no mercado de valores mobiliários por meio de redes de tecnologia de registro distribuído, compreendendo operações experimentais de emissão, oferta, negociação, liquidação e pós-negociação de valores mobiliários em redes admitidas para participação no Programa."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-10-13"
 data_publicacao_dou: "2026-10-14"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Institui, em caráter experimental, o Programa Piloto DLT CVM destinado à realização de testes no mercado de valores mobiliários por meio de redes de tecnologia de registro distribuído, compreendendo operações experimentais de emissão, oferta, negociação, liquidação e pós-negociação de valores mobiliários em redes admitidas para participação no Programa."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol249.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/200/resol249.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 249
 

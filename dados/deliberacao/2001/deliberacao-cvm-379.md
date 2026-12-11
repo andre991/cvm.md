@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-379"
+id: "cvm:deliberacao:379"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "379"
 titulo: "Deliberação CVM 379"
+data: "2001-04-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar Menegotti, Alexandre José Guerra Cavalcanti, André Fabricio dos Santos Zambom, Anésio de Oliveira Maia, Arli Maria Pereira de Souza, Daniel Patrus de Souza, Eugência Henrique Scaramal, Hans Dieter Didjurgeit, José Walmar Sampaio Coelho, Lenilson Maciel dos Santos, Márcio Muller, Marcos Juliano Lucas de Carvalho, Milton de Andrade Rodrigues, Nelson Corona, Paulo Martins Vieira, Ricardo Moreira Negrão, Sandra Lúcia Vilela Fontoura e Waldemar de Borba Alves Junior não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli379.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2001-04-10"
 data_publicacao_dou: "2001-04-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alertar os participantes do mercado de valores mobiliários e o público em geral sobre o fato de que Ademar Menegotti, Alexandre José Guerra Cavalcanti, André Fabricio dos Santos Zambom, Anésio de Oliveira Maia, Arli Maria Pereira de Souza, Daniel Patrus de Souza, Eugência Henrique Scaramal, Hans Dieter Didjurgeit, José Walmar Sampaio Coelho, Lenilson Maciel dos Santos, Márcio Muller, Marcos Juliano Lucas de Carvalho, Milton de Andrade Rodrigues, Nelson Corona, Paulo Martins Vieira, Ricardo Moreira Negrão, Sandra Lúcia Vilela Fontoura e Waldemar de Borba Alves Junior não estão autorizados, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli379.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli379.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 379
 

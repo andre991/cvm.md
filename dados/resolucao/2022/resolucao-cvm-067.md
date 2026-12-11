@@ -1,18 +1,23 @@
 ---
-id: "resolucao-cvm-67"
+id: "cvm:resolucao:67"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "67"
 titulo: "Resolução CVM 67"
+data: "2022-03-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o processo de normatização da Comissão de Valores Mobiliários – CVM."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol067.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2022-03-10"
 data_publicacao_dou: "2022-03-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o processo de normatização da Comissão de Valores Mobiliários – CVM."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol067.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/001/resol067.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/legislacao/resolucoes/anexos/001/resol067consolid.docx"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 67
 

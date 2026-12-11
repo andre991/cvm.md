@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-288"
+id: "cvm:deliberacao:288"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "288"
 titulo: "Deliberação CVM 288"
+data: "1998-12-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a possibilidade de ajuste ou reversão, pelas companhias abertas, da reavaliação do ativo imobilizado."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli288.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-12-03"
 data_publicacao_dou: "1998-12-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a possibilidade de ajuste ou reversão, pelas companhias abertas, da reavaliação do ativo imobilizado."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli288.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli288.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 288
 

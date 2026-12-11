@@ -1,17 +1,22 @@
 ---
-id: "resolucao-cvm-191"
+id: "cvm:resolucao:191"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Resolução CVM"
 numero: "191"
 titulo: "Resolução CVM 191"
+data: "2023-10-09"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Documento de Revisão de Pronunciamentos Técnicos CPC nº 23, emitido pelo Comitê de Pronunciamentos Contábeis."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-10-09"
 data_publicacao_dou: "2023-10-19"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Documento de Revisão de Pronunciamentos Técnicos CPC nº 23, emitido pelo Comitê de Pronunciamentos Contábeis."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/resolucoes/resol191.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/resolucoes/anexos/100/resol191.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Resolução CVM 191
 

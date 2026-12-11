@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-367"
+id: "cvm:instrucao:367"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "367"
 titulo: "Instrução CVM 367"
+data: "2002-05-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a declaração da pessoa eleita membro do conselho de administração de companhia aberta, de que trata o § 4° do art. 147 da Lei nº 6.404/76. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst367.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-05-29"
 data_publicacao_dou: "2002-06-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a declaração da pessoa eleita membro do conselho de administração de companhia aberta, de que trata o § 4° do art. 147 da Lei nº 6.404/76. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst367.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst367.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 367
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-499"
+id: "cvm:deliberacao:499"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "499"
 titulo: "Deliberação CVM 499"
+data: "2006-02-06"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Deliberação 51/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2006-02-06"
 data_publicacao_dou: "2006-02-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Deliberação 51/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0400/deli499.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0400/deli499.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 499
 

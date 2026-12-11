@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-139"
+id: "cvm:instrucao:139"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "139"
 titulo: "Instrução CVM 139"
+data: "1991-03-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera o § 1º e inclui o § 7º do art. 6º da Instrução 36/84 (mercados futuros, a termo e de opções)."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst139.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-03-08"
 data_publicacao_dou: "1991-03-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera o § 1º e inclui o § 7º do art. 6º da Instrução 36/84 (mercados futuros, a termo e de opções)."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst139.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst139.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 139
 

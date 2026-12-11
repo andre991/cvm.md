@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-907"
+id: "cvm:deliberacao:907"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "907"
 titulo: "Deliberação CVM 907"
+data: "2026-04-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2026-04-15"
 data_publicacao_dou: "2026-04-16"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Oferta irregular de valores mobiliários sem o registro previsto na Lei nº 6.385, de 7 de dezembro de 1976."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0900/deli907.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0900/deli907site.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 907
 

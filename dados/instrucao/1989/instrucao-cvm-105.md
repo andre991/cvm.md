@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-105"
+id: "cvm:instrucao:105"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "105"
 titulo: "Instrução CVM 105"
+data: "1989-10-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre carteira própria de valores mobiliários das sociedades corretoras e dá outras providências. Revoga a Instrução 37/84."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst105.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1989-10-26"
 data_publicacao_dou: "1989-11-01"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre carteira própria de valores mobiliários das sociedades corretoras e dá outras providências. Revoga a Instrução 37/84."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst105.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst105.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 105
 

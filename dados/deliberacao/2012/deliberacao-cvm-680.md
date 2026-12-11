@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-680"
+id: "cvm:deliberacao:680"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "680"
 titulo: "Deliberação CVM 680"
+data: "2012-07-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Sr. Leandro Marciano César."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli680.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-07-24"
 data_publicacao_dou: "2012-07-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Sr. Leandro Marciano César."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli680.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli680.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 680
 

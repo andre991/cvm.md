@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-207"
+id: "cvm:deliberacao:207"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "207"
 titulo: "Deliberação CVM 207"
+data: "1996-12-13"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a contabilização dos juros sobre o capital próprio previstos na Lei 9.249/95."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli207.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-12-13"
 data_publicacao_dou: "1996-12-27"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a contabilização dos juros sobre o capital próprio previstos na Lei 9.249/95."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli207.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli207.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 207
 

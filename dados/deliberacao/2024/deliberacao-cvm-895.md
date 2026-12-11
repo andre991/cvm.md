@@ -1,15 +1,19 @@
 ---
-id: "deliberacao-cvm-895"
+id: "cvm:deliberacao:895"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "895"
 titulo: "Deliberação CVM 895"
-data_assinatura: "2024-09-11"
+data: "2024-09-11"
 orgao: "Comissão de Valores Mobiliários"
-revogada: false
+situacao: "vigente"
 url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli895.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "2024-09-11"
+revogada: false
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/deli895.pdf"
 texto_extraido_de: "html"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 895
 

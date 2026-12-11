@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-182"
+id: "cvm:deliberacao:182"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "182"
 titulo: "Deliberação CVM 182"
+data: "1995-04-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Operações com Opções não padronizadas."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli182.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1995-04-07"
 data_publicacao_dou: "1995-04-12"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Operações com Opções não padronizadas."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli182.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli182.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 182
 

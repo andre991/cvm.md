@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-376"
+id: "cvm:instrucao:376"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "376"
 titulo: "Instrução CVM 376"
+data: "2002-09-11"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Estabelece normas e procedimentos a serem observados nas operações realizadas em bolsas e mercados de balcão organizado por meio da rede mundial de computadores e dá outras providências. Revoga a Deliberação 365/00."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst376.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2002-09-11"
 data_publicacao_dou: "2002-09-13"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Estabelece normas e procedimentos a serem observados nas operações realizadas em bolsas e mercados de balcão organizado por meio da rede mundial de computadores e dá outras providências. Revoga a Deliberação 365/00."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst376.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst376.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 376
 

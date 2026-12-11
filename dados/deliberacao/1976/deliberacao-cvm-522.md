@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-522"
+id: "cvm:deliberacao:522"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "522"
 titulo: "Deliberação CVM 522"
+data: "1976-12-07"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Schünke Administração de Investimentos e Sr. Murilo Schmidt Menegotti Schünke."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli522.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-07"
 data_publicacao_dou: "2007-07-06"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Schünke Administração de Investimentos e Sr. Murilo Schmidt Menegotti Schünke."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli522.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli522.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 522
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-690"
+id: "cvm:deliberacao:690"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "690"
 titulo: "Deliberação CVM 690"
+data: "2012-10-19"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários - Cahen Investimentos e Sr. Carlos Henrique de Oliveira Santana."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli690.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2012-10-19"
 data_publicacao_dou: "2012-10-22"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários - Cahen Investimentos e Sr. Carlos Henrique de Oliveira Santana."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli690.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli690.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 690
 

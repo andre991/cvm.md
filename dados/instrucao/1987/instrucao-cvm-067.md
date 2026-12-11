@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-67"
+id: "cvm:instrucao:67"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "67"
 titulo: "Instrução CVM 67"
+data: "1987-06-25"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre as precondições para a concessão de autorização para a constituição e administração de Carteira de Títulos e Valores Mobiliários prevista no Regulamento ANEXO III da Resolução CMN nº 1.289/87."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst067.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1987-06-25"
 data_publicacao_dou: "1987-06-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre as precondições para a concessão de autorização para a constituição e administração de Carteira de Títulos e Valores Mobiliários prevista no Regulamento ANEXO III da Resolução CMN nº 1.289/87."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst067.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst067.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/001/inst067consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 67
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-637"
+id: "cvm:deliberacao:637"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "637"
 titulo: "Deliberação CVM 637"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2010-08-09"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 13 do Comitê de Pronunciamentos Contábeis, que trata de direitos a participações decorrentes de fundos de desativação, restauração e reabilitação ambiental."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli637.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli637.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 637
 

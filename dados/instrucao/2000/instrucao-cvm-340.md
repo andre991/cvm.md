@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-340"
+id: "cvm:instrucao:340"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "340"
 titulo: "Instrução CVM 340"
+data: "2000-06-29"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera as Instruções 303/99 e 305/99, e dispõe sobre a taxa de administração e de performance em fundos fechados de investimento em títulos e valores mobiliários."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst340.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-29"
 data_publicacao_dou: "2000-07-11"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera as Instruções 303/99 e 305/99, e dispõe sobre a taxa de administração e de performance em fundos fechados de investimento em títulos e valores mobiliários."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst340.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst340.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 340
 

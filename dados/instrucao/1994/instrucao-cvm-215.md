@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-215"
+id: "cvm:instrucao:215"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "215"
 titulo: "Instrução CVM 215"
+data: "1994-06-08"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre constituição, funcionamento e administração dos fundos mútuos de investimentos em ações, fundos de investimentos - carteira livre, fundos de investimentos em quotas de fundos mútuos de investimentos em ações. (Re"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst215.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1994-06-08"
 data_publicacao_dou: "1994-06-20"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre constituição, funcionamento e administração dos fundos mútuos de investimentos em ações, fundos de investimentos - carteira livre, fundos de investimentos em quotas de fundos mútuos de investimentos em ações. (Re"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst215.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst215.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 215
 

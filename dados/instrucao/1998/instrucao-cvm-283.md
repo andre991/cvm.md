@@ -1,18 +1,23 @@
 ---
-id: "instrucao-cvm-283"
+id: "cvm:instrucao:283"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "283"
 titulo: "Instrução CVM 283"
+data: "1998-07-10"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre os mercados de liquidação futura. Revoga os arts. 4º, 5º, 6º, 7º, 8º e 9º da Instrução 14/80; as Instruções 19/81; 21/82; 23/82; 24/82; 25/82; 36/84; 44/85; 77/88; 120/90; 139/91; 152/91; 154/91; 180/91; 193/92; 214/94; 221/94; 262/97; 271/98."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst283.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-07-10"
 data_publicacao_dou: "1998-07-17"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre os mercados de liquidação futura. Revoga os arts. 4º, 5º, 6º, 7º, 8º e 9º da Instrução 14/80; as Instruções 19/81; 21/82; 23/82; 24/82; 25/82; 36/84; 44/85; 77/88; 120/90; 139/91; 152/91; 154/91; 180/91; 193/92; 214/94; 221/94; 262/97; 271/98."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst283.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst283.pdf"
 url_consolidada: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst283consolid.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 283
 

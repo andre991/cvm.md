@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-885"
+id: "cvm:deliberacao:885"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "885"
 titulo: "Deliberação CVM 885"
+data: "2023-01-24"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa de requisitos de cancelamento de registro de companhia aberta na categoria B às companhias securitizadoras registradas nas categorias S1 ou S2."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli885.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2023-01-24"
 data_publicacao_dou: "2023-01-25"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Delega competência à Superintendência de Relações com Empresas – SEP para apreciar pedidos de dispensa de requisitos de cancelamento de registro de companhia aberta na categoria B às companhias securitizadoras registradas nas categorias S1 ou S2."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0800/deli885.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0800/Deli885.pdf"
 texto_extraido_de: "docx"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 885
 

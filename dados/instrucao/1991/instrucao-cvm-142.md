@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-142"
+id: "cvm:instrucao:142"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "142"
 titulo: "Instrução CVM 142"
+data: "1991-04-16"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre a constituição, administração e o funcionamento de fundos de privatização integralizados com direitos de conversão de créditos sujeitos a acordos de reestruturação da divida externa brasileira - \"Depositary Facilities Agreement (DFA)\", com recursos depositados junto ao Banco Central do Brasil, correspondentes a juros vencidos de empresas não financeiras, conforme o disposto no art. 2º do Decreto nº 99.463/90, e com direitos relativos a obrigações, depósitos e bônus de que trata a Resolução CMN nº 1.810/91."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst142.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1991-04-16"
 data_publicacao_dou: "1991-04-18"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre a constituição, administração e o funcionamento de fundos de privatização integralizados com direitos de conversão de créditos sujeitos a acordos de reestruturação da divida externa brasileira - \"Depositary Facilities Agreement (DFA)\", com recursos depositados junto ao Banco Central do Brasil, correspondentes a juros vencidos de empresas não financeiras, conforme o disposto no art. 2º do Decreto nº 99.463/90, e com direitos relativos a obrigações, depósitos e bônus de que trata a Resolução CMN nº 1.810/91."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst142.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst142.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 142
 

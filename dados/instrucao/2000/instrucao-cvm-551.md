@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-551"
+id: "cvm:instrucao:551"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "551"
 titulo: "Instrução CVM 551"
+data: "2000-04-04"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera e acrescenta dispositivos às Instruções 332/00, 400/03 e 476/09."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst551.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-04-04"
 data_publicacao_dou: "2014-09-26"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera e acrescenta dispositivos às Instruções 332/00, 400/03 e 476/09."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst551.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/500/inst551.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 551
 

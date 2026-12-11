@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-615"
+id: "cvm:deliberacao:615"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "615"
 titulo: "Deliberação CVM 615"
+data: "1976-12-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova a Interpretação Técnica ICPC 05 do Comitê de Pronunciamentos Contábeis, que trata do pronunciamento técnico CPC 10 - Pagamento Baseado em Ações - Transações de Ações do Grupo e em Tesouraria."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1976-12-15"
 data_publicacao_dou: "2009-12-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova a Interpretação Técnica ICPC 05 do Comitê de Pronunciamentos Contábeis, que trata do pronunciamento técnico CPC 10 - Pagamento Baseado em Ações - Transações de Ações do Grupo e em Tesouraria."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli615.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli615.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 615
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-294"
+id: "cvm:deliberacao:294"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "294"
 titulo: "Deliberação CVM 294"
+data: "1999-03-26"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli294.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1999-03-26"
 data_publicacao_dou: "1999-03-30"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o tratamento contábil dos ajustes de ativos e passivos em moeda estrangeira."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli294.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli294.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 294
 

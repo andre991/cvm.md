@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-295"
+id: "cvm:instrucao:295"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "295"
 titulo: "Instrução CVM 295"
+data: "1998-12-02"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 279/98, que disciplina a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst295.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1998-12-02"
 data_publicacao_dou: "1998-12-04"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 279/98, que disciplina a constituição, a administração e o funcionamento de Fundos Mútuos de Privatização - FGTS destinados à aquisição de valores mobiliários, com recursos disponíveis da conta vinculada do Fundo de Garantia do Tempo de Serviço - FGTS."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst295.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/200/inst295.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 295
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-201"
+id: "cvm:deliberacao:201"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "201"
 titulo: "Deliberação CVM 201"
+data: "1996-10-15"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Cia. Energética de Minas Gerais - CEMIG."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli201.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1996-10-15"
 data_publicacao_dou: "1996-10-21"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispensa do registro de distribuição secundária, previsto na Instrução 88/88, a venda das ações ordinárias da Cia. Energética de Minas Gerais - CEMIG."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli201.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli201.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 201
 

@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-345"
+id: "cvm:deliberacao:345"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "345"
 titulo: "Deliberação CVM 345"
+data: "2000-06-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Determina aos administradores de Fertilizantes Serrana S.A. e Manah S.A. que se abstenham de prosseguir com os atos de reestruturação societária descritos nesta Deliberação."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli345.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2000-06-27"
 data_publicacao_dou: "2000-06-29"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Determina aos administradores de Fertilizantes Serrana S.A. e Manah S.A. que se abstenham de prosseguir com os atos de reestruturação societária descritos nesta Deliberação."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0300/deli345.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0300/deli345.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 345
 

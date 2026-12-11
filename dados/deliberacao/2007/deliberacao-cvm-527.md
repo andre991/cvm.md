@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-527"
+id: "cvm:deliberacao:527"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "527"
 titulo: "Deliberação CVM 527"
+data: "2007-11-01"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Aprova o Pronunciamento Técnico CPC 01 do Comitê de Pronunciamentos Contábeis - CPC sobre Redução ao Valor Recuperável de Ativos."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli527.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2007-11-01"
 data_publicacao_dou: "2007-11-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Aprova o Pronunciamento Técnico CPC 01 do Comitê de Pronunciamentos Contábeis - CPC sobre Redução ao Valor Recuperável de Ativos."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli527.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli527.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 527
 

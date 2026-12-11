@@ -1,16 +1,21 @@
 ---
-id: "deliberacao-cvm-113"
+id: "cvm:deliberacao:113"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "113"
 titulo: "Deliberação CVM 113"
-data_assinatura: "1991-04-18"
+data: "1991-04-18"
 orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera, em parte, a Deliberação 83/90."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
+data_assinatura: "1991-04-18"
 ementa: "Altera, em parte, a Deliberação 83/90."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0100/deli113.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0100/deli113.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 113
 

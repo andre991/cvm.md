@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-389"
+id: "cvm:instrucao:389"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "389"
 titulo: "Instrução CVM 389"
+data: "2003-06-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Altera a Instrução 205/94. (Retificada no DOU de 06.06.03)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst389.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2003-06-03"
 data_publicacao_dou: "2003-06-05"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Altera a Instrução 205/94. (Retificada no DOU de 06.06.03)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst389.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/300/inst389.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 389
 

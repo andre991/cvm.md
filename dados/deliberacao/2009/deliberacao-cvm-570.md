@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-570"
+id: "cvm:deliberacao:570"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "570"
 titulo: "Deliberação CVM 570"
+data: "2009-03-30"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Dispõe sobre o Programa de Educação Continuada e sobre a necessidade de aprimoramento e treinamento dos auditores independentes em função da adoção do padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli570.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2009-03-30"
 data_publicacao_dou: "2009-03-31"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Dispõe sobre o Programa de Educação Continuada e sobre a necessidade de aprimoramento e treinamento dos auditores independentes em função da adoção do padrão contábil internacional emitido pelo International Accounting Standards Board - IASB."
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0500/deli570.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0500/deli570.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 570
 

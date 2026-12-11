@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-664"
+id: "cvm:deliberacao:664"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "664"
 titulo: "Deliberação CVM 664"
+data: "2011-07-27"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Atuação irregular no mercado de valores mobiliários – Swim Worldwide."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli664.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "2011-07-27"
 data_publicacao_dou: "2011-07-28"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Atuação irregular no mercado de valores mobiliários – Swim Worldwide."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0600/deli664.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0600/deli664.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 664
 

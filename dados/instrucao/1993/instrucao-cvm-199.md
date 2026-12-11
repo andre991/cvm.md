@@ -1,17 +1,22 @@
 ---
-id: "instrucao-cvm-199"
+id: "cvm:instrucao:199"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Instrução CVM"
 numero: "199"
 titulo: "Instrução CVM 199"
+data: "1993-06-23"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Permite a aquisição, por Fundos Mútuos de Investimento em ações e Fundos Mútuos de Investimento em ações - carteira livre, de certificados de depósito de ações emitidas por companhias com sede nos países signatários do Tratado de Assunção - MERCOSUL. - Pág. 8450)"
+situacao: "revogada"
+url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1993-06-23"
 data_publicacao_dou: "1993-06-24"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Permite a aquisição, por Fundos Mútuos de Investimento em ações e Fundos Mútuos de Investimento em ações - carteira livre, de certificados de depósito de ações emitidas por companhias com sede nos países signatários do Tratado de Assunção - MERCOSUL. - Pág. 8450)"
 revogada: true
-url: "https://conteudo.cvm.gov.br/legislacao/instrucoes/inst199.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/instrucoes/anexos/100/inst199.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Instrução CVM 199
 

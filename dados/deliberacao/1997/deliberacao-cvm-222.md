@@ -1,17 +1,22 @@
 ---
-id: "deliberacao-cvm-222"
+id: "cvm:deliberacao:222"
+fonte: "cvm"
+categoria: "norma"
 tipo: "Deliberação CVM"
 numero: "222"
 titulo: "Deliberação CVM 222"
+data: "1997-09-03"
+orgao: "Comissão de Valores Mobiliários"
+resumo: "Alerta os participantes do mercado de valores mobiliários e o público em geral de que a Diferencial S/A Empreendimentos e Participações não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
+situacao: "vigente"
+url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli222.html"
+fonte_nome: "Comissão de Valores Mobiliários - Legislação"
 data_assinatura: "1997-09-03"
 data_publicacao_dou: "1997-09-08"
-orgao: "Comissão de Valores Mobiliários"
 ementa: "Alerta os participantes do mercado de valores mobiliários e o público em geral de que a Diferencial S/A Empreendimentos e Participações não está autorizada, por esta Autarquia, a intermediar negócios envolvendo valores mobiliários."
 revogada: false
-url: "https://conteudo.cvm.gov.br/legislacao/deliberacoes/deli0200/deli222.html"
 url_pdf: "https://conteudo.cvm.gov.br/export/sites/cvm/legislacao/deliberacoes/anexos/0200/deli222.pdf"
 texto_extraido_de: "pdf"
-fonte: "Comissão de Valores Mobiliários - Legislação"
 ---
 # Deliberação CVM 222
 
